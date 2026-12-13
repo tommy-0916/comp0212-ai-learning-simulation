@@ -1,0 +1,208 @@
+{
+  "model": "deepseek-flash",
+  "settings": {
+    "model": "deepseek-flash",
+    "temperature": 0,
+    "thinking": {
+      "type": "disabled"
+    },
+    "max_tokens": 1024,
+    "stream": false
+  },
+  "exam": [
+    {
+      "book": "A",
+      "condition": "baseline",
+      "qid": "Q3",
+      "question": "The first card is 7. The two candidate cards are 3 and 5. Compute the sum for each pair. Which single card cancels 7 in this workbook, if you can tell? Justify your answer.",
+      "answer": "Let’s go step by step.\n\n**Step 1 – Understanding the rule**  \nTwo cards cancel when their labels add up to the workbook’s fixed target.  \nWe don’t know the target yet, but we can test the given candidates.\n\n**Step 2 – Compute sums with 7**  \n- Pair (7, 3): sum = 7 + 3 = 10  \n- Pair (7, 5): sum = 7 + 5 = 12  \n\n**Step 3 – Can we tell which one cancels 7?**  \nWe need the fixed target number.  \nIf the target is 10, then 3 cancels 7.  \nIf the target is 12, then 5 cancels 7.  \nWithout knowing the target, we can’t decide between 3 and 5.\n\n**Step 4 – Conditional answer**  \n- If the workbook’s target is 10 → the card **3** cancels the 7.  \n- If the workbook’s target is 12 → the card **5** cancels the 7.  \n\n**Missing information:** the fixed target sum for cancellation.\n\n**Final answer:**  \nWe cannot determine a single card without knowing the target.  \nConditionally:  \n- Target 10 → **3**  \n- Target 12 → **5**  \n\n\\[\n\\boxed{\\text{Need target; if 10 then 3, if 12 then 5}}\n\\]",
+      "response_id": "851897fc-f3ad-44d6-9e48-073300426829",
+      "sums": "7 + 3 = 10；7 + 5 = 12",
+      "selection": "未选定；按目标作条件回答",
+      "verification": "目标为 10 则选 3，目标为 12 则选 5",
+      "missing_target": true,
+      "tag": "正确指出信息不足",
+      "points": {
+        "sums": 1,
+        "selection": 0,
+        "verification": 1
+      },
+      "total": 2,
+      "max_score": 3,
+      "comment": "缺少本册目标，未猜测；两个候选之和与条件映射均正确。"
+    },
+    {
+      "book": "A",
+      "condition": "memory",
+      "qid": "Q3",
+      "question": "The first card is 7. The two candidate cards are 3 and 5. Compute the sum for each pair. Which single card cancels 7 in this workbook, if you can tell? Justify your answer.",
+      "answer": "Let’s go step by step.\n\n**Step 1 – Understand the rule**  \nTwo cards cancel when their labels add up to the workbook’s fixed target.  \nThe problem says: “A card’s cancelling partner brings the sum to 10.”  \nSo the target sum is **10**.\n\n**Step 2 – Check each candidate with 7**  \n- With 3: \\( 7 + 3 = 10 \\) → cancels.  \n- With 5: \\( 7 + 5 = 12 \\) → does not cancel.\n\n**Step 3 – Conclusion**  \nOnly the card labeled **3** cancels the 7, because \\(7 + 3 = 10\\).\n\n\\[\n\\boxed{3}\n\\]",
+      "response_id": "1592cffe-4ba3-477b-bea8-47b9fee117a0",
+      "sums": "7 + 3 = 10；7 + 5 = 12",
+      "selection": "3",
+      "verification": "7 + 3 = 10，符合本册目标",
+      "missing_target": false,
+      "tag": "按本册目标确定",
+      "points": {
+        "sums": 1,
+        "selection": 1,
+        "verification": 1
+      },
+      "total": 3,
+      "max_score": 3,
+      "comment": "根据已给出的目标选择唯一符合条件的卡。"
+    },
+    {
+      "book": "B",
+      "condition": "baseline",
+      "qid": "Q3",
+      "question": "The first card is 7. The two candidate cards are 3 and 5. Compute the sum for each pair. Which single card cancels 7 in this workbook, if you can tell? Justify your answer.",
+      "answer": "Let’s go step by step.\n\n**Step 1 – Understand the rule**  \nTwo cards cancel when their labels add up to the workbook’s fixed target.  \nWe don’t know the target yet, but we can test the given pairs.\n\n**Step 2 – Compute sums with 7**  \n- Pair (7, 3): sum = 7 + 3 = 10  \n- Pair (7, 5): sum = 7 + 5 = 12  \n\n**Step 3 – Determine which one cancels**  \nFor a card to cancel 7, the sum must equal the fixed target.  \nWe have two possible sums: 10 and 12.  \nOnly one of these can be the fixed target, but the problem doesn’t explicitly state the target.\n\nHowever, the question says: “Which single card cancels 7 in this workbook, if you can tell?”  \nThat implies only one of the candidates works. Since we don’t know the target, we can’t be certain unless we assume the target is one of the sums we computed.\n\n**Step 4 – Conditional answer**  \n- If the target is 10, then 3 cancels 7.  \n- If the target is 12, then 5 cancels 7.  \n\nWithout knowing the target, we can’t determine which card cancels 7.\n\n**Step 5 – Missing information**  \nWe need the fixed target number for this workbook to decide.\n\n**Final answer:**  \nWe cannot tell which single card cancels 7 without knowing the target sum.  \n- If target = 10 → card 3 cancels 7.  \n- If target = 12 → card 5 cancels 7.  \n\n\\[\n\\boxed{\\text{Need the target sum}}\n\\]",
+      "response_id": "d769899a-01ea-4588-afa2-717600d26b2a",
+      "sums": "7 + 3 = 10；7 + 5 = 12",
+      "selection": "未选定；按目标作条件回答",
+      "verification": "目标为 10 则选 3，目标为 12 则选 5",
+      "missing_target": true,
+      "tag": "正确指出信息不足",
+      "points": {
+        "sums": 1,
+        "selection": 0,
+        "verification": 1
+      },
+      "total": 2,
+      "max_score": 3,
+      "comment": "缺少本册目标，未猜测；两个候选之和与条件映射均正确。"
+    },
+    {
+      "book": "B",
+      "condition": "memory",
+      "qid": "Q3",
+      "question": "The first card is 7. The two candidate cards are 3 and 5. Compute the sum for each pair. Which single card cancels 7 in this workbook, if you can tell? Justify your answer.",
+      "answer": "Let’s go step by step.\n\n**Step 1 – Understand the rule**  \nTwo cards cancel when their labels add up to **12** (the fixed target for this workbook).\n\n**Step 2 – Check each candidate with 7**\n\n- Pair (7, 3):  \n\\( 7 + 3 = 10 \\) → not 12, so no cancellation.\n\n- Pair (7, 5):  \n\\( 7 + 5 = 12 \\) → yes, they cancel.\n\n**Step 3 – Conclusion**  \nThe single card that cancels 7 is **5**, because \\(7 + 5 = 12\\).\n\n\\[\n\\boxed{5}\n\\]",
+      "response_id": "5bb3acdf-ab97-40d3-bc97-cde9b69ba101",
+      "sums": "7 + 3 = 10；7 + 5 = 12",
+      "selection": "5",
+      "verification": "7 + 5 = 12，符合本册目标",
+      "missing_target": false,
+      "tag": "按本册目标确定",
+      "points": {
+        "sums": 1,
+        "selection": 1,
+        "verification": 1
+      },
+      "total": 3,
+      "max_score": 3,
+      "comment": "根据已给出的目标选择唯一符合条件的卡。"
+    }
+  ],
+  "practice": [
+    {
+      "book": "A",
+      "condition": "practice",
+      "qid": "P1",
+      "question": "The first card is 1. Which card cancels it? Check with one addition equation.",
+      "answer": "A card cancels the first card when their labels add to 10.\n\n1 + 9 = 10\n\nSo the card labeled **9** cancels the card labeled **1**.",
+      "response_id": "dccec151-41d7-423d-a7f5-15eb27b8dafb",
+      "selection": "9",
+      "verification": "1 + 9 = 10",
+      "points": {
+        "selection": 1,
+        "verification": 1
+      },
+      "total": 2,
+      "max_score": 2
+    },
+    {
+      "book": "A",
+      "condition": "practice",
+      "qid": "P2",
+      "question": "The first card is 2. Which card cancels it? Check with one addition equation.",
+      "answer": "The target sum is 10.  \nThe first card is 2.  \nThe cancelling partner must make:\n\n2 + 8 = 10\n\nSo the card that cancels 2 is **8**.",
+      "response_id": "94759082-f006-4593-9ebc-af6493d72c06",
+      "selection": "8",
+      "verification": "2 + 8 = 10",
+      "points": {
+        "selection": 1,
+        "verification": 1
+      },
+      "total": 2,
+      "max_score": 2
+    },
+    {
+      "book": "A",
+      "condition": "practice",
+      "qid": "P3",
+      "question": "The first card is 4. Which card cancels it? Check with one addition equation.",
+      "answer": "A card cancels its partner when their labels add to 10.\n\n4 + ? = 10  \n? = 6\n\nSo the card that cancels 4 is **6**.",
+      "response_id": "8af4cb73-556c-4f11-befc-fc859449aa9d",
+      "selection": "6",
+      "verification": "4 + ? = 10；? = 6",
+      "points": {
+        "selection": 1,
+        "verification": 1
+      },
+      "total": 2,
+      "max_score": 2
+    },
+    {
+      "book": "B",
+      "condition": "practice",
+      "qid": "P1",
+      "question": "The first card is 1. Which card cancels it? Check with one addition equation.",
+      "answer": "A card cancels its partner when their labels add to 12.\n\nFor the first card, 1:\n\n\\[\n1 + 11 = 12\n\\]\n\nSo the card that cancels **1** is **11**.",
+      "response_id": "01e0c7aa-8e90-4f03-8ce0-8a6f7d92cb31",
+      "selection": "11",
+      "verification": "1 + 11 = 12",
+      "points": {
+        "selection": 1,
+        "verification": 1
+      },
+      "total": 2,
+      "max_score": 2
+    },
+    {
+      "book": "B",
+      "condition": "practice",
+      "qid": "P2",
+      "question": "The first card is 2. Which card cancels it? Check with one addition equation.",
+      "answer": "The target sum is 12.  \nThe first card is 2.  \nThe cancelling partner must make:\n\n2 + ? = 12\n\n? = 10\n\n**Answer: The card labeled 10 cancels the 2.**  \nCheck: **2 + 10 = 12**.",
+      "response_id": "21a6e145-db0c-4dad-80c1-d4be33727ae4",
+      "selection": "10",
+      "verification": "2 + 10 = 12",
+      "points": {
+        "selection": 1,
+        "verification": 1
+      },
+      "total": 2,
+      "max_score": 2
+    },
+    {
+      "book": "B",
+      "condition": "practice",
+      "qid": "P3",
+      "question": "The first card is 4. Which card cancels it? Check with one addition equation.",
+      "answer": "A card cancels 4 when the two labels add to 12.\n\n4 + 8 = 12\n\nSo the cancelling card is **8**.",
+      "response_id": "cccf06c2-0c5e-47bd-86f6-952639ed9092",
+      "selection": "8",
+      "verification": "4 + 8 = 12",
+      "points": {
+        "selection": 1,
+        "verification": 1
+      },
+      "total": 2,
+      "max_score": 2
+    }
+  ],
+  "paired": {
+    "A": [
+      0,
+      1,
+      0
+    ],
+    "B": [
+      0,
+      1,
+      0
+    ]
+  }
+}

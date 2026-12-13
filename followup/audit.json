@@ -1,0 +1,15 @@
+{
+  "counts": {
+    "ablation": 72,
+    "tokens": 171011,
+    "pilot": 300
+  },
+  "unique_receipts": 372,
+  "non_json_replies": [
+    "pilot\\data\\N6-sum\\shared\\P1.json",
+    "pilot\\data\\N6-sum\\shared\\P2-draft.json"
+  ],
+  "previous_ids": 450,
+  "model": "deepseek-flash",
+  "cross_batch_id_overlap": 0
+}

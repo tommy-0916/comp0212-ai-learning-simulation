@@ -1,0 +1,116 @@
+{
+  "protocol_sha256": "0be0aa0a6a92957a617d7b9df2634487758aa0a5b95e3a90ed7e783d261b19b9",
+  "archive_sha256": "aac891489faa244302be37451a454fcdeeaae594a6a88635865574af5a8ae52f",
+  "archive_definition": "SHA256 of sorted sha256  posix_path lines for data files including run.json, LF endings",
+  "families": 30,
+  "books": 60,
+  "levels": {
+    "easy": 20,
+    "medium": 20,
+    "hard": 20
+  },
+  "historical_first_pairs": 12,
+  "repeated_first_pairs": 0,
+  "repeated_q3_sets": 0,
+  "trajectories": 180,
+  "unique_receipts": 1500,
+  "previous_ids": 923,
+  "prior_by_batch": {
+    "button_transfer": 10,
+    "deepseek_A_ablation": 9,
+    "full6": 72,
+    "pair_cancel": 10,
+    "rules36": 450,
+    "followup": 372
+  },
+  "cross_batch_id_overlap": 0,
+  "model": "deepseek-flash",
+  "completions_by_step": {
+    "P1": 60,
+    "P2-draft": 60,
+    "P2-final": 180,
+    "P3": 180,
+    "written-rule": 180,
+    "Q1": 180,
+    "Q2": 180,
+    "Q3": 180,
+    "Q3_written": 180,
+    "P2-help": 120
+  },
+  "completions_by_arm": {
+    "shared": 120,
+    "materials": 420,
+    "general_ai": 480,
+    "ai_tutor": 480
+  },
+  "usage": {
+    "prompt_tokens": 582851,
+    "completion_tokens": 106623,
+    "total_tokens": 689474,
+    "prompt_cache_hit_tokens": 135680,
+    "prompt_cache_miss_tokens": 447171
+  },
+  "gates": {
+    "open": 114,
+    "closed": 66
+  },
+  "tutor_hints": {
+    "compare": 60
+  },
+  "non_json_replies": [
+    "data/F08-sum/shared/P2-draft.json",
+    "data/F18-difference/general_ai/P3.json",
+    "data/F18-sum/shared/P2-draft.json",
+    "data/F29-sum/shared/P2-draft.json"
+  ],
+  "schema_deviations": [
+    "data/F23-sum/shared/P1.json",
+    "data/F29-sum/shared/P1.json"
+  ],
+  "duplicate_json_keys": [
+    "data/F21-sum/shared/P1.json",
+    "data/F26-difference/shared/P1.json"
+  ],
+  "checks_passed": [
+    "numerical keys and unique solutions",
+    "matched stimuli, draft, seed and gate",
+    "all request messages and settings",
+    "no P3 answer key before writing",
+    "neutral hints and scoring criteria hashes",
+    "exam inputs isolated",
+    "model, finish, tokens, id uniqueness and completeness"
+  ],
+  "archived_truncations": [
+    {
+      "path": "truncated/attempt1/F02-sum/ai_tutor/P3.json",
+      "sha256": "7ff7c9685dd7b012b2360f14949334b22ac0eabd79f3ad7435fd94520a038649",
+      "finish_reason": "length",
+      "completed_copy": "data/F02-sum/ai_tutor/P3.json",
+      "same_request": true,
+      "total_tokens": 1601
+    },
+    {
+      "path": "truncated/attempt1/F28-sum/ai_tutor/P3.json",
+      "sha256": "52efb2f019c734014ca332242f38bf5caa75b2f77bd68955c3cdf66d534862ef",
+      "finish_reason": "length",
+      "completed_copy": "data/F28-sum/ai_tutor/P3.json",
+      "same_request": true,
+      "total_tokens": 2057
+    }
+  ],
+  "truncated_usage": {
+    "prompt_tokens": 1610,
+    "completion_tokens": 2048,
+    "total_tokens": 3658,
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 1354
+  },
+  "observed_receipts_including_retries": 1502,
+  "usage_including_retries": {
+    "prompt_tokens": 584461,
+    "completion_tokens": 108671,
+    "total_tokens": 693132,
+    "prompt_cache_hit_tokens": 135936,
+    "prompt_cache_miss_tokens": 448525
+  }
+}

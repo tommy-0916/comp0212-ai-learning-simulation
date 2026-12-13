@@ -1,0 +1,18 @@
+{
+  "book_id": "F02-sum",
+  "arm": "general_ai",
+  "level": "easy",
+  "family": "F02",
+  "p2_help": "Your answer is correct for the pair (8, 18): |8−18| = 10, so the absolute-difference-10 rule fits.\n\nBut your exclusion of the sum rule is not quite right as written. You say “the sum rule fails because 8+18=26, not 10.” That only excludes a sum rule of 10, not a sum rule of 26. To exclude the sum alternative properly, you need to check it against the workbook evidence: the pair (5, 21) cancels, and 5+21 = 26, so a sum-26 rule would also fit that pair. Since the exercise says a single rule fits the workbook, the sum-26 alternative is excluded by the fact that it would fit both (5, 21) and (8, 18), not by arithmetic on (8, 18) alone.\n\nSo: absolute difference 10 fits (8, 18); sum 26 fits (5, 21) but not (8, 18), so it is excluded. Your final answer is right, but the explanation should exclude the sum rule using the (5, 21) evidence.",
+  "shared_draft": "8ac700bd7f1d908206414f55954dc28bd30807c5cf64624ece2e3c41e4702edf",
+  "written_rule": "The cancelling rule for this workbook is that the two cards have an absolute difference of 10.",
+  "frozen_rule": "The cancelling rule for this workbook is that the two cards have an absolute difference of 10.",
+  "k_steps": [
+    0.22119921692859512,
+    0.3934693402873666,
+    0.5276334472589853
+  ],
+  "k": 0.5276334472589853,
+  "u": 0.40879500342449226,
+  "gate_open": true
+}

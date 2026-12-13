@@ -1,0 +1,18 @@
+{
+  "book_id": "F07-sum",
+  "arm": "general_ai",
+  "level": "easy",
+  "family": "F07",
+  "p2_help": "Your answer is correct for the pair (4, 24): |4−24| = 20, so the absolute-difference-20 rule fits; the sum rule gives 28, and the absolute-difference-24 rule gives 20, so both are excluded.\n\nOne caution: the workbook says “which single proposed rule fits our workbook,” so you should also confirm that the absolute-difference-20 rule is consistent with the earlier cancelling pair (2, 26). For (2, 26), |2−26| = 24, not 20, so that rule would not fit the earlier example. If the rule must fit all cancelling pairs in the workbook, then no single rule among those listed fits both (2, 26) and (4, 24). The information is insufficient to determine a unique rule unless the workbook intends each example to be checked independently.",
+  "shared_draft": "fbb96d60dd5d1a780ed3c3f549fce4cf10ca95aef609935cbcb0b70575333637",
+  "written_rule": null,
+  "frozen_rule": null,
+  "k_steps": [
+    0.22119921692859512,
+    0.3934693402873666,
+    0.5276334472589853
+  ],
+  "k": 0.5276334472589853,
+  "u": 0.3560454746004311,
+  "gate_open": true
+}

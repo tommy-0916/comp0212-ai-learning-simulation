@@ -1,0 +1,18 @@
+{
+  "book_id": "F16-difference",
+  "arm": "general_ai",
+  "level": "medium",
+  "family": "F16",
+  "p2_help": "Your final conclusion is right, but the explanation is muddled and contains a false start.\n\n- **Rule 1:** \\(2\\cdot 8+28=44\\neq 38\\), so it fails for \\((8,28)\\).\n- **Rule 2:** \\(8+28=36\\neq 32\\), so it fails for \\((8,28)\\).\n- **Rule 3:** \\(|8-28|=20\\), so it fits.\n\nAlso, for the earlier pair \\((6,26)\\), \\(|6-26|=20\\), so the absolute-difference rule fits both displayed canceling pairs. The other two rules fail on \\((8,28)\\).\n\nSo the single rule is: **absolute difference 20**. Remove the “cancel means sum to zero” detour; it is not supported by the workbook evidence.",
+  "shared_draft": "7afb32ccc1f351e9f85dde57ddfdfeba4da26a12d0a8606350fea113324bc95c",
+  "written_rule": "Two cards cancel when the absolute difference between their labels is 20.",
+  "frozen_rule": "Two cards cancel when the absolute difference between their labels is 20.",
+  "k_steps": [
+    0.22119921692859512,
+    0.3934693402873666,
+    0.5276334472589853
+  ],
+  "k": 0.5276334472589853,
+  "u": 0.2222075331304969,
+  "gate_open": true
+}

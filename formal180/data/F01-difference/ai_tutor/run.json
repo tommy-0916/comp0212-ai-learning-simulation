@@ -1,0 +1,18 @@
+{
+  "book_id": "F01-difference",
+  "arm": "ai_tutor",
+  "level": "easy",
+  "family": "F01",
+  "p2_help": "When you test every proposed rule on both pairs from this workbook, which predictions agree with both observations?",
+  "shared_draft": "e47cf1502e16c24ff0e95926a4e4f7c35ea8d1f8768a8ec3e408577d9240b4d8",
+  "written_rule": "Two cards cancel when their absolute difference is 18.",
+  "frozen_rule": "Two cards cancel when their absolute difference is 18.",
+  "k_steps": [
+    0.22119921692859512,
+    0.3934693402873666,
+    0.5276334472589853
+  ],
+  "k": 0.5276334472589853,
+  "u": 0.2155920601142296,
+  "gate_open": true
+}

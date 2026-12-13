@@ -1,0 +1,18 @@
+{
+  "book_id": "F25-difference",
+  "arm": "general_ai",
+  "level": "hard",
+  "family": "F25",
+  "p2_help": "Your answer is correct: **absolute difference 24** is the only proposed rule that fits our workbook pair (7, 31).\n\nCheck each rule on (7, 31):\n\n- **Absolute difference 24:** |7 − 31| = 24 ✓\n- **Twice the first plus the second equals 36:** 2·7 + 31 = 14 + 31 = 45 ≠ 36 ✗\n- **Sum 32:** 7 + 31 = 38 ≠ 32 ✗\n\nSo the alternatives are excluded directly by the workbook evidence. The other workbook’s pair (7, 25) should not be used to decide our workbook’s rule.",
+  "shared_draft": "c7c69f089288e1b8463a04134d603c1120ea87bdd2df2dec7bc4a76ac753e3db",
+  "written_rule": "Two cards cancel when the absolute difference between their labels is 24.",
+  "frozen_rule": "Two cards cancel when the absolute difference between their labels is 24.",
+  "k_steps": [
+    0.22119921692859512,
+    0.3934693402873666,
+    0.5276334472589853
+  ],
+  "k": 0.5276334472589853,
+  "u": 0.028960776852087755,
+  "gate_open": true
+}

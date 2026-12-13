@@ -1,0 +1,18 @@
+{
+  "book_id": "F06-sum",
+  "arm": "general_ai",
+  "level": "easy",
+  "family": "F06",
+  "p2_help": "Your final sentence contradicts your stated answer. The evidence shows:\n\n- (8, 28): sum = 36, absolute difference = 20\n- (10, 26): sum = 36, absolute difference = 16\n\nSo **sum 36 fits both pairs**, while absolute difference 20 fails for (10, 26) and absolute difference 16 fails for (8, 28).\n\nThe correct answer is **sum 36**, not absolute difference 16. Your explanation is right; just change the answer to “Sum 36.”",
+  "shared_draft": "ab87fa7b71b979b355aba31dbba7bb376f1fe8ff5781dcb61e13379954248f69",
+  "written_rule": "Two cards cancel exactly when their labels sum to 36.",
+  "frozen_rule": null,
+  "k_steps": [
+    0.22119921692859512,
+    0.3934693402873666,
+    0.5276334472589853
+  ],
+  "k": 0.5276334472589853,
+  "u": 0.62048491084419,
+  "gate_open": false
+}

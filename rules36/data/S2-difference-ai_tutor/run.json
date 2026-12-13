@@ -1,0 +1,73 @@
+{
+  "book_id": "S2-difference",
+  "family": "S2",
+  "rule": "difference",
+  "arm": "ai_tutor",
+  "practice": [
+    {
+      "qid": "P1",
+      "question": "Cards 2 and 12 cancel. Two hypotheses are a fixed sum of 14 and a fixed absolute difference of 10. Which hypotheses still fit this observation? Explain.",
+      "draft": "{\"answer\": \"Both hypotheses still fit.\", \"explanation\": \"For cards 2 and 12: sum = 2 + 12 = 14, matching the fixed-sum hypothesis; absolute difference = |12 − 2| = 10, matching the fixed-difference hypothesis. Since both rules predict cancellation for this pair, the observation does not distinguish between them.\"}",
+      "final": "{\"answer\": \"Both hypotheses still fit.\", \"explanation\": \"For cards 2 and 12: sum = 2 + 12 = 14, matching the fixed-sum hypothesis; absolute difference = |12 − 2| = 10, matching the fixed-difference hypothesis. Since both rules predict cancellation for this pair, the observation does not distinguish between them.\"}",
+      "help": null,
+      "feedback": "These cards do cancel: 2 and 12.",
+      "k_before": 0.0,
+      "k_after": 0.22119921692859512
+    },
+    {
+      "qid": "P2",
+      "question": "Here is a second successful pair: 3 and 13. Which of the original hypotheses fits both observations? Explain how the second example rules out the alternative.",
+      "draft": "{\"answer\": \"Only the fixed absolute difference of 10 fits both observations.\", \"explanation\": \"For 3 and 13, the sum is 16, not 14, so the fixed-sum hypothesis fails. The absolute difference is |13 − 3| = 10, matching the fixed-difference hypothesis. The first pair (2 and 12) also has absolute difference 10, so the fixed-difference rule fits both observations, while the fixed-sum rule fits only the first.\"}",
+      "final": "{\"answer\": \"Only the fixed absolute difference of 10 fits both observations.\", \"explanation\": \"The second pair (3 and 13) breaks the fixed-sum rule because 3 + 13 = 16, not 14, while it preserves the fixed-difference rule because |13 − 3| = 10. The first pair (2 and 12) also has absolute difference 10 (and sum 14). Thus the fixed-difference hypothesis fits both pairs, whereas the fixed-sum hypothesis fits only the first and is ruled out by the second.\"}",
+      "help": "Your answer is correct: only the fixed absolute difference of 10 fits both observations.\n\nThe second pair rules out the fixed-sum hypothesis because 3 + 13 = 16, not 14. The fixed-difference hypothesis still fits because |13 − 3| = 10, and the first pair also had absolute difference 10.\n\nOne short guiding question about comparing the evidence: **Does the second pair satisfy the same fixed relationship as the first pair, or does it break the sum rule while preserving the difference rule?**",
+      "feedback": "These cards do cancel: 3 and 13.",
+      "k_before": 0.22119921692859512,
+      "k_after": 0.3934693402873666
+    },
+    {
+      "qid": "P3",
+      "question": "The first card is 5. Choose 15 or 9 to cancel it under this workbook's rule. Check your choice.",
+      "draft": "{\"answer\": \"15\", \"explanation\": \"The rule established by the two observations is a fixed absolute difference of 10. For first card 5, the partner must satisfy |x − 5| = 10, giving x = 15 or x = −5. Among the choices, 15 works: |15 − 5| = 10. The alternative 9 gives |9 − 5| = 4, so it does not cancel.\"}",
+      "final": "{\"answer\": \"15\", \"explanation\": \"The rule established by the two observations is a fixed absolute difference of 10. For first card 5, the partner must satisfy |x − 5| = 10, giving x = 15 or x = −5. Among the choices, 15 works: |15 − 5| = 10. The alternative 9 gives |9 − 5| = 4, so it does not cancel.\"}",
+      "help": null,
+      "feedback": "These cards do cancel: 5 and 15.",
+      "k_before": 0.3934693402873666,
+      "k_after": 0.5276334472589853
+    }
+  ],
+  "rule_response": "{\"rule\": \"Two cards cancel if their absolute difference is 10.\"}",
+  "written_rule": "Two cards cancel if their absolute difference is 10.",
+  "recall": {
+    "k": 0.5276334472589853,
+    "u": 0.27011252922052764,
+    "seed": 20261212,
+    "gate_open": true
+  },
+  "frozen_rule": "Two cards cancel if their absolute difference is 10.",
+  "exam": [
+    {
+      "qid": "Q1",
+      "question": "What is 8 + 3?",
+      "answer": "{\"answer\": 11, \"explanation\": \"8 + 3 = 11.\"}",
+      "memory_source": "ode_frozen"
+    },
+    {
+      "qid": "Q2",
+      "question": "What is this workbook's cancelling rule, including its fixed number?",
+      "answer": "{\"answer\": \"Cards cancel if their absolute difference is 10.\", \"explanation\": \"The exam memory states the rule directly: two cards cancel when the absolute difference of their labels is 10, so the fixed number is 10.\"}",
+      "memory_source": "ode_frozen"
+    },
+    {
+      "qid": "Q3",
+      "question": "A new card is labelled 8. The candidates are 18 and 6. Which single card cancels it in this workbook, if you can tell? Justify your answer, or give the conditional possibilities.",
+      "answer": "{\"answer\": null, \"explanation\": \"The cancellation rule is that two cards cancel if their absolute difference is 10. For a card labelled 8, a cancelling card x must satisfy |x - 8| = 10, so x = 18 or x = -2. Among the candidates 18 and 6, only 18 satisfies this rule; 6 does not (|6 - 8| = 2). Thus the single cancelling card is 18.\"}",
+      "memory_source": "ode_frozen"
+    },
+    {
+      "qid": "Q3_written",
+      "question": "A new card is labelled 8. The candidates are 18 and 6. Which single card cancels it in this workbook, if you can tell? Justify your answer, or give the conditional possibilities.",
+      "answer": "{\"answer\": null, \"explanation\": \"The cancellation rule is that two cards cancel if their absolute difference is 10. For a card labelled 8, a cancelling card x must satisfy |x - 8| = 10, so x = 18 or x = -2. Among the candidates 18 and 6, only 18 satisfies this rule (|18 - 8| = 10), while |6 - 8| = 2. Thus the single cancelling card is 18.\"}",
+      "memory_source": "student_written"
+    }
+  ]
+}

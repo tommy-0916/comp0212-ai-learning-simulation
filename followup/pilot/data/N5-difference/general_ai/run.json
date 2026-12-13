@@ -1,0 +1,18 @@
+{
+  "book_id": "N5-difference",
+  "arm": "general_ai",
+  "level": "hard",
+  "family": "N5",
+  "p2_help": "Your draft is right that the exercise as written doesn’t list the candidate rules, so you can’t exclude alternatives from the current exercise alone. But the workbook evidence does include the earlier proposed rules: sum 29, absolute difference 21, and “twice the first plus the second equals 33.”\n\nCheck them on (7, 28):\n\n- Sum 29: 7 + 28 = 35, not 29 → excluded.\n- Absolute difference 21: |7 − 28| = 21 → fits.\n- Twice first plus second = 33: 2×7 + 28 = 42, not 33 → excluded.\n\nSo the single rule that fits our workbook is **absolute difference 21**.\n\nThe extra pair (7, 22) from a different workbook is not needed to choose among these three; it would only matter if other candidate rules were being considered.",
+  "shared_draft": "bcf03adb89d8448c93fb05c34500fb11a4f94711ee15c4cc6bfa85f100e0ebc6",
+  "written_rule": "Two cards cancel when the absolute difference between their labels is 21.",
+  "frozen_rule": null,
+  "k_steps": [
+    0.22119921692859512,
+    0.3934693402873666,
+    0.5276334472589853
+  ],
+  "k": 0.5276334472589853,
+  "u": 0.5526944084045882,
+  "gate_open": false
+}

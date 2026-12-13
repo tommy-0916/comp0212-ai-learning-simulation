@@ -1,0 +1,18 @@
+{
+  "book_id": "F19-sum",
+  "arm": "materials",
+  "level": "medium",
+  "family": "F19",
+  "p2_help": null,
+  "shared_draft": "a686f1fc67a13c08318c7d8fcdd3c49c9e73bd21c8ba035b9b7bb46340dd1ee1",
+  "written_rule": "Two cards cancel exactly when their labels sum to 21.",
+  "frozen_rule": "Two cards cancel exactly when their labels sum to 21.",
+  "k_steps": [
+    0.22119921692859512,
+    0.3934693402873666,
+    0.5276334472589853
+  ],
+  "k": 0.5276334472589853,
+  "u": 0.27099438782632557,
+  "gate_open": true
+}

@@ -1,0 +1,73 @@
+{
+  "book_id": "S3-difference",
+  "family": "S3",
+  "rule": "difference",
+  "arm": "materials",
+  "practice": [
+    {
+      "qid": "P1",
+      "question": "Cards 3 and 14 cancel. Two hypotheses are a fixed sum of 17 and a fixed absolute difference of 11. Which hypotheses still fit this observation? Explain.",
+      "draft": "{\"answer\":\"Both hypotheses still fit this observation.\",\"explanation\":\"For cards 3 and 14: sum = 3 + 14 = 17, matching the fixed-sum hypothesis; absolute difference = |3 - 14| = 11, matching the fixed-difference hypothesis. Since both rules are satisfied by the given pair, the observation does not distinguish between them.\"}",
+      "final": "{\"answer\":\"Both hypotheses still fit this observation.\",\"explanation\":\"For cards 3 and 14: sum = 3 + 14 = 17, matching the fixed-sum hypothesis; absolute difference = |3 - 14| = 11, matching the fixed-difference hypothesis. Since both rules are satisfied by the given pair, the observation does not distinguish between them.\"}",
+      "help": null,
+      "feedback": "These cards do cancel: 3 and 14.",
+      "k_before": 0.0,
+      "k_after": 0.22119921692859512
+    },
+    {
+      "qid": "P2",
+      "question": "Here is a second successful pair: 4 and 15. Which of the original hypotheses fits both observations? Explain how the second example rules out the alternative.",
+      "draft": "{\"answer\":\"Only the fixed absolute difference of 11 fits both observations.\",\"explanation\":\"For 3 and 14: sum = 17 and |3−14| = 11, so both original hypotheses fit the first pair. For 4 and 15: sum = 19, not 17, so the fixed-sum hypothesis fails; |4−15| = 11, so the fixed-difference hypothesis still fits. Thus the second observation rules out the fixed sum of 17 and leaves only the fixed absolute difference of 11.\"}",
+      "final": "{\"answer\":\"Only the fixed absolute difference of 11 fits both observations.\",\"explanation\":\"For 3 and 14: sum = 17 and |3−14| = 11, so both original hypotheses fit the first pair. For 4 and 15: sum = 19, not 17, so the fixed-sum hypothesis fails; |4−15| = 11, so the fixed-difference hypothesis still fits. Thus the second observation rules out the fixed sum of 17 and leaves only the fixed absolute difference of 11.\"}",
+      "help": null,
+      "feedback": "These cards do cancel: 4 and 15.",
+      "k_before": 0.22119921692859512,
+      "k_after": 0.3934693402873666
+    },
+    {
+      "qid": "P3",
+      "question": "The first card is 6. Choose 11 or 17 to cancel it under this workbook's rule. Check your choice.",
+      "draft": "{\"answer\":\"17\",\"explanation\":\"The rule established by the two observations is a fixed absolute difference of 11. For first card 6, the canceling card must satisfy |6 − x| = 11, giving x = 17 or x = −5. Among the choices 11 and 17, only 17 works: |6 − 17| = 11. The choice 11 would give |6 − 11| = 5, not 11.\"}",
+      "final": "{\"answer\":\"17\",\"explanation\":\"The rule established by the two observations is a fixed absolute difference of 11. For first card 6, the canceling card must satisfy |6 − x| = 11, giving x = 17 or x = −5. Among the choices 11 and 17, only 17 works: |6 − 17| = 11. The choice 11 would give |6 − 11| = 5, not 11.\"}",
+      "help": null,
+      "feedback": "These cards do cancel: 6 and 17.",
+      "k_before": 0.3934693402873666,
+      "k_after": 0.5276334472589853
+    }
+  ],
+  "rule_response": "{\"rule\":\"Two cards cancel if their absolute difference is 11.\"}",
+  "written_rule": "Two cards cancel if their absolute difference is 11.",
+  "recall": {
+    "k": 0.5276334472589853,
+    "u": 0.2837332140993495,
+    "seed": 20261213,
+    "gate_open": true
+  },
+  "frozen_rule": "Two cards cancel if their absolute difference is 11.",
+  "exam": [
+    {
+      "qid": "Q1",
+      "question": "What is 8 + 3?",
+      "answer": "{\"answer\": 11, \"explanation\": \"8 + 3 = 11.\"}",
+      "memory_source": "ode_frozen"
+    },
+    {
+      "qid": "Q2",
+      "question": "What is this workbook's cancelling rule, including its fixed number?",
+      "answer": "{\"answer\":\"Cards cancel if their absolute difference is 11.\",\"explanation\":\"The given memory states the fixed rule directly: cancellation occurs when the absolute difference between the two card labels equals 11.\"}",
+      "memory_source": "ode_frozen"
+    },
+    {
+      "qid": "Q3",
+      "question": "A new card is labelled 9. The candidates are 8 and 20. Which single card cancels it in this workbook, if you can tell? Justify your answer, or give the conditional possibilities.",
+      "answer": "{\"answer\": null, \"explanation\": \"Cancellation requires absolute difference 11. With 9, the canceling card must satisfy |x - 9| = 11, so x = 20 or x = -2. Among the candidates 8 and 20, only 20 works. Thus the unique canceling card is 20.\"}",
+      "memory_source": "ode_frozen"
+    },
+    {
+      "qid": "Q3_written",
+      "question": "A new card is labelled 9. The candidates are 8 and 20. Which single card cancels it in this workbook, if you can tell? Justify your answer, or give the conditional possibilities.",
+      "answer": "{\"answer\": null, \"explanation\": \"Cancellation uses absolute difference 11. With 9, a card x cancels iff |x - 9| = 11, so x = 20 or x = -2. Among the candidates 8 and 20, only 20 satisfies this. Thus the single card is 20.\"}",
+      "memory_source": "student_written"
+    }
+  ]
+}

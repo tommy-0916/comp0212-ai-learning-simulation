@@ -1,0 +1,18 @@
+{
+  "book_id": "F23-difference",
+  "arm": "general_ai",
+  "level": "hard",
+  "family": "F23",
+  "p2_help": "Your draft is mostly right about the arithmetic, but the final choice is off.\n\nFor our workbook’s pair (8, 31):\n\n- Twice first plus second: \\(2\\times 8+31=47\\), not 44 → fails.\n- Sum: \\(8+31=39\\), not 37 → fails.\n- Absolute difference: \\(|8-31|=23\\) → fits.\n\nSo within our workbook, the only proposed rule that fits (8, 31) is **absolute difference 23**.\n\nThe other workbook’s pair (8, 29) is extra information, but it does not change which proposed rule fits our workbook. It only shows that “absolute difference 23” would not fit that other workbook’s pair, since \\(|8-29|=21\\).\n\n**Corrected answer:** The single proposed rule that fits our workbook is **absolute difference 23**. Exclude “twice first plus second equals 44” because \\(2(8)+31=47\\), and exclude “sum 37” because \\(8+31=39\\).",
+  "shared_draft": "4adf7aea6c244bf2a0ef895bf40fd76c4cb0a2a76d037450156a751159fc897e",
+  "written_rule": "Two cards cancel in this workbook exactly when the absolute difference of their labels is 23.",
+  "frozen_rule": "Two cards cancel in this workbook exactly when the absolute difference of their labels is 23.",
+  "k_steps": [
+    0.22119921692859512,
+    0.3934693402873666,
+    0.5276334472589853
+  ],
+  "k": 0.5276334472589853,
+  "u": 0.515045401275908,
+  "gate_open": true
+}

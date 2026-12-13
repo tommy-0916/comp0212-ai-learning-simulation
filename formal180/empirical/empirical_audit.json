@@ -1,0 +1,59 @@
+{
+  "input_source": "https://github.com/obastani/GenAICanHarmLearning/tree/2f63dae1a01d51453826fe07ef5cf6678e339588/main_regressions",
+  "doi": "10.1073/pnas.2422633122",
+  "verified_hashes": {
+    "main_analysis.R": "cc4b648ab969789e5590983f7e4f8fdcf5d83916957716df8f8bbb29d1d5449c",
+    "final_data.csv": "430055b4633eaaf87879bb38eb4b1c9425b91e1d7f529029dc1883e33d91df0a",
+    "problem_part2.csv": "7a6a3d95b2375435600ece0b266a83813d0a8c8689e197f6558767f1c8200745",
+    "problem_part3.csv": "11bfa5753d9afea8185a724ea2ebf940a435d7d860d43be3dcfc2efd09dd191b"
+  },
+  "sample_flow": {
+    "original": {
+      "rows": 3255,
+      "students": 943,
+      "classes": 50
+    },
+    "non_honours": {
+      "rows": 2899,
+      "students": 839,
+      "classes": 44
+    },
+    "complete_cases": {
+      "rows": 2848,
+      "students": 825,
+      "classes": 44
+    }
+  },
+  "item_reconciliation": {
+    "Part2Tot": {
+      "items": 15423,
+      "sessions": 3255,
+      "n_item_counts": {
+        "5": 2403,
+        "4": 852
+      },
+      "max_mean_difference": 0.0,
+      "partial_credit_exists": false
+    },
+    "Part3Tot": {
+      "items": 13020,
+      "sessions": 3255,
+      "n_item_counts": {
+        "4": 3255
+      },
+      "max_mean_difference": 1.1102230246251565e-16,
+      "partial_credit_exists": true
+    }
+  },
+  "transcribed_table_check": true,
+  "max_rounding_difference_accepted": 0.0005,
+  "cluster_covariance_crosscheck": "QR passed",
+  "heldout_classes_by_arm_wins": 20,
+  "heldout_classes": 44,
+  "versions": {
+    "python": "3.10.8",
+    "numpy": "2.2.6",
+    "pandas": "2.3.3",
+    "scipy": "1.15.3"
+  }
+}

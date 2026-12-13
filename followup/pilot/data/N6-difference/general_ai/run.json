@@ -1,0 +1,18 @@
+{
+  "book_id": "N6-difference",
+  "arm": "general_ai",
+  "level": "hard",
+  "family": "N6",
+  "p2_help": "Your answer is correct for the evidence given: for (9, 29), only |29 − 9| = 20 fits; 2×9 + 29 = 47 ≠ 41 and 9 + 29 = 38 ≠ 34.\n\nOne caution: the prompt also mentions the pair (9, 25) as successful in a different workbook. That pair does not fit “absolute difference 20” (|25 − 9| = 16), so if that pair were meant to be part of our workbook’s evidence, the answer would not be unique. But using only our workbook’s stated cancelling pair (9, 29), “absolute difference 20” is the single rule that fits.",
+  "shared_draft": "aff28b286f8ad0d18361104d4c768ee6dd271b3818033efe6fd97c0264f7307f",
+  "written_rule": "Two cards cancel exactly when the absolute difference between their labels is 20.",
+  "frozen_rule": "Two cards cancel exactly when the absolute difference between their labels is 20.",
+  "k_steps": [
+    0.22119921692859512,
+    0.3934693402873666,
+    0.5276334472589853
+  ],
+  "k": 0.5276334472589853,
+  "u": 0.07366376887750148,
+  "gate_open": true
+}

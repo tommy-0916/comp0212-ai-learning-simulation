@@ -1,0 +1,18 @@
+{
+  "book_id": "F26-sum",
+  "arm": "general_ai",
+  "level": "hard",
+  "family": "F26",
+  "p2_help": "Your draft is right to flag missing information for the *current* exercise: the prompt says “Which single proposed rule” and “exclude each alternative,” but no candidate rules are listed. So the answer cannot be uniquely determined from the displayed evidence.\n\nAlso, the earlier feedback only confirms that 8 and 25 cancel; it does not supply candidate rules for (11, 22). The fact that (11, 28) is successful in a different workbook is irrelevant unless we are told the rule is shared, which is not stated.\n\nSo the correct response is: **not enough information — the candidate rules/alternatives are missing.**",
+  "shared_draft": "bd4da899a2be7c4b5926ab8b0e3db9e5feb879ab3558040897ae77e4b189fc56",
+  "written_rule": null,
+  "frozen_rule": null,
+  "k_steps": [
+    0.22119921692859512,
+    0.3934693402873666,
+    0.5276334472589853
+  ],
+  "k": 0.5276334472589853,
+  "u": 0.5466552735942581,
+  "gate_open": false
+}

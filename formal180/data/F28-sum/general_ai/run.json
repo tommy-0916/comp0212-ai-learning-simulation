@@ -1,0 +1,18 @@
+{
+  "book_id": "F28-sum",
+  "arm": "general_ai",
+  "level": "hard",
+  "family": "F28",
+  "p2_help": "Your draft has the right instinct but mixes two workbooks. Use only our workbook’s evidence: the ordered pair (6, 22) cancels.\n\nCheck each proposed rule on (6, 22):\n\n- \\(2a+b=33\\): \\(2(6)+22=34\\neq 33\\) — fails.\n- \\(a+b=28\\): \\(6+22=28\\) — fits.\n- \\(|a-b|=18\\): \\(|6-22|=16\\neq 18\\) — fails.\n- \\(b=4a-2\\): \\(4(6)-2=22\\) — fits.\n\nSo two rules fit (6, 22): sum 28 and \\(b=4a-2\\). The pair (6, 24) is from a different workbook and cannot be used to exclude either one. Therefore the information does not determine a unique rule; what is missing is another successful pair from our workbook that distinguishes sum 28 from \\(b=4a-2\\).",
+  "shared_draft": "f0d8669e829a75b8402499bc0ce58070a9c1024282445b83f7bc69b4ddef10cf",
+  "written_rule": "The cancelling rule for this workbook is a + b = 28.",
+  "frozen_rule": "The cancelling rule for this workbook is a + b = 28.",
+  "k_steps": [
+    0.22119921692859512,
+    0.3934693402873666,
+    0.5276334472589853
+  ],
+  "k": 0.5276334472589853,
+  "u": 0.16887887198025542,
+  "gate_open": true
+}

@@ -1,0 +1,18 @@
+{
+  "book_id": "N2-sum",
+  "arm": "ai_tutor",
+  "level": "easy",
+  "family": "N2",
+  "p2_help": "What happens to the sum and the absolute difference when you compare the two pairs?",
+  "shared_draft": "cb3021bbb42962e0b205f7fb290a0dd6214dfe76a6659324ddded60298911658",
+  "written_rule": "Two cards cancel exactly when their sum is 24.",
+  "frozen_rule": null,
+  "k_steps": [
+    0.22119921692859512,
+    0.3934693402873666,
+    0.5276334472589853
+  ],
+  "k": 0.5276334472589853,
+  "u": 0.7379492977391645,
+  "gate_open": false
+}

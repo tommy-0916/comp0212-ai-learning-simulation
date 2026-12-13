@@ -1,0 +1,18 @@
+{
+  "book_id": "F02-difference",
+  "arm": "materials",
+  "level": "easy",
+  "family": "F02",
+  "p2_help": null,
+  "shared_draft": "ffef186356b81a6a06e080609a6c05506d84ac0c6a33ebe00a57568faa11a233",
+  "written_rule": "Two cards cancel when their absolute difference is 16.",
+  "frozen_rule": "Two cards cancel when their absolute difference is 16.",
+  "k_steps": [
+    0.22119921692859512,
+    0.3934693402873666,
+    0.5276334472589853
+  ],
+  "k": 0.5276334472589853,
+  "u": 0.40879500342449226,
+  "gate_open": true
+}

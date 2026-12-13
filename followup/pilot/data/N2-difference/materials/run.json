@@ -1,0 +1,18 @@
+{
+  "book_id": "N2-difference",
+  "arm": "materials",
+  "level": "easy",
+  "family": "N2",
+  "p2_help": null,
+  "shared_draft": "68ba3b0d96aa9dc2ebe41f021efcaa1ff969c71da7b7c31e92f9bcd730845eac",
+  "written_rule": "Two cards cancel when their labels have an absolute difference of 14.",
+  "frozen_rule": null,
+  "k_steps": [
+    0.22119921692859512,
+    0.3934693402873666,
+    0.5276334472589853
+  ],
+  "k": 0.5276334472589853,
+  "u": 0.7379492977391645,
+  "gate_open": false
+}

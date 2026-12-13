@@ -1,0 +1,18 @@
+{
+  "book_id": "F28-difference",
+  "arm": "materials",
+  "level": "hard",
+  "family": "F28",
+  "p2_help": null,
+  "shared_draft": "dc7dbb3e72c6fb008235ab7db140d31d9c7459d0418229f2225e99bf168ffe5d",
+  "written_rule": "The cancelling rule is that the two labels sum to 28.",
+  "frozen_rule": "The cancelling rule is that the two labels sum to 28.",
+  "k_steps": [
+    0.22119921692859512,
+    0.3934693402873666,
+    0.5276334472589853
+  ],
+  "k": 0.5276334472589853,
+  "u": 0.16887887198025542,
+  "gate_open": true
+}

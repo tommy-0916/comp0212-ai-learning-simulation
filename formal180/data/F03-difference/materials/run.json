@@ -1,0 +1,18 @@
+{
+  "book_id": "F03-difference",
+  "arm": "materials",
+  "level": "easy",
+  "family": "F03",
+  "p2_help": null,
+  "shared_draft": "27cd55ab11b0c186b0065ad22c18ac8e6e145c3d717cde9480d005730c5704cb",
+  "written_rule": "Two cards cancel when their labels have an absolute difference of 20.",
+  "frozen_rule": "Two cards cancel when their labels have an absolute difference of 20.",
+  "k_steps": [
+    0.22119921692859512,
+    0.3934693402873666,
+    0.5276334472589853
+  ],
+  "k": 0.5276334472589853,
+  "u": 0.09814515443376348,
+  "gate_open": true
+}

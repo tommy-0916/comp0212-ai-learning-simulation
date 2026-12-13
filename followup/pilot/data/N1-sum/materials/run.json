@@ -1,0 +1,18 @@
+{
+  "book_id": "N1-sum",
+  "arm": "materials",
+  "level": "easy",
+  "family": "N1",
+  "p2_help": null,
+  "shared_draft": "e8a5c65c5f8f0c3df918032eecb5dedf752f438e17e609211141e999cbab4c18",
+  "written_rule": "Two cards cancel exactly when their labels sum to 18.",
+  "frozen_rule": "Two cards cancel exactly when their labels sum to 18.",
+  "k_steps": [
+    0.22119921692859512,
+    0.3934693402873666,
+    0.5276334472589853
+  ],
+  "k": 0.5276334472589853,
+  "u": 0.48034268620835907,
+  "gate_open": true
+}

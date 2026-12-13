@@ -1,0 +1,18 @@
+{
+  "book_id": "F11-difference",
+  "arm": "ai_tutor",
+  "level": "medium",
+  "family": "F11",
+  "p2_help": "When you test every proposed rule on both pairs from this workbook, which predictions agree with both observations?",
+  "shared_draft": "65ecd3c132adf9748955eafbaa1d4e09adaa19f098357e20b81f45f9c5f85504",
+  "written_rule": "Two cards cancel exactly when their labels have an absolute difference of 24.",
+  "frozen_rule": null,
+  "k_steps": [
+    0.22119921692859512,
+    0.3934693402873666,
+    0.5276334472589853
+  ],
+  "k": 0.5276334472589853,
+  "u": 0.6017385310532012,
+  "gate_open": false
+}

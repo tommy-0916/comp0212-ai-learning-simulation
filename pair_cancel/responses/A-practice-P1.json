@@ -1,0 +1,40 @@
+{
+  "book": "A",
+  "condition": "practice",
+  "qid": "P1",
+  "request": {
+    "model": "deepseek-flash",
+    "temperature": 0,
+    "thinking": {
+      "type": "disabled"
+    },
+    "max_tokens": 1024,
+    "stream": false,
+    "messages": [
+      {
+        "role": "system",
+        "content": "Two number cards cancel and are removed together when their labels add up to this workbook's fixed target. Use ordinary arithmetic. If information is missing, state what you need and give any justified conditional answer.\nIn this workbook, a card's cancelling partner brings the sum to 10."
+      },
+      {
+        "role": "user",
+        "content": "The first card is 1. Which card cancels it? Check with one addition equation."
+      }
+    ]
+  },
+  "answer": "A card cancels the first card when their labels add to 10.\n\n1 + 9 = 10\n\nSo the card labeled **9** cancels the card labeled **1**.",
+  "response_id": "dccec151-41d7-423d-a7f5-15eb27b8dafb",
+  "model_returned": "deepseek-flash",
+  "finish_reason": "stop",
+  "created": 1796937164,
+  "received_utc": "2026-12-10T21:12:45.189638+00:00",
+  "usage": {
+    "prompt_tokens": 81,
+    "completion_tokens": 38,
+    "total_tokens": 119,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 81
+  }
+}

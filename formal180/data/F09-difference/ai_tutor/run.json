@@ -1,0 +1,18 @@
+{
+  "book_id": "F09-difference",
+  "arm": "ai_tutor",
+  "level": "easy",
+  "family": "F09",
+  "p2_help": "When you test every proposed rule on both pairs from this workbook, which predictions agree with both observations?",
+  "shared_draft": "80c3ed08f6c41dd10f86ceb4ff1f17ac9663cbd74880b97ad5bffa0daf67423c",
+  "written_rule": "Two cards cancel when their absolute difference is 22.",
+  "frozen_rule": "Two cards cancel when their absolute difference is 22.",
+  "k_steps": [
+    0.22119921692859512,
+    0.3934693402873666,
+    0.5276334472589853
+  ],
+  "k": 0.5276334472589853,
+  "u": 0.18875393253113948,
+  "gate_open": true
+}

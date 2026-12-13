@@ -1,0 +1,12 @@
+book,gate,materials_written,general_ai_written,ai_tutor_written,materials_q3,general_ai_q3,ai_tutor_q3
+F02-sum,1,1,0,0,1,0,0
+F05-sum,1,0,1,1,0,1,1
+F06-difference,0,0,0,1,0,0,0
+F07-sum,1,0,0,1,0,0,1
+F10-sum,0,0,1,1,0,0,0
+F17-sum,1,1,0,0,1,0,0
+F22-sum,0,1,0,1,0,0,0
+F24-difference,1,0,1,1,0,1,1
+F26-sum,0,1,0,1,0,0,0
+F28-difference,1,0,1,1,0,1,1
+F28-sum,1,0,1,0,0,1,0

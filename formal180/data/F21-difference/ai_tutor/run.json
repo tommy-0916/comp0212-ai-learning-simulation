@@ -1,0 +1,18 @@
+{
+  "book_id": "F21-difference",
+  "arm": "ai_tutor",
+  "level": "hard",
+  "family": "F21",
+  "p2_help": "When you test every proposed rule on both pairs from this workbook, which predictions agree with both observations?",
+  "shared_draft": "e0f2efe2cf834ce4e7e8bb3dab8bde3d2d333e423e8d5c6a709875c05c05a236",
+  "written_rule": "Two cards cancel exactly when the absolute difference between their labels is 13.",
+  "frozen_rule": "Two cards cancel exactly when the absolute difference between their labels is 13.",
+  "k_steps": [
+    0.22119921692859512,
+    0.3934693402873666,
+    0.5276334472589853
+  ],
+  "k": 0.5276334472589853,
+  "u": 0.2629398111003678,
+  "gate_open": true
+}

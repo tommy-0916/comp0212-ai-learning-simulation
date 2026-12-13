@@ -1,0 +1,18 @@
+{
+  "book_id": "F11-sum",
+  "arm": "general_ai",
+  "level": "medium",
+  "family": "F11",
+  "p2_help": "Your draft catches the key point: the rule must fit **both** canceling pairs, (3, 27) and (4, 26).\n\n- Absolute difference 24: fits (3, 27) since |3−27|=24, but fails (4, 26) since |4−26|=22.\n- Twice first plus second = 33: fits (3, 27) since 2×3+27=33, but fails (4, 26) since 2×4+26=34.\n- Sum 30: fits both, since 3+27=30 and 4+26=30.\n\nSo the single rule is **sum 30**. Your final conclusion is correct; just make sure the answer states “sum 30” rather than “absolute difference 24.”",
+  "shared_draft": "1a833f265b355eee150be15ab5b4ee5199ec04c630a07df9bf3020724e3ff2ce",
+  "written_rule": "Two cards cancel exactly when their labels sum to 30.",
+  "frozen_rule": null,
+  "k_steps": [
+    0.22119921692859512,
+    0.3934693402873666,
+    0.5276334472589853
+  ],
+  "k": 0.5276334472589853,
+  "u": 0.6017385310532012,
+  "gate_open": false
+}

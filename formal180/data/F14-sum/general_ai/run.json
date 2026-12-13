@@ -1,0 +1,18 @@
+{
+  "book_id": "F14-sum",
+  "arm": "general_ai",
+  "level": "medium",
+  "family": "F14",
+  "p2_help": "Your answer is correct: the single rule is **sum = 27**.\n\nCheck on (6, 21):\n- \\(2(6)+21=33\\neq 32\\) → exclude “twice first plus second equals 32.”\n- \\(6+21=27\\) → fits.\n- \\(|6-21|=15\\neq 17\\) → exclude “absolute difference 17.”\n\nAlso, (5, 22) fits the sum rule: \\(5+22=27\\). So the sum rule is the one consistent with both displayed cancelling pairs.",
+  "shared_draft": "1585733a4eb792e2b2f4e9acd5162df3da41a1e7fea63cda9c25b88ca0db9cca",
+  "written_rule": "Two cards cancel exactly when their labels sum to 27.",
+  "frozen_rule": null,
+  "k_steps": [
+    0.22119921692859512,
+    0.3934693402873666,
+    0.5276334472589853
+  ],
+  "k": 0.5276334472589853,
+  "u": 0.7921553935391427,
+  "gate_open": false
+}

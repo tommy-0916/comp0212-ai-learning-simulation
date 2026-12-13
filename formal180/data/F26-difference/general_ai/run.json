@@ -1,0 +1,18 @@
+{
+  "book_id": "F26-difference",
+  "arm": "general_ai",
+  "level": "hard",
+  "family": "F26",
+  "p2_help": "Your answer is close, but the reasoning about the alternatives is muddled.\n\n- **Absolute difference 17:** fits our pair (11, 28), since |28 − 11| = 17. ✅\n- **Sum 33:** fails our pair, since 11 + 28 = 39 ≠ 33. ❌\n- **Twice the first plus the second equals 41:** fails our pair, since 2·11 + 28 = 50 ≠ 41. ❌\n\nSo the single rule that fits our workbook is **absolute difference 17**.\n\nOne correction: you don’t need the other workbook’s pair (11, 22) to exclude the alternatives—our pair (11, 28) already excludes both sum 33 and 2·first + second = 41. Also, avoid saying sum 33 “fits (11,22) but not (11,28)” as if that were the exclusion method; the exclusion should be based on our workbook’s cancelling pair.",
+  "shared_draft": "a9f443acf51133ec3d7ba06539a76fd7fd8f85031d012911bc2b0f52128d62da",
+  "written_rule": "Two cards cancel exactly when the absolute difference between their labels is 17.",
+  "frozen_rule": null,
+  "k_steps": [
+    0.22119921692859512,
+    0.3934693402873666,
+    0.5276334472589853
+  ],
+  "k": 0.5276334472589853,
+  "u": 0.5466552735942581,
+  "gate_open": false
+}

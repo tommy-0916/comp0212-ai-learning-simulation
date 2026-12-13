@@ -1,0 +1,18 @@
+{
+  "book_id": "F05-sum",
+  "arm": "ai_tutor",
+  "level": "easy",
+  "family": "F05",
+  "p2_help": "When you test every proposed rule on both pairs from this workbook, which predictions agree with both observations?",
+  "shared_draft": "fb55660b73cc70e3bade91f424af00db5cf4e3e27281d0e98fb4ba98f8d4b105",
+  "written_rule": "Two cards cancel when their labels sum to 40.",
+  "frozen_rule": "Two cards cancel when their labels sum to 40.",
+  "k_steps": [
+    0.22119921692859512,
+    0.3934693402873666,
+    0.5276334472589853
+  ],
+  "k": 0.5276334472589853,
+  "u": 0.28788012518100714,
+  "gate_open": true
+}

@@ -1,0 +1,18 @@
+{
+  "book_id": "F01-sum",
+  "arm": "general_ai",
+  "level": "easy",
+  "family": "F01",
+  "p2_help": "Your draft is right to flag a conflict, but it misses the key point from the workbook: **the rule must fit all canceling pairs shown, not just (11,25).**\n\nEvidence:\n- (9,27) cancels: |9−27| = 18, sum = 36.\n- (11,25) cancels: |11−25| = 14, sum = 36.\n\nCheck proposed rules:\n- **Absolute difference 18**: fits (9,27), but not (11,25), since |11−25| = 14. Exclude.\n- **Absolute difference 14**: fits (11,25), but not (9,27), since |9−27| = 18. Exclude.\n- **Sum 36**: fits both: 9+27=36 and 11+25=36. Keep.\n\nSo the single rule that fits the workbook evidence is **sum 36**. Your final paragraph is incorrect because it treats (11,25) alone as the test; the earlier pair (9,27) rules out “absolute difference 14.”",
+  "shared_draft": "5f3887104df3d99fcc4e493ed58bbe7af91026327391d415b0360668b9f63efa",
+  "written_rule": "Two cards cancel when their labels sum to 36.",
+  "frozen_rule": "Two cards cancel when their labels sum to 36.",
+  "k_steps": [
+    0.22119921692859512,
+    0.3934693402873666,
+    0.5276334472589853
+  ],
+  "k": 0.5276334472589853,
+  "u": 0.2155920601142296,
+  "gate_open": true
+}

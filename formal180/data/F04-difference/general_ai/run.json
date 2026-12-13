@@ -1,0 +1,18 @@
+{
+  "book_id": "F04-difference",
+  "arm": "general_ai",
+  "level": "easy",
+  "family": "F04",
+  "p2_help": "Your answer is correct: **absolute difference 15** is the single rule that fits both workbook examples.\n\n- For (2, 17): |2 − 17| = 15 ✓, and 2 + 17 = 19 ✓ (so both rules fit this pair).\n- For (4, 19): |4 − 19| = 15 ✓, but 4 + 19 = 23 ≠ 19 ✗.\n\nSo the sum-19 rule is excluded by (4, 19), while absolute difference 15 fits both. Your explanation already does this correctly.",
+  "shared_draft": "26d4dc6103992cbfaa8d05dae44d4e8459dce050924565592b26eac2c8a0d5a4",
+  "written_rule": "Two cards cancel when their labels have an absolute difference of 15.",
+  "frozen_rule": "Two cards cancel when their labels have an absolute difference of 15.",
+  "k_steps": [
+    0.22119921692859512,
+    0.3934693402873666,
+    0.5276334472589853
+  ],
+  "k": 0.5276334472589853,
+  "u": 0.45845843323848356,
+  "gate_open": true
+}

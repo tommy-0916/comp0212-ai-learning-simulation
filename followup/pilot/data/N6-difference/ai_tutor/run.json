@@ -1,0 +1,18 @@
+{
+  "book_id": "N6-difference",
+  "arm": "ai_tutor",
+  "level": "hard",
+  "family": "N6",
+  "p2_help": "What happens to the sum and the absolute difference when you compare the two pairs?",
+  "shared_draft": "aff28b286f8ad0d18361104d4c768ee6dd271b3818033efe6fd97c0264f7307f",
+  "written_rule": "Two cards cancel exactly when the absolute difference between their labels is 20.",
+  "frozen_rule": "Two cards cancel exactly when the absolute difference between their labels is 20.",
+  "k_steps": [
+    0.22119921692859512,
+    0.3934693402873666,
+    0.5276334472589853
+  ],
+  "k": 0.5276334472589853,
+  "u": 0.07366376887750148,
+  "gate_open": true
+}

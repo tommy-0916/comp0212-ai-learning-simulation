@@ -1,0 +1,18 @@
+{
+  "book_id": "N3-sum",
+  "arm": "general_ai",
+  "level": "medium",
+  "family": "N3",
+  "p2_help": "Your draft is inconsistent: you first say “twice the first label plus the second equals 30,” then conclude “sum 25.”\n\nUsing the workbook evidence:\n\n- (3, 22): sum = 25, |3−22| = 19, 2×3+22 = 28 — all three proposed rules fit this pair.\n- (5, 20): sum = 25, |5−20| = 15, 2×5+20 = 30.\n\nSo for (5, 20):\n\n- “sum 25” fits.\n- “absolute difference 19” fails (15 ≠ 19).\n- “twice the first plus the second equals 28” fails (30 ≠ 28).\n\nTherefore the single proposed rule that fits both workbook examples is **sum 25**. Your final conclusion is correct, but remove the “equals 30” answer and the confused wording.",
+  "shared_draft": "54d67ed6f6011dbc8e527eb62f3998749f4a50f987cb5eb6d2b28360263ac8d7",
+  "written_rule": "Two cards cancel exactly when their labels sum to 25.",
+  "frozen_rule": null,
+  "k_steps": [
+    0.22119921692859512,
+    0.3934693402873666,
+    0.5276334472589853
+  ],
+  "k": 0.5276334472589853,
+  "u": 0.6369434653071518,
+  "gate_open": false
+}

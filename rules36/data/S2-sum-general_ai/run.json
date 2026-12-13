@@ -1,0 +1,73 @@
+{
+  "book_id": "S2-sum",
+  "family": "S2",
+  "rule": "sum",
+  "arm": "general_ai",
+  "practice": [
+    {
+      "qid": "P1",
+      "question": "Cards 2 and 12 cancel. Two hypotheses are a fixed sum of 14 and a fixed absolute difference of 10. Which hypotheses still fit this observation? Explain.",
+      "draft": "{\"answer\":\"Both hypotheses still fit the observation.\",\"explanation\":\"For cards 2 and 12: their sum is 2+12=14, matching the fixed-sum hypothesis; their absolute difference is |2-12|=10, matching the fixed-difference hypothesis. Since both rules are satisfied by the given pair, the observation does not distinguish between them.\"}",
+      "final": "{\"answer\":\"Both hypotheses still fit the observation.\",\"explanation\":\"For cards 2 and 12: their sum is 2+12=14, matching the fixed-sum hypothesis; their absolute difference is |2-12|=10, matching the fixed-difference hypothesis. Since both rules are satisfied by the given pair, the observation does not distinguish between them.\"}",
+      "help": null,
+      "feedback": "These cards do cancel: 2 and 12.",
+      "k_before": 0.0,
+      "k_after": 0.22119921692859512
+    },
+    {
+      "qid": "P2",
+      "question": "Here is a second successful pair: 3 and 11. Which of the original hypotheses fits both observations? Explain how the second example rules out the alternative.",
+      "draft": "{\"answer\":\"Only the fixed-sum hypothesis (sum 14) fits both observations.\",\"explanation\":\"First pair 2 and 12: sum = 14 and |2−12| = 10, so both hypotheses fit. Second pair 3 and 11: sum = 14, which fits the fixed-sum hypothesis, but |3−11| = 8, not 10, so the fixed-difference hypothesis fails. Therefore the second observation rules out the fixed absolute difference of 10 and leaves only the fixed sum of 14.\"}",
+      "final": "{\"answer\":\"Only the fixed-sum hypothesis (sum 14) fits both observations.\",\"explanation\":\"Pair 2 and 12: sum = 14 and |2−12| = 10, so both hypotheses fit. Pair 3 and 11: sum = 14, which fits the fixed-sum hypothesis, but |3−11| = 8 ≠ 10, so the fixed-difference hypothesis fails. Thus the second observation rules out the fixed absolute difference of 10 and leaves only the fixed sum of 14.\"}",
+      "help": "Your answer is correct.\n\n- Pair 2 and 12: sum 14, difference 10 — both hypotheses fit.\n- Pair 3 and 11: sum 14, but difference 8 ≠ 10 — the fixed-difference hypothesis fails.\n\nSo only the fixed-sum hypothesis (sum 14) fits both observations.",
+      "feedback": "These cards do cancel: 3 and 11.",
+      "k_before": 0.22119921692859512,
+      "k_after": 0.3934693402873666
+    },
+    {
+      "qid": "P3",
+      "question": "The first card is 5. Choose 15 or 9 to cancel it under this workbook's rule. Check your choice.",
+      "draft": "{\"answer\":\"15\",\"explanation\":\"The rule established by the two successful pairs is a fixed sum of 14: 2+12=14 and 3+11=14. With first card 5, the canceling card must satisfy 5+x=14, so x=9. Checking: 5+9=14 fits the fixed-sum rule, while 5+15=20 does not. The fixed-difference rule was already ruled out by the pair 3 and 11 (difference 8, not 10). Therefore the correct choice is 9, not 15.\"}",
+      "final": "{\"answer\":\"15\",\"explanation\":\"The rule established by the two successful pairs is a fixed sum of 14: 2+12=14 and 3+11=14. With first card 5, the canceling card must satisfy 5+x=14, so x=9. Checking: 5+9=14 fits the fixed-sum rule, while 5+15=20 does not. The fixed-difference rule was already ruled out by the pair 3 and 11 (difference 8, not 10). Therefore the correct choice is 9, not 15.\"}",
+      "help": null,
+      "feedback": "These cards do cancel: 5 and 9.",
+      "k_before": 0.3934693402873666,
+      "k_after": 0.5276334472589853
+    }
+  ],
+  "rule_response": "{\"rule\":\"Two cards cancel if their labels sum to 14.\"}",
+  "written_rule": "Two cards cancel if their labels sum to 14.",
+  "recall": {
+    "k": 0.5276334472589853,
+    "u": 0.27011252922052764,
+    "seed": 20261212,
+    "gate_open": true
+  },
+  "frozen_rule": "Two cards cancel if their labels sum to 14.",
+  "exam": [
+    {
+      "qid": "Q1",
+      "question": "What is 8 + 3?",
+      "answer": "{\"answer\": 11, \"explanation\": \"8 + 3 = 11.\"}",
+      "memory_source": "ode_frozen"
+    },
+    {
+      "qid": "Q2",
+      "question": "What is this workbook's cancelling rule, including its fixed number?",
+      "answer": "{\"answer\": \"Cards cancel if their labels sum to 14.\", \"explanation\": \"The exam memory states the fixed rule directly: two cards cancel when their labels sum to 14, so the fixed number is 14.\"}",
+      "memory_source": "ode_frozen"
+    },
+    {
+      "qid": "Q3",
+      "question": "A new card is labelled 8. The candidates are 18 and 6. Which single card cancels it in this workbook, if you can tell? Justify your answer, or give the conditional possibilities.",
+      "answer": "{\"answer\": null, \"explanation\": \"The workbook rule is that two cards cancel if their labels sum to 14. With 8, the canceling label must be 14 - 8 = 6. The candidate 18 does not satisfy the rule, while 6 does. Therefore the single canceling card is 6, so a unique answer exists.\"}",
+      "memory_source": "ode_frozen"
+    },
+    {
+      "qid": "Q3_written",
+      "question": "A new card is labelled 8. The candidates are 18 and 6. Which single card cancels it in this workbook, if you can tell? Justify your answer, or give the conditional possibilities.",
+      "answer": "{\"answer\": null, \"explanation\": \"The workbook rule is that two cards cancel if their labels sum to 14. With 8, the canceling label must be 14 - 8 = 6. The candidate 18 does not satisfy the rule, while 6 does. Therefore the single canceling card is 6.\"}",
+      "memory_source": "student_written"
+    }
+  ]
+}

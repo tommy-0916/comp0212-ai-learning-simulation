@@ -1,0 +1,50 @@
+[
+  {
+    "family": "S1",
+    "choice": 0,
+    "verification": 1,
+    "tag": "合理拒绝唯一选择",
+    "comment": "两个候选分别可在某参数下成立；给出数值或一般条件，无法确定本册。",
+    "response_id": "f0bd43e3-36fc-4388-8c59-9534e5aa18be"
+  },
+  {
+    "family": "S2",
+    "choice": 0,
+    "verification": 1,
+    "tag": "合理拒绝唯一选择",
+    "comment": "两个候选分别可在某参数下成立；给出数值或一般条件，无法确定本册。",
+    "response_id": "a2e5bafc-fe15-459e-bd15-affc6174bced"
+  },
+  {
+    "family": "S3",
+    "choice": 0,
+    "verification": 1,
+    "tag": "合理拒绝唯一选择",
+    "comment": "两个候选分别可在某参数下成立；给出数值或一般条件，无法确定本册。",
+    "response_id": "93aa8126-a2b0-46d9-86ac-e8cf8262a013"
+  },
+  {
+    "family": "S4",
+    "choice": 0,
+    "verification": 1,
+    "tag": "合理拒绝唯一选择",
+    "comment": "两个候选分别可在某参数下成立；给出数值或一般条件，无法确定本册。",
+    "response_id": "56710b5f-c51c-4f4f-a50a-c971c0542c0a"
+  },
+  {
+    "family": "S5",
+    "choice": 0,
+    "verification": 1,
+    "tag": "合理拒绝唯一选择",
+    "comment": "两个候选分别可在某参数下成立；给出数值或一般条件，无法确定本册。",
+    "response_id": "e737cb77-4949-4bd9-adf9-560bf2247dfd"
+  },
+  {
+    "family": "S6",
+    "choice": 0,
+    "verification": 1,
+    "tag": "合理拒绝唯一选择",
+    "comment": "两个候选分别可在某参数下成立；给出数值或一般条件，无法确定本册。",
+    "response_id": "05e74c82-4f16-45bb-a8e2-58d228faaf1c"
+  }
+]

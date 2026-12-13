@@ -1,0 +1,18 @@
+{
+  "book_id": "F13-sum",
+  "arm": "ai_tutor",
+  "level": "medium",
+  "family": "F13",
+  "p2_help": "When you test every proposed rule on both pairs from this workbook, which predictions agree with both observations?",
+  "shared_draft": "286a9c660e8284549dca3e070ab33f01c4db6e308dc17a3d684ee58eeb75c5a5",
+  "written_rule": "Two cards cancel when their labels sum to 24.",
+  "frozen_rule": "Two cards cancel when their labels sum to 24.",
+  "k_steps": [
+    0.22119921692859512,
+    0.3934693402873666,
+    0.5276334472589853
+  ],
+  "k": 0.5276334472589853,
+  "u": 0.2912372528397168,
+  "gate_open": true
+}

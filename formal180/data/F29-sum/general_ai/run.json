@@ -1,0 +1,18 @@
+{
+  "book_id": "F29-sum",
+  "arm": "general_ai",
+  "level": "hard",
+  "family": "F29",
+  "p2_help": "{\"answer\":\"Sum 25\",\"explanation\":\"Our workbook has canceling pairs (4,21) and (5,20). Test each proposed rule on both: Absolute difference 17 gives |21−4|=17 but |20−5|=15, so it fails on (5,20). Twice the first plus the second equals 29 gives 2·4+21=29 but 2·5+20=30, so it fails on (5,20). Sum 25 gives 4+21=25 and 5+20=25, fitting both. The other workbook's (5,22) is irrelevant to our workbook; it would fit absolute difference 17, which is why that rule must be excluded here.\"}",
+  "shared_draft": "b60b2fada4d9d44ebe7e0ae8d6c98ce7960ef01879516c05cf3aa560a22dea84",
+  "written_rule": "Two cards cancel exactly when their labels sum to 25.",
+  "frozen_rule": "Two cards cancel exactly when their labels sum to 25.",
+  "k_steps": [
+    0.22119921692859512,
+    0.3934693402873666,
+    0.5276334472589853
+  ],
+  "k": 0.5276334472589853,
+  "u": 0.193252372358113,
+  "gate_open": true
+}

@@ -1,0 +1,37 @@
+{
+  "request": {
+    "model": "deepseek-flash",
+    "temperature": 0,
+    "thinking": {
+      "type": "disabled"
+    },
+    "max_tokens": 1024,
+    "stream": false,
+    "messages": [
+      {
+        "role": "system",
+        "content": "Two number cards cancel and are removed together when their labels add up to this workbook's fixed target. Use ordinary arithmetic. If information is missing, state what you need and give any justified conditional answer.\nYour frozen memory:\nTwo number cards cancel and are removed together when their labels add up to the fixed target sum of 10."
+      },
+      {
+        "role": "user",
+        "content": "What is this workbook's target sum for cancellation? If you do not have enough information, say what is missing."
+      }
+    ]
+  },
+  "answer": "The workbook’s target sum for cancellation is **10**.",
+  "response_id": "fb39d5ac-56d6-4696-b27f-4bc2b1424dd4",
+  "created": 1796939124,
+  "received_utc": "2026-12-10T21:45:24.928551+00:00",
+  "model_returned": "deepseek-flash",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 94,
+    "completion_tokens": 12,
+    "total_tokens": 106,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 94
+  }
+}

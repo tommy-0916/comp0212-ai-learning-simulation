@@ -1,0 +1,18 @@
+{
+  "book_id": "F24-sum",
+  "arm": "general_ai",
+  "level": "hard",
+  "family": "F24",
+  "p2_help": "Your answer is close, but the reasoning needs one correction: the question asks which **single proposed rule** fits **our workbook**, and you should use the displayed evidence from this workbook. The pair (9, 23) is from a different workbook, so it should not be used to test our rule.\n\nFor our workbook pair (9, 21):\n\n- Sum: \\(9+21=30\\), not 12.\n- Twice first plus second: \\(2\\times 9+21=39\\), not 12.\n- Absolute difference: \\(|9-21|=12\\).\n\nSo **absolute difference 12** is the only one of the three proposed rules that fits our workbook pair (9, 21).\n\nHowever, your explanation says “sum = 30, not 12” and “twice first plus second = 39, not 12,” which is a bit misleading: those alternatives are not rules “equal to 12.” They are separate proposed rules. You should say:\n\n- “Sum 30” would require \\(9+21=30\\), which is true, so it is **not excluded** by (9, 21) alone.\n- “Twice first plus second equals 38” would require \\(2\\times9+21=38\\), but it gives 39, so it is excluded.\n- “Absolute difference 14” would require \\(|9-21|=14\\), but it gives 12, so it is excluded.\n\nSo the evidence from (9, 21) alone does **not** uniquely determine “absolute difference 12”; it also fits “sum 30.” The missing information is the rule that excludes “sum 30” using the workbook’s fixed rule. Therefore, based only on the displayed evidence, the unique answer is not determined.",
+  "shared_draft": "d6eaf1b16dceb7d4fe634cdf66ad638d9c0b6463f801d99a14c32a7e30979561",
+  "written_rule": "The cancelling rule for this workbook is that the two labels sum to 30.",
+  "frozen_rule": "The cancelling rule for this workbook is that the two labels sum to 30.",
+  "k_steps": [
+    0.22119921692859512,
+    0.3934693402873666,
+    0.5276334472589853
+  ],
+  "k": 0.5276334472589853,
+  "u": 0.007136951460732233,
+  "gate_open": true
+}

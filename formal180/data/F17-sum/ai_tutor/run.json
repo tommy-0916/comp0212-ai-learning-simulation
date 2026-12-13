@@ -1,0 +1,18 @@
+{
+  "book_id": "F17-sum",
+  "arm": "ai_tutor",
+  "level": "medium",
+  "family": "F17",
+  "p2_help": "When you test every proposed rule on both pairs from this workbook, which predictions agree with both observations?",
+  "shared_draft": "973b44b269ffa441a5db8152eabccd15ec7ce7664e3be1733a405e3cf2bf2d32",
+  "written_rule": "Two cards cancel when the absolute difference between their labels is 23.",
+  "frozen_rule": "Two cards cancel when the absolute difference between their labels is 23.",
+  "k_steps": [
+    0.22119921692859512,
+    0.3934693402873666,
+    0.5276334472589853
+  ],
+  "k": 0.5276334472589853,
+  "u": 0.10744671769864356,
+  "gate_open": true
+}

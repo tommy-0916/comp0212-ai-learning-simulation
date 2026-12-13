@@ -1,0 +1,40 @@
+{
+  "request": {
+    "model": "deepseek-flash",
+    "temperature": 0,
+    "thinking": {
+      "type": "disabled"
+    },
+    "max_tokens": 1024,
+    "stream": false,
+    "messages": [
+      {
+        "role": "system",
+        "content": "Each successful card pair in this workbook follows one fixed rule on its labels. Use only evidence from this workbook. You may do ordinary arithmetic. If the information does not determine a unique answer, say what is missing. Return JSON with two fields: \"answer\" (your final choice or result, or null only if undetermined) and \"explanation\" (a short, checkable justification). Keep your final choice consistent with your explanation.\nYour exam memory:\nTwo cards cancel exactly when the absolute difference between their labels is 24."
+      },
+      {
+        "role": "user",
+        "content": "What is 8 + 3?"
+      }
+    ],
+    "response_format": {
+      "type": "json_object"
+    }
+  },
+  "answer": "{\"answer\": 11, \"explanation\": \"Ordinary arithmetic: 8 + 3 = 11.\"}",
+  "response_id": "b74f5aa2-03f8-48dc-ab1f-c2af6fb132dc",
+  "created": 1797096773,
+  "received_utc": "2026-12-12T17:32:54.395402+00:00",
+  "model_returned": "deepseek-flash",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 142,
+    "completion_tokens": 25,
+    "total_tokens": 167,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 142
+  }
+}

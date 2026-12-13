@@ -1,0 +1,40 @@
+{
+  "book": "A",
+  "condition": "practice",
+  "qid": "P1",
+  "request": {
+    "model": "deepseek-flash",
+    "temperature": 0,
+    "thinking": {
+      "type": "disabled"
+    },
+    "max_tokens": 1024,
+    "stream": false,
+    "messages": [
+      {
+        "role": "system",
+        "content": "Solve the real-number practice problem. Use this button legend.\n○[n] means add n. △[n] means subtract n."
+      },
+      {
+        "role": "user",
+        "content": "Fill the blank: 4 + ___ = 0. Give the signed number and the matching button command."
+      }
+    ]
+  },
+  "answer": "4 + ___ = 0  \nBlank = **−4**  \nButton command: **△[4]**",
+  "response_id": "586b6115-de50-493d-8f2d-a912b6fd7375",
+  "model_returned": "deepseek-flash",
+  "finish_reason": "stop",
+  "created": 1796936656,
+  "received_utc": "2026-12-10T21:04:17.001769+00:00",
+  "usage": {
+    "prompt_tokens": 55,
+    "completion_tokens": 22,
+    "total_tokens": 77,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 55
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "book_id": "F16-sum",
+  "arm": "materials",
+  "level": "medium",
+  "family": "F16",
+  "p2_help": null,
+  "shared_draft": "84263c1baf06c33c2ae1827faa0c5ba8aa27bef8c2930819290513c832a9ab33",
+  "written_rule": "Two cards cancel when their labels sum to 32.",
+  "frozen_rule": "Two cards cancel when their labels sum to 32.",
+  "k_steps": [
+    0.22119921692859512,
+    0.3934693402873666,
+    0.5276334472589853
+  ],
+  "k": 0.5276334472589853,
+  "u": 0.2222075331304969,
+  "gate_open": true
+}

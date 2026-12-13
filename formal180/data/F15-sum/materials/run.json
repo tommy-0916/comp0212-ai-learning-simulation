@@ -1,0 +1,18 @@
+{
+  "book_id": "F15-sum",
+  "arm": "materials",
+  "level": "medium",
+  "family": "F15",
+  "p2_help": null,
+  "shared_draft": "fd77e0550f33ca51483dc9d88a4bf5fa64cc8cd2fcac1be1eba5cfc74ab322f4",
+  "written_rule": "Two cards cancel when the sum of their labels equals 35.",
+  "frozen_rule": null,
+  "k_steps": [
+    0.22119921692859512,
+    0.3934693402873666,
+    0.5276334472589853
+  ],
+  "k": 0.5276334472589853,
+  "u": 0.6536013712407527,
+  "gate_open": false
+}

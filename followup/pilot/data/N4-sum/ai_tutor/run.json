@@ -1,0 +1,18 @@
+{
+  "book_id": "N4-sum",
+  "arm": "ai_tutor",
+  "level": "medium",
+  "family": "N4",
+  "p2_help": "What happens to the sum and the absolute difference when you compare the two pairs?",
+  "shared_draft": "acc8f6db0d5ab4833761d84e52a24acce9e23ed529749a253175d137fc7bac38",
+  "written_rule": "Two cards cancel exactly when their labels sum to 29.",
+  "frozen_rule": "Two cards cancel exactly when their labels sum to 29.",
+  "k_steps": [
+    0.22119921692859512,
+    0.3934693402873666,
+    0.5276334472589853
+  ],
+  "k": 0.5276334472589853,
+  "u": 0.10578179711321067,
+  "gate_open": true
+}

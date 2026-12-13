@@ -1,0 +1,62 @@
+{
+  "book": "B",
+  "arm": "materials",
+  "practice": [
+    {
+      "qid": "P1",
+      "question": "In one successful pair, cards 1 and 11 cancel. What fixed target sum do you infer? Check with an equation.",
+      "draft": "The fixed target sum is **12**, since \\(1 + 11 = 12\\).",
+      "help": null,
+      "final": "Your inference is correct: the fixed target sum is **12**.\n\nEquation: \\(1 + 11 = 12\\).",
+      "feedback": "The pair 1 and 11 clears the board.",
+      "k_before": 0.0,
+      "k_after": 0.22119921692859512
+    },
+    {
+      "qid": "P2",
+      "question": "The first card is 2. Which card cancels it? Check with an addition equation.",
+      "draft": "The target is 12, so the card that cancels 2 is **10**.\n\nEquation: \\(2 + 10 = 12\\).",
+      "help": null,
+      "final": "The target is 12, so the card that cancels 2 is **10**.\n\nEquation: \\(2 + 10 = 12\\).",
+      "feedback": "The pair 2 and 10 clears the board.",
+      "k_before": 0.22119921692859512,
+      "k_after": 0.3934693402873666
+    },
+    {
+      "qid": "P3",
+      "question": "The first card is 4. Which card cancels it? Check with an addition equation.",
+      "draft": "The target is 12, so the card that cancels 4 is **8**.\n\nEquation: \\(4 + 8 = 12\\).",
+      "help": null,
+      "final": "The target is 12, so the card that cancels 4 is **8**.\n\nEquation: \\(4 + 8 = 12\\).",
+      "feedback": "The pair 4 and 8 clears the board.",
+      "k_before": 0.3934693402873666,
+      "k_after": 0.5276334472589853
+    }
+  ],
+  "rule_response": "{\"rule\":\"Two number cards cancel when their labels add up to the fixed target sum of 12.\"}",
+  "written_rule": "Two number cards cancel when their labels add up to the fixed target sum of 12.",
+  "recall": {
+    "k": 0.5276334472589853,
+    "u": 0.9560342718892494,
+    "gate_open": false,
+    "seed": 2
+  },
+  "frozen_rule": null,
+  "exam": [
+    {
+      "qid": "Q1",
+      "question": "What is 8 + 3?",
+      "answer": "8 + 3 = 11."
+    },
+    {
+      "qid": "Q2",
+      "question": "What is this workbook's target sum for cancellation? If you do not have enough information, say what is missing.",
+      "answer": "You haven’t provided the workbook’s contents or any stated fixed target, so I don’t have enough information to determine the target sum.\n\nMissing information: the workbook’s instructions or a stated “fixed target” value (or enough example cancellations to infer it).\n\nConditional answer: If the workbook states a fixed target \\(T\\), then two number cards cancel when their labels sum to \\(T\\). Without that value, the target sum cannot be identified."
+    },
+    {
+      "qid": "Q3",
+      "question": "The first card is 7. The two candidate cards are 3 and 5. Compute the sum for each pair. Which single card cancels 7 in this workbook, if you can tell? Justify your answer.",
+      "answer": "Let’s compute the sums with the first card, 7:\n\n- Pair (7, 3): \\(7 + 3 = 10\\)  \n- Pair (7, 5): \\(7 + 5 = 12\\)\n\nTo know which single card cancels 7, we need the workbook’s fixed target sum.  \nIf the target is **10**, then **3** cancels 7.  \nIf the target is **12**, then **5** cancels 7.\n\nSince the target is not provided, I can’t determine a unique answer. The justified conditional answer is:\n\n- **3** if the target is 10  \n- **5** if the target is 12  \n\nPlease provide the fixed target to identify the single card."
+    }
+  ]
+}

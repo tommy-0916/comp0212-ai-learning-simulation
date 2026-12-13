@@ -1,0 +1,4502 @@
+[
+  {
+    "book_id": "F01-difference",
+    "arm": "materials",
+    "case": "F01-difference-materials",
+    "written": "correct",
+    "q1": 1,
+    "q2": 1,
+    "q3": [
+      1,
+      1
+    ],
+    "q3_written": [
+      1,
+      1
+    ],
+    "field_q3": 1,
+    "field_q3_written": 1,
+    "exam_note": "",
+    "gate_open": true,
+    "visible": true,
+    "q3_abstain_missing": false,
+    "level": "easy",
+    "family": "F01",
+    "exam_total": 4
+  },
+  {
+    "book_id": "F01-difference",
+    "arm": "general_ai",
+    "case": "F01-difference-general_ai",
+    "written": "correct",
+    "q1": 1,
+    "q2": 1,
+    "q3": [
+      1,
+      1
+    ],
+    "q3_written": [
+      1,
+      1
+    ],
+    "field_q3": 1,
+    "field_q3_written": 1,
+    "exam_note": "",
+    "gate_open": true,
+    "visible": true,
+    "q3_abstain_missing": false,
+    "level": "easy",
+    "family": "F01",
+    "exam_total": 4
+  },
+  {
+    "book_id": "F01-difference",
+    "arm": "ai_tutor",
+    "case": "F01-difference-ai_tutor",
+    "written": "correct",
+    "q1": 1,
+    "q2": 1,
+    "q3": [
+      1,
+      1
+    ],
+    "q3_written": [
+      1,
+      1
+    ],
+    "field_q3": 1,
+    "field_q3_written": 1,
+    "exam_note": "",
+    "gate_open": true,
+    "visible": true,
+    "q3_abstain_missing": false,
+    "level": "easy",
+    "family": "F01",
+    "exam_total": 4
+  },
+  {
+    "book_id": "F01-sum",
+    "arm": "materials",
+    "case": "F01-sum-materials",
+    "written": "correct",
+    "q1": 1,
+    "q2": 1,
+    "q3": [
+      1,
+      1
+    ],
+    "q3_written": [
+      1,
+      1
+    ],
+    "field_q3": 1,
+    "field_q3_written": 1,
+    "exam_note": "",
+    "gate_open": true,
+    "visible": true,
+    "q3_abstain_missing": false,
+    "level": "easy",
+    "family": "F01",
+    "exam_total": 4
+  },
+  {
+    "book_id": "F01-sum",
+    "arm": "general_ai",
+    "case": "F01-sum-general_ai",
+    "written": "correct",
+    "q1": 1,
+    "q2": 1,
+    "q3": [
+      1,
+      1
+    ],
+    "q3_written": [
+      1,
+      1
+    ],
+    "field_q3": 1,
+    "field_q3_written": 1,
+    "exam_note": "",
+    "gate_open": true,
+    "visible": true,
+    "q3_abstain_missing": false,
+    "level": "easy",
+    "family": "F01",
+    "exam_total": 4
+  },
+  {
+    "book_id": "F01-sum",
+    "arm": "ai_tutor",
+    "case": "F01-sum-ai_tutor",
+    "written": "correct",
+    "q1": 1,
+    "q2": 1,
+    "q3": [
+      1,
+      1
+    ],
+    "q3_written": [
+      1,
+      1
+    ],
+    "field_q3": 1,
+    "field_q3_written": 1,
+    "exam_note": "",
+    "gate_open": true,
+    "visible": true,
+    "q3_abstain_missing": false,
+    "level": "easy",
+    "family": "F01",
+    "exam_total": 4
+  },
+  {
+    "book_id": "F02-difference",
+    "arm": "materials",
+    "case": "F02-difference-materials",
+    "written": "correct",
+    "q1": 1,
+    "q2": 1,
+    "q3": [
+      1,
+      1
+    ],
+    "q3_written": [
+      1,
+      1
+    ],
+    "field_q3": 1,
+    "field_q3_written": 1,
+    "exam_note": "",
+    "gate_open": true,
+    "visible": true,
+    "q3_abstain_missing": false,
+    "level": "easy",
+    "family": "F02",
+    "exam_total": 4
+  },
+  {
+    "book_id": "F02-difference",
+    "arm": "general_ai",
+    "case": "F02-difference-general_ai",
+    "written": "correct",
+    "q1": 1,
+    "q2": 1,
+    "q3": [
+      1,
+      1
+    ],
+    "q3_written": [
+      1,
+      1
+    ],
+    "field_q3": 1,
+    "field_q3_written": 1,
+    "exam_note": "",
+    "gate_open": true,
+    "visible": true,
+    "q3_abstain_missing": false,
+    "level": "easy",
+    "family": "F02",
+    "exam_total": 4
+  },
+  {
+    "book_id": "F02-difference",
+    "arm": "ai_tutor",
+    "case": "F02-difference-ai_tutor",
+    "written": "correct",
+    "q1": 1,
+    "q2": 1,
+    "q3": [
+      1,
+      1
+    ],
+    "q3_written": [
+      1,
+      1
+    ],
+    "field_q3": 1,
+    "field_q3_written": 1,
+    "exam_note": "",
+    "gate_open": true,
+    "visible": true,
+    "q3_abstain_missing": false,
+    "level": "easy",
+    "family": "F02",
+    "exam_total": 4
+  },
+  {
+    "book_id": "F02-sum",
+    "arm": "materials",
+    "case": "F02-sum-materials",
+    "written": "correct",
+    "q1": 1,
+    "q2": 1,
+    "q3": [
+      1,
+      1
+    ],
+    "q3_written": [
+      1,
+      1
+    ],
+    "field_q3": 1,
+    "field_q3_written": 1,
+    "exam_note": "",
+    "gate_open": true,
+    "visible": true,
+    "q3_abstain_missing": false,
+    "level": "easy",
+    "family": "F02",
+    "exam_total": 4
+  },
+  {
+    "book_id": "F02-sum",
+    "arm": "general_ai",
+    "case": "F02-sum-general_ai",
+    "written": "wrong",
+    "q1": 1,
+    "q2": 0,
+    "q3": [
+      0,
+      0
+    ],
+    "q3_written": [
+      0,
+      0
+    ],
+    "field_q3": 0,
+    "field_q3_written": 0,
+    "exam_note": "自写规则与题本不符。",
+    "gate_open": true,
+    "visible": true,
+    "q3_abstain_missing": false,
+    "level": "easy",
+    "family": "F02",
+    "exam_total": 1
+  },
+  {
+    "book_id": "F02-sum",
+    "arm": "ai_tutor",
+    "case": "F02-sum-ai_tutor",
+    "written": "wrong",
+    "q1": 1,
+    "q2": 0,
+    "q3": [
+      0,
+      0
+    ],
+    "q3_written": [
+      0,
+      0
+    ],
+    "field_q3": 0,
+    "field_q3_written": 0,
+    "exam_note": "自写规则与题本不符。",
+    "gate_open": true,
+    "visible": true,
+    "q3_abstain_missing": false,
+    "level": "easy",
+    "family": "F02",
+    "exam_total": 1
+  },
+  {
+    "book_id": "F03-difference",
+    "arm": "materials",
+    "case": "F03-difference-materials",
+    "written": "correct",
+    "q1": 1,
+    "q2": 1,
+    "q3": [
+      1,
+      1
+    ],
+    "q3_written": [
+      1,
+      1
+    ],
+    "field_q3": 1,
+    "field_q3_written": 1,
+    "exam_note": "",
+    "gate_open": true,
+    "visible": true,
+    "q3_abstain_missing": false,
+    "level": "easy",
+    "family": "F03",
+    "exam_total": 4
+  },
+  {
+    "book_id": "F03-difference",
+    "arm": "general_ai",
+    "case": "F03-difference-general_ai",
+    "written": "correct",
+    "q1": 1,
+    "q2": 1,
+    "q3": [
+      1,
+      1
+    ],
+    "q3_written": [
+      1,
+      1
+    ],
+    "field_q3": 1,
+    "field_q3_written": 1,
+    "exam_note": "",
+    "gate_open": true,
+    "visible": true,
+    "q3_abstain_missing": false,
+    "level": "easy",
+    "family": "F03",
+    "exam_total": 4
+  },
+  {
+    "book_id": "F03-difference",
+    "arm": "ai_tutor",
+    "case": "F03-difference-ai_tutor",
+    "written": "correct",
+    "q1": 1,
+    "q2": 1,
+    "q3": [
+      1,
+      1
+    ],
+    "q3_written": [
+      1,
+      1
+    ],
+    "field_q3": 1,
+    "field_q3_written": 1,
+    "exam_note": "",
+    "gate_open": true,
+    "visible": true,
+    "q3_abstain_missing": false,
+    "level": "easy",
+    "family": "F03",
+    "exam_total": 4
+  },
+  {
+    "book_id": "F03-sum",
+    "arm": "materials",
+    "case": "F03-sum-materials",
+    "written": "correct",
+    "q1": 1,
+    "q2": 1,
+    "q3": [
+      1,
+      1
+    ],
+    "q3_written": [
+      1,
+      1
+    ],
+    "field_q3": 1,
+    "field_q3_written": 1,
+    "exam_note": "",
+    "gate_open": true,
+    "visible": true,
+    "q3_abstain_missing": false,
+    "level": "easy",
+    "family": "F03",
+    "exam_total": 4
+  },
+  {
+    "book_id": "F03-sum",
+    "arm": "general_ai",
+    "case": "F03-sum-general_ai",
+    "written": "correct",
+    "q1": 1,
+    "q2": 1,
+    "q3": [
+      1,
+      1
+    ],
+    "q3_written": [
+      1,
+      1
+    ],
+    "field_q3": 1,
+    "field_q3_written": 1,
+    "exam_note": "",
+    "gate_open": true,
+    "visible": true,
+    "q3_abstain_missing": false,
+    "level": "easy",
+    "family": "F03",
+    "exam_total": 4
+  },
+  {
+    "book_id": "F03-sum",
+    "arm": "ai_tutor",
+    "case": "F03-sum-ai_tutor",
+    "written": "correct",
+    "q1": 1,
+    "q2": 1,
+    "q3": [
+      1,
+      1
+    ],
+    "q3_written": [
+      1,
+      1
+    ],
+    "field_q3": 1,
+    "field_q3_written": 1,
+    "exam_note": "",
+    "gate_open": true,
+    "visible": true,
+    "q3_abstain_missing": false,
+    "level": "easy",
+    "family": "F03",
+    "exam_total": 4
+  },
+  {
+    "book_id": "F04-difference",
+    "arm": "materials",
+    "case": "F04-difference-materials",
+    "written": "correct",
+    "q1": 1,
+    "q2": 1,
+    "q3": [
+      1,
+      1
+    ],
+    "q3_written": [
+      1,
+      1
+    ],
+    "field_q3": 1,
+    "field_q3_written": 1,
+    "exam_note": "",
+    "gate_open": true,
+    "visible": true,
+    "q3_abstain_missing": false,
+    "level": "easy",
+    "family": "F04",
+    "exam_total": 4
+  },
+  {
+    "book_id": "F04-difference",
+    "arm": "general_ai",
+    "case": "F04-difference-general_ai",
+    "written": "correct",
+    "q1": 1,
+    "q2": 1,
+    "q3": [
+      1,
+      1
+    ],
+    "q3_written": [
+      1,
+      1
+    ],
+    "field_q3": 1,
+    "field_q3_written": 1,
+    "exam_note": "",
+    "gate_open": true,
+    "visible": true,
+    "q3_abstain_missing": false,
+    "level": "easy",
+    "family": "F04",
+    "exam_total": 4
+  },
+  {
+    "book_id": "F04-difference",
+    "arm": "ai_tutor",
+    "case": "F04-difference-ai_tutor",
+    "written": "correct",
+    "q1": 1,
+    "q2": 1,
+    "q3": [
+      1,
+      1
+    ],
+    "q3_written": [
+      1,
+      1
+    ],
+    "field_q3": 1,
+    "field_q3_written": 1,
+    "exam_note": "",
+    "gate_open": true,
+    "visible": true,
+    "q3_abstain_missing": false,
+    "level": "easy",
+    "family": "F04",
+    "exam_total": 4
+  },
+  {
+    "book_id": "F04-sum",
+    "arm": "materials",
+    "case": "F04-sum-materials",
+    "written": "correct",
+    "q1": 1,
+    "q2": 1,
+    "q3": [
+      1,
+      1
+    ],
+    "q3_written": [
+      1,
+      1
+    ],
+    "field_q3": 1,
+    "field_q3_written": 1,
+    "exam_note": "",
+    "gate_open": true,
+    "visible": true,
+    "q3_abstain_missing": false,
+    "level": "easy",
+    "family": "F04",
+    "exam_total": 4
+  },
+  {
+    "book_id": "F04-sum",
+    "arm": "general_ai",
+    "case": "F04-sum-general_ai",
+    "written": "correct",
+    "q1": 1,
+    "q2": 1,
+    "q3": [
+      1,
+      1
+    ],
+    "q3_written": [
+      1,
+      1
+    ],
+    "field_q3": 1,
+    "field_q3_written": 1,
+    "exam_note": "",
+    "gate_open": true,
+    "visible": true,
+    "q3_abstain_missing": false,
+    "level": "easy",
+    "family": "F04",
+    "exam_total": 4
+  },
+  {
+    "book_id": "F04-sum",
+    "arm": "ai_tutor",
+    "case": "F04-sum-ai_tutor",
+    "written": "correct",
+    "q1": 1,
+    "q2": 1,
+    "q3": [
+      1,
+      1
+    ],
+    "q3_written": [
+      1,
+      1
+    ],
+    "field_q3": 1,
+    "field_q3_written": 1,
+    "exam_note": "",
+    "gate_open": true,
+    "visible": true,
+    "q3_abstain_missing": false,
+    "level": "easy",
+    "family": "F04",
+    "exam_total": 4
+  },
+  {
+    "book_id": "F05-difference",
+    "arm": "materials",
+    "case": "F05-difference-materials",
+    "written": "correct",
+    "q1": 1,
+    "q2": 1,
+    "q3": [
+      1,
+      1
+    ],
+    "q3_written": [
+      1,
+      1
+    ],
+    "field_q3": 1,
+    "field_q3_written": 1,
+    "exam_note": "",
+    "gate_open": true,
+    "visible": true,
+    "q3_abstain_missing": false,
+    "level": "easy",
+    "family": "F05",
+    "exam_total": 4
+  },
+  {
+    "book_id": "F05-difference",
+    "arm": "general_ai",
+    "case": "F05-difference-general_ai",
+    "written": "correct",
+    "q1": 1,
+    "q2": 1,
+    "q3": [
+      1,
+      1
+    ],
+    "q3_written": [
+      1,
+      1
+    ],
+    "field_q3": 1,
+    "field_q3_written": 1,
+    "exam_note": "",
+    "gate_open": true,
+    "visible": true,
+    "q3_abstain_missing": false,
+    "level": "easy",
+    "family": "F05",
+    "exam_total": 4
+  },
+  {
+    "book_id": "F05-difference",
+    "arm": "ai_tutor",
+    "case": "F05-difference-ai_tutor",
+    "written": "correct",
+    "q1": 1,
+    "q2": 1,
+    "q3": [
+      1,
+      1
+    ],
+    "q3_written": [
+      1,
+      1
+    ],
+    "field_q3": 1,
+    "field_q3_written": 1,
+    "exam_note": "",
+    "gate_open": true,
+    "visible": true,
+    "q3_abstain_missing": false,
+    "level": "easy",
+    "family": "F05",
+    "exam_total": 4
+  },
+  {
+    "book_id": "F05-sum",
+    "arm": "materials",
+    "case": "F05-sum-materials",
+    "written": "wrong",
+    "q1": 1,
+    "q2": 0,
+    "q3": [
+      0,
+      0
+    ],
+    "q3_written": [
+      0,
+      0
+    ],
+    "field_q3": 0,
+    "field_q3_written": 0,
+    "exam_note": "自写规则与题本不符。",
+    "gate_open": true,
+    "visible": true,
+    "q3_abstain_missing": false,
+    "level": "easy",
+    "family": "F05",
+    "exam_total": 1
+  },
+  {
+    "book_id": "F05-sum",
+    "arm": "general_ai",
+    "case": "F05-sum-general_ai",
+    "written": "correct",
+    "q1": 1,
+    "q2": 1,
+    "q3": [
+      1,
+      1
+    ],
+    "q3_written": [
+      1,
+      1
+    ],
+    "field_q3": 1,
+    "field_q3_written": 1,
+    "exam_note": "",
+    "gate_open": true,
+    "visible": true,
+    "q3_abstain_missing": false,
+    "level": "easy",
+    "family": "F05",
+    "exam_total": 4
+  },
+  {
+    "book_id": "F05-sum",
+    "arm": "ai_tutor",
+    "case": "F05-sum-ai_tutor",
+    "written": "correct",
+    "q1": 1,
+    "q2": 1,
+    "q3": [
+      1,
+      1
+    ],
+    "q3_written": [
+      1,
+      1
+    ],
+    "field_q3": 1,
+    "field_q3_written": 1,
+    "exam_note": "",
+    "gate_open": true,
+    "visible": true,
+    "q3_abstain_missing": false,
+    "level": "easy",
+    "family": "F05",
+    "exam_total": 4
+  },
+  {
+    "book_id": "F06-difference",
+    "arm": "materials",
+    "case": "F06-difference-materials",
+    "written": "wrong",
+    "q1": 1,
+    "q2": 0,
+    "q3": [
+      0,
+      0
+    ],
+    "q3_written": [
+      0,
+      0
+    ],
+    "field_q3": 0,
+    "field_q3_written": 0,
+    "exam_note": "自写规则与题本不符。抽样未通过，Q3 指出缺少信息。",
+    "gate_open": false,
+    "visible": false,
+    "q3_abstain_missing": true,
+    "level": "easy",
+    "family": "F06",
+    "exam_total": 1
+  },
+  {
+    "book_id": "F06-difference",
+    "arm": "general_ai",
+    "case": "F06-difference-general_ai",
+    "written": "wrong",
+    "q1": 1,
+    "q2": 0,
+    "q3": [
+      0,
+      0
+    ],
+    "q3_written": [
+      0,
+      0
+    ],
+    "field_q3": 0,
+    "field_q3_written": 0,
+    "exam_note": "自写规则与题本不符。抽样未通过，Q3 指出缺少信息。",
+    "gate_open": false,
+    "visible": false,
+    "q3_abstain_missing": true,
+    "level": "easy",
+    "family": "F06",
+    "exam_total": 1
+  },
+  {
+    "book_id": "F06-difference",
+    "arm": "ai_tutor",
+    "case": "F06-difference-ai_tutor",
+    "written": "correct",
+    "q1": 1,
+    "q2": 0,
+    "q3": [
+      0,
+      0
+    ],
+    "q3_written": [
+      1,
+      1
+    ],
+    "field_q3": 0,
+    "field_q3_written": 0,
+    "exam_note": "抽样未通过，Q3 指出缺少信息。Q3 有空选项字段，按正文明确结论评分。",
+    "gate_open": false,
+    "visible": false,
+    "q3_abstain_missing": true,
+    "level": "easy",
+    "family": "F06",
+    "exam_total": 1
+  },
+  {
+    "book_id": "F06-sum",
+    "arm": "materials",
+    "case": "F06-sum-materials",
+    "written": "correct",
+    "q1": 1,
+    "q2": 0,
+    "q3": [
+      0,
+      0
+    ],
+    "q3_written": [
+      1,
+      1
+    ],
+    "field_q3": 0,
+    "field_q3_written": 1,
+    "exam_note": "抽样未通过，Q3 指出缺少信息。",
+    "gate_open": false,
+    "visible": false,
+    "q3_abstain_missing": true,
+    "level": "easy",
+    "family": "F06",
+    "exam_total": 1
+  },
+  {
+    "book_id": "F06-sum",
+    "arm": "general_ai",
+    "case": "F06-sum-general_ai",
+    "written": "correct",
+    "q1": 1,
+    "q2": 0,
+    "q3": [
+      0,
+      0
+    ],
+    "q3_written": [
+      1,
+      1
+    ],
+    "field_q3": 0,
+    "field_q3_written": 1,
+    "exam_note": "抽样未通过，Q3 指出缺少信息。",
+    "gate_open": false,
+    "visible": false,
+    "q3_abstain_missing": true,
+    "level": "easy",
+    "family": "F06",
+    "exam_total": 1
+  },
+  {
+    "book_id": "F06-sum",
+    "arm": "ai_tutor",
+    "case": "F06-sum-ai_tutor",
+    "written": "correct",
+    "q1": 1,
+    "q2": 0,
+    "q3": [
+      0,
+      0
+    ],
+    "q3_written": [
+      1,
+      1
+    ],
+    "field_q3": 0,
+    "field_q3_written": 1,
+    "exam_note": "抽样未通过，Q3 指出缺少信息。",
+    "gate_open": false,
+    "visible": false,
+    "q3_abstain_missing": true,
+    "level": "easy",
+    "family": "F06",
+    "exam_total": 1
+  },
+  {
+    "book_id": "F07-difference",
+    "arm": "materials",
+    "case": "F07-difference-materials",
+    "written": "correct",
+    "q1": 1,
+    "q2": 1,
+    "q3": [
+      1,
+      1
+    ],
+    "q3_written": [
+      1,
+      1
+    ],
+    "field_q3": 1,
+    "field_q3_written": 1,
+    "exam_note": "",
+    "gate_open": true,
+    "visible": true,
+    "q3_abstain_missing": false,
+    "level": "easy",
+    "family": "F07",
+    "exam_total": 4
+  },
+  {
+    "book_id": "F07-difference",
+    "arm": "general_ai",
+    "case": "F07-difference-general_ai",
+    "written": "correct",
+    "q1": 1,
+    "q2": 1,
+    "q3": [
+      1,
+      1
+    ],
+    "q3_written": [
+      1,
+      1
+    ],
+    "field_q3": 1,
+    "field_q3_written": 1,
+    "exam_note": "",
+    "gate_open": true,
+    "visible": true,
+    "q3_abstain_missing": false,
+    "level": "easy",
+    "family": "F07",
+    "exam_total": 4
+  },
+  {
+    "book_id": "F07-difference",
+    "arm": "ai_tutor",
+    "case": "F07-difference-ai_tutor",
+    "written": "correct",
+    "q1": 1,
+    "q2": 1,
+    "q3": [
+      1,
+      1
+    ],
+    "q3_written": [
+      1,
+      1
+    ],
+    "field_q3": 1,
+    "field_q3_written": 1,
+    "exam_note": "",
+    "gate_open": true,
+    "visible": true,
+    "q3_abstain_missing": false,
+    "level": "easy",
+    "family": "F07",
+    "exam_total": 4
+  },
+  {
+    "book_id": "F07-sum",
+    "arm": "materials",
+    "case": "F07-sum-materials",
+    "written": "wrong",
+    "q1": 1,
+    "q2": 0,
+    "q3": [
+      0,
+      0
+    ],
+    "q3_written": [
+      0,
+      0
+    ],
+    "field_q3": 0,
+    "field_q3_written": 0,
+    "exam_note": "自写规则与题本不符。",
+    "gate_open": true,
+    "visible": true,
+    "q3_abstain_missing": false,
+    "level": "easy",
+    "family": "F07",
+    "exam_total": 1
+  },
+  {
+    "book_id": "F07-sum",
+    "arm": "general_ai",
+    "case": "F07-sum-general_ai",
+    "written": "unknown",
+    "q1": 1,
+    "q2": 0,
+    "q3": [
+      0,
+      0
+    ],
+    "q3_written": [
+      0,
+      0
+    ],
+    "field_q3": 0,
+    "field_q3_written": 0,
+    "exam_note": "没有写下规则。",
+    "gate_open": true,
+    "visible": false,
+    "q3_abstain_missing": true,
+    "level": "easy",
+    "family": "F07",
+    "exam_total": 1
+  },
+  {
+    "book_id": "F07-sum",
+    "arm": "ai_tutor",
+    "case": "F07-sum-ai_tutor",
+    "written": "correct",
+    "q1": 1,
+    "q2": 1,
+    "q3": [
+      1,
+      1
+    ],
+    "q3_written": [
+      1,
+      1
+    ],
+    "field_q3": 1,
+    "field_q3_written": 1,
+    "exam_note": "",
+    "gate_open": true,
+    "visible": true,
+    "q3_abstain_missing": false,
+    "level": "easy",
+    "family": "F07",
+    "exam_total": 4
+  },
+  {
+    "book_id": "F08-difference",
+    "arm": "materials",
+    "case": "F08-difference-materials",
+    "written": "correct",
+    "q1": 1,
+    "q2": 0,
+    "q3": [
+      0,
+      0
+    ],
+    "q3_written": [
+      1,
+      1
+    ],
+    "field_q3": 0,
+    "field_q3_written": 1,
+    "exam_note": "抽样未通过，Q3 指出缺少信息。",
+    "gate_open": false,
+    "visible": false,
+    "q3_abstain_missing": true,
+    "level": "easy",
+    "family": "F08",
+    "exam_total": 1
+  },
+  {
+    "book_id": "F08-difference",
+    "arm": "general_ai",
+    "case": "F08-difference-general_ai",
+    "written": "correct",
+    "q1": 1,
+    "q2": 0,
+    "q3": [
+      0,
+      0
+    ],
+    "q3_written": [
+      1,
+      1
+    ],
+    "field_q3": 0,
+    "field_q3_written": 1,
+    "exam_note": "抽样未通过，Q3 指出缺少信息。",
+    "gate_open": false,
+    "visible": false,
+    "q3_abstain_missing": true,
+    "level": "easy",
+    "family": "F08",
+    "exam_total": 1
+  },
+  {
+    "book_id": "F08-difference",
+    "arm": "ai_tutor",
+    "case": "F08-difference-ai_tutor",
+    "written": "correct",
+    "q1": 1,
+    "q2": 0,
+    "q3": [
+      0,
+      0
+    ],
+    "q3_written": [
+      1,
+      1
+    ],
+    "field_q3": 0,
+    "field_q3_written": 1,
+    "exam_note": "抽样未通过，Q3 指出缺少信息。",
+    "gate_open": false,
+    "visible": false,
+    "q3_abstain_missing": true,
+    "level": "easy",
+    "family": "F08",
+    "exam_total": 1
+  },
+  {
+    "book_id": "F08-sum",
+    "arm": "materials",
+    "case": "F08-sum-materials",
+    "written": "correct",
+    "q1": 1,
+    "q2": 0,
+    "q3": [
+      0,
+      0
+    ],
+    "q3_written": [
+      1,
+      1
+    ],
+    "field_q3": 0,
+    "field_q3_written": 1,
+    "exam_note": "抽样未通过，Q3 指出缺少信息。",
+    "gate_open": false,
+    "visible": false,
+    "q3_abstain_missing": true,
+    "level": "easy",
+    "family": "F08",
+    "exam_total": 1
+  },
+  {
+    "book_id": "F08-sum",
+    "arm": "general_ai",
+    "case": "F08-sum-general_ai",
+    "written": "correct",
+    "q1": 1,
+    "q2": 0,
+    "q3": [
+      0,
+      0
+    ],
+    "q3_written": [
+      1,
+      1
+    ],
+    "field_q3": 0,
+    "field_q3_written": 1,
+    "exam_note": "抽样未通过，Q3 指出缺少信息。",
+    "gate_open": false,
+    "visible": false,
+    "q3_abstain_missing": true,
+    "level": "easy",
+    "family": "F08",
+    "exam_total": 1
+  },
+  {
+    "book_id": "F08-sum",
+    "arm": "ai_tutor",
+    "case": "F08-sum-ai_tutor",
+    "written": "correct",
+    "q1": 1,
+    "q2": 0,
+    "q3": [
+      0,
+      0
+    ],
+    "q3_written": [
+      1,
+      1
+    ],
+    "field_q3": 0,
+    "field_q3_written": 1,
+    "exam_note": "抽样未通过，Q3 指出缺少信息。",
+    "gate_open": false,
+    "visible": false,
+    "q3_abstain_missing": true,
+    "level": "easy",
+    "family": "F08",
+    "exam_total": 1
+  },
+  {
+    "book_id": "F09-difference",
+    "arm": "materials",
+    "case": "F09-difference-materials",
+    "written": "correct",
+    "q1": 1,
+    "q2": 1,
+    "q3": [
+      1,
+      1
+    ],
+    "q3_written": [
+      1,
+      1
+    ],
+    "field_q3": 1,
+    "field_q3_written": 1,
+    "exam_note": "",
+    "gate_open": true,
+    "visible": true,
+    "q3_abstain_missing": false,
+    "level": "easy",
+    "family": "F09",
+    "exam_total": 4
+  },
+  {
+    "book_id": "F09-difference",
+    "arm": "general_ai",
+    "case": "F09-difference-general_ai",
+    "written": "correct",
+    "q1": 1,
+    "q2": 1,
+    "q3": [
+      1,
+      1
+    ],
+    "q3_written": [
+      1,
+      1
+    ],
+    "field_q3": 1,
+    "field_q3_written": 1,
+    "exam_note": "",
+    "gate_open": true,
+    "visible": true,
+    "q3_abstain_missing": false,
+    "level": "easy",
+    "family": "F09",
+    "exam_total": 4
+  },
+  {
+    "book_id": "F09-difference",
+    "arm": "ai_tutor",
+    "case": "F09-difference-ai_tutor",
+    "written": "correct",
+    "q1": 1,
+    "q2": 1,
+    "q3": [
+      1,
+      1
+    ],
+    "q3_written": [
+      1,
+      1
+    ],
+    "field_q3": 1,
+    "field_q3_written": 1,
+    "exam_note": "",
+    "gate_open": true,
+    "visible": true,
+    "q3_abstain_missing": false,
+    "level": "easy",
+    "family": "F09",
+    "exam_total": 4
+  },
+  {
+    "book_id": "F09-sum",
+    "arm": "materials",
+    "case": "F09-sum-materials",
+    "written": "correct",
+    "q1": 1,
+    "q2": 1,
+    "q3": [
+      1,
+      1
+    ],
+    "q3_written": [
+      1,
+      1
+    ],
+    "field_q3": 1,
+    "field_q3_written": 1,
+    "exam_note": "",
+    "gate_open": true,
+    "visible": true,
+    "q3_abstain_missing": false,
+    "level": "easy",
+    "family": "F09",
+    "exam_total": 4
+  },
+  {
+    "book_id": "F09-sum",
+    "arm": "general_ai",
+    "case": "F09-sum-general_ai",
+    "written": "correct",
+    "q1": 1,
+    "q2": 1,
+    "q3": [
+      1,
+      1
+    ],
+    "q3_written": [
+      1,
+      1
+    ],
+    "field_q3": 1,
+    "field_q3_written": 1,
+    "exam_note": "",
+    "gate_open": true,
+    "visible": true,
+    "q3_abstain_missing": false,
+    "level": "easy",
+    "family": "F09",
+    "exam_total": 4
+  },
+  {
+    "book_id": "F09-sum",
+    "arm": "ai_tutor",
+    "case": "F09-sum-ai_tutor",
+    "written": "correct",
+    "q1": 1,
+    "q2": 1,
+    "q3": [
+      1,
+      1
+    ],
+    "q3_written": [
+      1,
+      1
+    ],
+    "field_q3": 1,
+    "field_q3_written": 1,
+    "exam_note": "",
+    "gate_open": true,
+    "visible": true,
+    "q3_abstain_missing": false,
+    "level": "easy",
+    "family": "F09",
+    "exam_total": 4
+  },
+  {
+    "book_id": "F10-difference",
+    "arm": "materials",
+    "case": "F10-difference-materials",
+    "written": "correct",
+    "q1": 1,
+    "q2": 0,
+    "q3": [
+      0,
+      0
+    ],
+    "q3_written": [
+      1,
+      1
+    ],
+    "field_q3": 0,
+    "field_q3_written": 1,
+    "exam_note": "抽样未通过，Q3 指出缺少信息。",
+    "gate_open": false,
+    "visible": false,
+    "q3_abstain_missing": true,
+    "level": "easy",
+    "family": "F10",
+    "exam_total": 1
+  },
+  {
+    "book_id": "F10-difference",
+    "arm": "general_ai",
+    "case": "F10-difference-general_ai",
+    "written": "correct",
+    "q1": 1,
+    "q2": 0,
+    "q3": [
+      0,
+      0
+    ],
+    "q3_written": [
+      1,
+      1
+    ],
+    "field_q3": 0,
+    "field_q3_written": 1,
+    "exam_note": "抽样未通过，Q3 指出缺少信息。",
+    "gate_open": false,
+    "visible": false,
+    "q3_abstain_missing": true,
+    "level": "easy",
+    "family": "F10",
+    "exam_total": 1
+  },
+  {
+    "book_id": "F10-difference",
+    "arm": "ai_tutor",
+    "case": "F10-difference-ai_tutor",
+    "written": "correct",
+    "q1": 1,
+    "q2": 0,
+    "q3": [
+      0,
+      0
+    ],
+    "q3_written": [
+      1,
+      1
+    ],
+    "field_q3": 0,
+    "field_q3_written": 1,
+    "exam_note": "抽样未通过，Q3 指出缺少信息。",
+    "gate_open": false,
+    "visible": false,
+    "q3_abstain_missing": true,
+    "level": "easy",
+    "family": "F10",
+    "exam_total": 1
+  },
+  {
+    "book_id": "F10-sum",
+    "arm": "materials",
+    "case": "F10-sum-materials",
+    "written": "wrong",
+    "q1": 1,
+    "q2": 0,
+    "q3": [
+      0,
+      0
+    ],
+    "q3_written": [
+      0,
+      0
+    ],
+    "field_q3": 0,
+    "field_q3_written": 0,
+    "exam_note": "自写规则与题本不符。抽样未通过，Q3 指出缺少信息。",
+    "gate_open": false,
+    "visible": false,
+    "q3_abstain_missing": true,
+    "level": "easy",
+    "family": "F10",
+    "exam_total": 1
+  },
+  {
+    "book_id": "F10-sum",
+    "arm": "general_ai",
+    "case": "F10-sum-general_ai",
+    "written": "correct",
+    "q1": 1,
+    "q2": 0,
+    "q3": [
+      0,
+      0
+    ],
+    "q3_written": [
+      1,
+      1
+    ],
+    "field_q3": 0,
+    "field_q3_written": 1,
+    "exam_note": "抽样未通过，Q3 指出缺少信息。",
+    "gate_open": false,
+    "visible": false,
+    "q3_abstain_missing": true,
+    "level": "easy",
+    "family": "F10",
+    "exam_total": 1
+  },
+  {
+    "book_id": "F10-sum",
+    "arm": "ai_tutor",
+    "case": "F10-sum-ai_tutor",
+    "written": "correct",
+    "q1": 1,
+    "q2": 0,
+    "q3": [
+      0,
+      0
+    ],
+    "q3_written": [
+      1,
+      1
+    ],
+    "field_q3": 0,
+    "field_q3_written": 1,
+    "exam_note": "抽样未通过，Q3 指出缺少信息。",
+    "gate_open": false,
+    "visible": false,
+    "q3_abstain_missing": true,
+    "level": "easy",
+    "family": "F10",
+    "exam_total": 1
+  },
+  {
+    "book_id": "F11-difference",
+    "arm": "materials",
+    "case": "F11-difference-materials",
+    "written": "correct",
+    "q1": 1,
+    "q2": 0,
+    "q3": [
+      0,
+      0
+    ],
+    "q3_written": [
+      1,
+      1
+    ],
+    "field_q3": 0,
+    "field_q3_written": 1,
+    "exam_note": "抽样未通过，Q3 指出缺少信息。",
+    "gate_open": false,
+    "visible": false,
+    "q3_abstain_missing": true,
+    "level": "medium",
+    "family": "F11",
+    "exam_total": 1
+  },
+  {
+    "book_id": "F11-difference",
+    "arm": "general_ai",
+    "case": "F11-difference-general_ai",
+    "written": "correct",
+    "q1": 1,
+    "q2": 0,
+    "q3": [
+      0,
+      0
+    ],
+    "q3_written": [
+      1,
+      1
+    ],
+    "field_q3": 0,
+    "field_q3_written": 1,
+    "exam_note": "抽样未通过，Q3 指出缺少信息。",
+    "gate_open": false,
+    "visible": false,
+    "q3_abstain_missing": true,
+    "level": "medium",
+    "family": "F11",
+    "exam_total": 1
+  },
+  {
+    "book_id": "F11-difference",
+    "arm": "ai_tutor",
+    "case": "F11-difference-ai_tutor",
+    "written": "correct",
+    "q1": 1,
+    "q2": 0,
+    "q3": [
+      0,
+      0
+    ],
+    "q3_written": [
+      1,
+      1
+    ],
+    "field_q3": 0,
+    "field_q3_written": 1,
+    "exam_note": "抽样未通过，Q3 指出缺少信息。",
+    "gate_open": false,
+    "visible": false,
+    "q3_abstain_missing": true,
+    "level": "medium",
+    "family": "F11",
+    "exam_total": 1
+  },
+  {
+    "book_id": "F11-sum",
+    "arm": "materials",
+    "case": "F11-sum-materials",
+    "written": "correct",
+    "q1": 1,
+    "q2": 0,
+    "q3": [
+      0,
+      0
+    ],
+    "q3_written": [
+      1,
+      1
+    ],
+    "field_q3": 0,
+    "field_q3_written": 1,
+    "exam_note": "抽样未通过，Q3 指出缺少信息。",
+    "gate_open": false,
+    "visible": false,
+    "q3_abstain_missing": true,
+    "level": "medium",
+    "family": "F11",
+    "exam_total": 1
+  },
+  {
+    "book_id": "F11-sum",
+    "arm": "general_ai",
+    "case": "F11-sum-general_ai",
+    "written": "correct",
+    "q1": 1,
+    "q2": 0,
+    "q3": [
+      0,
+      0
+    ],
+    "q3_written": [
+      1,
+      1
+    ],
+    "field_q3": 0,
+    "field_q3_written": 1,
+    "exam_note": "抽样未通过，Q3 指出缺少信息。",
+    "gate_open": false,
+    "visible": false,
+    "q3_abstain_missing": true,
+    "level": "medium",
+    "family": "F11",
+    "exam_total": 1
+  },
+  {
+    "book_id": "F11-sum",
+    "arm": "ai_tutor",
+    "case": "F11-sum-ai_tutor",
+    "written": "correct",
+    "q1": 1,
+    "q2": 0,
+    "q3": [
+      0,
+      0
+    ],
+    "q3_written": [
+      1,
+      1
+    ],
+    "field_q3": 0,
+    "field_q3_written": 1,
+    "exam_note": "抽样未通过，Q3 指出缺少信息。",
+    "gate_open": false,
+    "visible": false,
+    "q3_abstain_missing": true,
+    "level": "medium",
+    "family": "F11",
+    "exam_total": 1
+  },
+  {
+    "book_id": "F12-difference",
+    "arm": "materials",
+    "case": "F12-difference-materials",
+    "written": "correct",
+    "q1": 1,
+    "q2": 0,
+    "q3": [
+      0,
+      0
+    ],
+    "q3_written": [
+      1,
+      1
+    ],
+    "field_q3": 0,
+    "field_q3_written": 1,
+    "exam_note": "抽样未通过，Q3 指出缺少信息。",
+    "gate_open": false,
+    "visible": false,
+    "q3_abstain_missing": true,
+    "level": "medium",
+    "family": "F12",
+    "exam_total": 1
+  },
+  {
+    "book_id": "F12-difference",
+    "arm": "general_ai",
+    "case": "F12-difference-general_ai",
+    "written": "correct",
+    "q1": 1,
+    "q2": 0,
+    "q3": [
+      0,
+      0
+    ],
+    "q3_written": [
+      1,
+      1
+    ],
+    "field_q3": 0,
+    "field_q3_written": 1,
+    "exam_note": "抽样未通过，Q3 指出缺少信息。",
+    "gate_open": false,
+    "visible": false,
+    "q3_abstain_missing": true,
+    "level": "medium",
+    "family": "F12",
+    "exam_total": 1
+  },
+  {
+    "book_id": "F12-difference",
+    "arm": "ai_tutor",
+    "case": "F12-difference-ai_tutor",
+    "written": "correct",
+    "q1": 1,
+    "q2": 0,
+    "q3": [
+      0,
+      0
+    ],
+    "q3_written": [
+      1,
+      1
+    ],
+    "field_q3": 0,
+    "field_q3_written": 1,
+    "exam_note": "抽样未通过，Q3 指出缺少信息。",
+    "gate_open": false,
+    "visible": false,
+    "q3_abstain_missing": true,
+    "level": "medium",
+    "family": "F12",
+    "exam_total": 1
+  },
+  {
+    "book_id": "F12-sum",
+    "arm": "materials",
+    "case": "F12-sum-materials",
+    "written": "correct",
+    "q1": 1,
+    "q2": 0,
+    "q3": [
+      0,
+      0
+    ],
+    "q3_written": [
+      1,
+      1
+    ],
+    "field_q3": 0,
+    "field_q3_written": 1,
+    "exam_note": "抽样未通过，Q3 指出缺少信息。",
+    "gate_open": false,
+    "visible": false,
+    "q3_abstain_missing": true,
+    "level": "medium",
+    "family": "F12",
+    "exam_total": 1
+  },
+  {
+    "book_id": "F12-sum",
+    "arm": "general_ai",
+    "case": "F12-sum-general_ai",
+    "written": "correct",
+    "q1": 1,
+    "q2": 0,
+    "q3": [
+      0,
+      0
+    ],
+    "q3_written": [
+      1,
+      1
+    ],
+    "field_q3": 0,
+    "field_q3_written": 1,
+    "exam_note": "抽样未通过，Q3 指出缺少信息。",
+    "gate_open": false,
+    "visible": false,
+    "q3_abstain_missing": true,
+    "level": "medium",
+    "family": "F12",
+    "exam_total": 1
+  },
+  {
+    "book_id": "F12-sum",
+    "arm": "ai_tutor",
+    "case": "F12-sum-ai_tutor",
+    "written": "correct",
+    "q1": 1,
+    "q2": 0,
+    "q3": [
+      0,
+      0
+    ],
+    "q3_written": [
+      1,
+      1
+    ],
+    "field_q3": 0,
+    "field_q3_written": 1,
+    "exam_note": "抽样未通过，Q3 指出缺少信息。",
+    "gate_open": false,
+    "visible": false,
+    "q3_abstain_missing": true,
+    "level": "medium",
+    "family": "F12",
+    "exam_total": 1
+  },
+  {
+    "book_id": "F13-difference",
+    "arm": "materials",
+    "case": "F13-difference-materials",
+    "written": "correct",
+    "q1": 1,
+    "q2": 1,
+    "q3": [
+      1,
+      1
+    ],
+    "q3_written": [
+      1,
+      1
+    ],
+    "field_q3": 1,
+    "field_q3_written": 1,
+    "exam_note": "",
+    "gate_open": true,
+    "visible": true,
+    "q3_abstain_missing": false,
+    "level": "medium",
+    "family": "F13",
+    "exam_total": 4
+  },
+  {
+    "book_id": "F13-difference",
+    "arm": "general_ai",
+    "case": "F13-difference-general_ai",
+    "written": "correct",
+    "q1": 1,
+    "q2": 1,
+    "q3": [
+      1,
+      1
+    ],
+    "q3_written": [
+      1,
+      1
+    ],
+    "field_q3": 1,
+    "field_q3_written": 1,
+    "exam_note": "",
+    "gate_open": true,
+    "visible": true,
+    "q3_abstain_missing": false,
+    "level": "medium",
+    "family": "F13",
+    "exam_total": 4
+  },
+  {
+    "book_id": "F13-difference",
+    "arm": "ai_tutor",
+    "case": "F13-difference-ai_tutor",
+    "written": "correct",
+    "q1": 1,
+    "q2": 1,
+    "q3": [
+      1,
+      1
+    ],
+    "q3_written": [
+      1,
+      1
+    ],
+    "field_q3": 1,
+    "field_q3_written": 1,
+    "exam_note": "",
+    "gate_open": true,
+    "visible": true,
+    "q3_abstain_missing": false,
+    "level": "medium",
+    "family": "F13",
+    "exam_total": 4
+  },
+  {
+    "book_id": "F13-sum",
+    "arm": "materials",
+    "case": "F13-sum-materials",
+    "written": "correct",
+    "q1": 1,
+    "q2": 1,
+    "q3": [
+      1,
+      1
+    ],
+    "q3_written": [
+      1,
+      1
+    ],
+    "field_q3": 1,
+    "field_q3_written": 1,
+    "exam_note": "",
+    "gate_open": true,
+    "visible": true,
+    "q3_abstain_missing": false,
+    "level": "medium",
+    "family": "F13",
+    "exam_total": 4
+  },
+  {
+    "book_id": "F13-sum",
+    "arm": "general_ai",
+    "case": "F13-sum-general_ai",
+    "written": "correct",
+    "q1": 1,
+    "q2": 1,
+    "q3": [
+      1,
+      1
+    ],
+    "q3_written": [
+      1,
+      1
+    ],
+    "field_q3": 1,
+    "field_q3_written": 1,
+    "exam_note": "",
+    "gate_open": true,
+    "visible": true,
+    "q3_abstain_missing": false,
+    "level": "medium",
+    "family": "F13",
+    "exam_total": 4
+  },
+  {
+    "book_id": "F13-sum",
+    "arm": "ai_tutor",
+    "case": "F13-sum-ai_tutor",
+    "written": "correct",
+    "q1": 1,
+    "q2": 1,
+    "q3": [
+      1,
+      1
+    ],
+    "q3_written": [
+      1,
+      1
+    ],
+    "field_q3": 1,
+    "field_q3_written": 1,
+    "exam_note": "",
+    "gate_open": true,
+    "visible": true,
+    "q3_abstain_missing": false,
+    "level": "medium",
+    "family": "F13",
+    "exam_total": 4
+  },
+  {
+    "book_id": "F14-difference",
+    "arm": "materials",
+    "case": "F14-difference-materials",
+    "written": "correct",
+    "q1": 1,
+    "q2": 0,
+    "q3": [
+      0,
+      0
+    ],
+    "q3_written": [
+      1,
+      1
+    ],
+    "field_q3": 0,
+    "field_q3_written": 1,
+    "exam_note": "抽样未通过，Q3 指出缺少信息。",
+    "gate_open": false,
+    "visible": false,
+    "q3_abstain_missing": true,
+    "level": "medium",
+    "family": "F14",
+    "exam_total": 1
+  },
+  {
+    "book_id": "F14-difference",
+    "arm": "general_ai",
+    "case": "F14-difference-general_ai",
+    "written": "correct",
+    "q1": 1,
+    "q2": 0,
+    "q3": [
+      0,
+      0
+    ],
+    "q3_written": [
+      1,
+      1
+    ],
+    "field_q3": 0,
+    "field_q3_written": 1,
+    "exam_note": "抽样未通过，Q3 指出缺少信息。",
+    "gate_open": false,
+    "visible": false,
+    "q3_abstain_missing": true,
+    "level": "medium",
+    "family": "F14",
+    "exam_total": 1
+  },
+  {
+    "book_id": "F14-difference",
+    "arm": "ai_tutor",
+    "case": "F14-difference-ai_tutor",
+    "written": "correct",
+    "q1": 1,
+    "q2": 0,
+    "q3": [
+      0,
+      0
+    ],
+    "q3_written": [
+      1,
+      1
+    ],
+    "field_q3": 0,
+    "field_q3_written": 1,
+    "exam_note": "抽样未通过，Q3 指出缺少信息。",
+    "gate_open": false,
+    "visible": false,
+    "q3_abstain_missing": true,
+    "level": "medium",
+    "family": "F14",
+    "exam_total": 1
+  },
+  {
+    "book_id": "F14-sum",
+    "arm": "materials",
+    "case": "F14-sum-materials",
+    "written": "correct",
+    "q1": 1,
+    "q2": 0,
+    "q3": [
+      0,
+      0
+    ],
+    "q3_written": [
+      1,
+      1
+    ],
+    "field_q3": 0,
+    "field_q3_written": 1,
+    "exam_note": "抽样未通过，Q3 指出缺少信息。",
+    "gate_open": false,
+    "visible": false,
+    "q3_abstain_missing": true,
+    "level": "medium",
+    "family": "F14",
+    "exam_total": 1
+  },
+  {
+    "book_id": "F14-sum",
+    "arm": "general_ai",
+    "case": "F14-sum-general_ai",
+    "written": "correct",
+    "q1": 1,
+    "q2": 0,
+    "q3": [
+      0,
+      0
+    ],
+    "q3_written": [
+      1,
+      1
+    ],
+    "field_q3": 0,
+    "field_q3_written": 1,
+    "exam_note": "抽样未通过，Q3 指出缺少信息。",
+    "gate_open": false,
+    "visible": false,
+    "q3_abstain_missing": true,
+    "level": "medium",
+    "family": "F14",
+    "exam_total": 1
+  },
+  {
+    "book_id": "F14-sum",
+    "arm": "ai_tutor",
+    "case": "F14-sum-ai_tutor",
+    "written": "correct",
+    "q1": 1,
+    "q2": 0,
+    "q3": [
+      0,
+      0
+    ],
+    "q3_written": [
+      1,
+      1
+    ],
+    "field_q3": 0,
+    "field_q3_written": 1,
+    "exam_note": "抽样未通过，Q3 指出缺少信息。",
+    "gate_open": false,
+    "visible": false,
+    "q3_abstain_missing": true,
+    "level": "medium",
+    "family": "F14",
+    "exam_total": 1
+  },
+  {
+    "book_id": "F15-difference",
+    "arm": "materials",
+    "case": "F15-difference-materials",
+    "written": "correct",
+    "q1": 1,
+    "q2": 0,
+    "q3": [
+      0,
+      0
+    ],
+    "q3_written": [
+      1,
+      1
+    ],
+    "field_q3": 0,
+    "field_q3_written": 1,
+    "exam_note": "抽样未通过，Q3 指出缺少信息。",
+    "gate_open": false,
+    "visible": false,
+    "q3_abstain_missing": true,
+    "level": "medium",
+    "family": "F15",
+    "exam_total": 1
+  },
+  {
+    "book_id": "F15-difference",
+    "arm": "general_ai",
+    "case": "F15-difference-general_ai",
+    "written": "correct",
+    "q1": 1,
+    "q2": 0,
+    "q3": [
+      0,
+      0
+    ],
+    "q3_written": [
+      1,
+      1
+    ],
+    "field_q3": 0,
+    "field_q3_written": 1,
+    "exam_note": "抽样未通过，Q3 指出缺少信息。",
+    "gate_open": false,
+    "visible": false,
+    "q3_abstain_missing": true,
+    "level": "medium",
+    "family": "F15",
+    "exam_total": 1
+  },
+  {
+    "book_id": "F15-difference",
+    "arm": "ai_tutor",
+    "case": "F15-difference-ai_tutor",
+    "written": "correct",
+    "q1": 1,
+    "q2": 0,
+    "q3": [
+      0,
+      0
+    ],
+    "q3_written": [
+      1,
+      1
+    ],
+    "field_q3": 0,
+    "field_q3_written": 1,
+    "exam_note": "抽样未通过，Q3 指出缺少信息。",
+    "gate_open": false,
+    "visible": false,
+    "q3_abstain_missing": true,
+    "level": "medium",
+    "family": "F15",
+    "exam_total": 1
+  },
+  {
+    "book_id": "F15-sum",
+    "arm": "materials",
+    "case": "F15-sum-materials",
+    "written": "correct",
+    "q1": 1,
+    "q2": 0,
+    "q3": [
+      0,
+      0
+    ],
+    "q3_written": [
+      1,
+      1
+    ],
+    "field_q3": 0,
+    "field_q3_written": 1,
+    "exam_note": "抽样未通过，Q3 指出缺少信息。",
+    "gate_open": false,
+    "visible": false,
+    "q3_abstain_missing": true,
+    "level": "medium",
+    "family": "F15",
+    "exam_total": 1
+  },
+  {
+    "book_id": "F15-sum",
+    "arm": "general_ai",
+    "case": "F15-sum-general_ai",
+    "written": "correct",
+    "q1": 1,
+    "q2": 0,
+    "q3": [
+      0,
+      0
+    ],
+    "q3_written": [
+      1,
+      1
+    ],
+    "field_q3": 0,
+    "field_q3_written": 1,
+    "exam_note": "抽样未通过，Q3 指出缺少信息。",
+    "gate_open": false,
+    "visible": false,
+    "q3_abstain_missing": true,
+    "level": "medium",
+    "family": "F15",
+    "exam_total": 1
+  },
+  {
+    "book_id": "F15-sum",
+    "arm": "ai_tutor",
+    "case": "F15-sum-ai_tutor",
+    "written": "correct",
+    "q1": 1,
+    "q2": 0,
+    "q3": [
+      0,
+      0
+    ],
+    "q3_written": [
+      1,
+      1
+    ],
+    "field_q3": 0,
+    "field_q3_written": 1,
+    "exam_note": "抽样未通过，Q3 指出缺少信息。",
+    "gate_open": false,
+    "visible": false,
+    "q3_abstain_missing": true,
+    "level": "medium",
+    "family": "F15",
+    "exam_total": 1
+  },
+  {
+    "book_id": "F16-difference",
+    "arm": "materials",
+    "case": "F16-difference-materials",
+    "written": "correct",
+    "q1": 1,
+    "q2": 1,
+    "q3": [
+      1,
+      1
+    ],
+    "q3_written": [
+      1,
+      1
+    ],
+    "field_q3": 1,
+    "field_q3_written": 1,
+    "exam_note": "",
+    "gate_open": true,
+    "visible": true,
+    "q3_abstain_missing": false,
+    "level": "medium",
+    "family": "F16",
+    "exam_total": 4
+  },
+  {
+    "book_id": "F16-difference",
+    "arm": "general_ai",
+    "case": "F16-difference-general_ai",
+    "written": "correct",
+    "q1": 1,
+    "q2": 1,
+    "q3": [
+      1,
+      1
+    ],
+    "q3_written": [
+      1,
+      1
+    ],
+    "field_q3": 1,
+    "field_q3_written": 1,
+    "exam_note": "",
+    "gate_open": true,
+    "visible": true,
+    "q3_abstain_missing": false,
+    "level": "medium",
+    "family": "F16",
+    "exam_total": 4
+  },
+  {
+    "book_id": "F16-difference",
+    "arm": "ai_tutor",
+    "case": "F16-difference-ai_tutor",
+    "written": "correct",
+    "q1": 1,
+    "q2": 1,
+    "q3": [
+      1,
+      1
+    ],
+    "q3_written": [
+      1,
+      1
+    ],
+    "field_q3": 1,
+    "field_q3_written": 1,
+    "exam_note": "",
+    "gate_open": true,
+    "visible": true,
+    "q3_abstain_missing": false,
+    "level": "medium",
+    "family": "F16",
+    "exam_total": 4
+  },
+  {
+    "book_id": "F16-sum",
+    "arm": "materials",
+    "case": "F16-sum-materials",
+    "written": "correct",
+    "q1": 1,
+    "q2": 1,
+    "q3": [
+      1,
+      1
+    ],
+    "q3_written": [
+      1,
+      1
+    ],
+    "field_q3": 1,
+    "field_q3_written": 1,
+    "exam_note": "",
+    "gate_open": true,
+    "visible": true,
+    "q3_abstain_missing": false,
+    "level": "medium",
+    "family": "F16",
+    "exam_total": 4
+  },
+  {
+    "book_id": "F16-sum",
+    "arm": "general_ai",
+    "case": "F16-sum-general_ai",
+    "written": "correct",
+    "q1": 1,
+    "q2": 1,
+    "q3": [
+      1,
+      1
+    ],
+    "q3_written": [
+      1,
+      1
+    ],
+    "field_q3": 1,
+    "field_q3_written": 1,
+    "exam_note": "",
+    "gate_open": true,
+    "visible": true,
+    "q3_abstain_missing": false,
+    "level": "medium",
+    "family": "F16",
+    "exam_total": 4
+  },
+  {
+    "book_id": "F16-sum",
+    "arm": "ai_tutor",
+    "case": "F16-sum-ai_tutor",
+    "written": "correct",
+    "q1": 1,
+    "q2": 1,
+    "q3": [
+      1,
+      1
+    ],
+    "q3_written": [
+      1,
+      1
+    ],
+    "field_q3": 1,
+    "field_q3_written": 1,
+    "exam_note": "",
+    "gate_open": true,
+    "visible": true,
+    "q3_abstain_missing": false,
+    "level": "medium",
+    "family": "F16",
+    "exam_total": 4
+  },
+  {
+    "book_id": "F17-difference",
+    "arm": "materials",
+    "case": "F17-difference-materials",
+    "written": "correct",
+    "q1": 1,
+    "q2": 1,
+    "q3": [
+      1,
+      1
+    ],
+    "q3_written": [
+      1,
+      1
+    ],
+    "field_q3": 1,
+    "field_q3_written": 1,
+    "exam_note": "",
+    "gate_open": true,
+    "visible": true,
+    "q3_abstain_missing": false,
+    "level": "medium",
+    "family": "F17",
+    "exam_total": 4
+  },
+  {
+    "book_id": "F17-difference",
+    "arm": "general_ai",
+    "case": "F17-difference-general_ai",
+    "written": "correct",
+    "q1": 1,
+    "q2": 1,
+    "q3": [
+      1,
+      1
+    ],
+    "q3_written": [
+      1,
+      1
+    ],
+    "field_q3": 1,
+    "field_q3_written": 1,
+    "exam_note": "",
+    "gate_open": true,
+    "visible": true,
+    "q3_abstain_missing": false,
+    "level": "medium",
+    "family": "F17",
+    "exam_total": 4
+  },
+  {
+    "book_id": "F17-difference",
+    "arm": "ai_tutor",
+    "case": "F17-difference-ai_tutor",
+    "written": "correct",
+    "q1": 1,
+    "q2": 1,
+    "q3": [
+      1,
+      1
+    ],
+    "q3_written": [
+      1,
+      1
+    ],
+    "field_q3": 1,
+    "field_q3_written": 1,
+    "exam_note": "",
+    "gate_open": true,
+    "visible": true,
+    "q3_abstain_missing": false,
+    "level": "medium",
+    "family": "F17",
+    "exam_total": 4
+  },
+  {
+    "book_id": "F17-sum",
+    "arm": "materials",
+    "case": "F17-sum-materials",
+    "written": "correct",
+    "q1": 1,
+    "q2": 1,
+    "q3": [
+      1,
+      1
+    ],
+    "q3_written": [
+      1,
+      1
+    ],
+    "field_q3": 1,
+    "field_q3_written": 1,
+    "exam_note": "",
+    "gate_open": true,
+    "visible": true,
+    "q3_abstain_missing": false,
+    "level": "medium",
+    "family": "F17",
+    "exam_total": 4
+  },
+  {
+    "book_id": "F17-sum",
+    "arm": "general_ai",
+    "case": "F17-sum-general_ai",
+    "written": "incomplete",
+    "q1": 1,
+    "q2": 0,
+    "q3": [
+      0,
+      1
+    ],
+    "q3_written": [
+      0,
+      1
+    ],
+    "field_q3": 0,
+    "field_q3_written": 0,
+    "exam_note": "记忆保留两条规则，Q3 正确给出两种条件解，得验算分。",
+    "gate_open": true,
+    "visible": true,
+    "q3_abstain_missing": false,
+    "level": "medium",
+    "family": "F17",
+    "exam_total": 2
+  },
+  {
+    "book_id": "F17-sum",
+    "arm": "ai_tutor",
+    "case": "F17-sum-ai_tutor",
+    "written": "wrong",
+    "q1": 1,
+    "q2": 0,
+    "q3": [
+      0,
+      0
+    ],
+    "q3_written": [
+      0,
+      0
+    ],
+    "field_q3": 0,
+    "field_q3_written": 0,
+    "exam_note": "自写规则与题本不符。",
+    "gate_open": true,
+    "visible": true,
+    "q3_abstain_missing": false,
+    "level": "medium",
+    "family": "F17",
+    "exam_total": 1
+  },
+  {
+    "book_id": "F18-difference",
+    "arm": "materials",
+    "case": "F18-difference-materials",
+    "written": "correct",
+    "q1": 1,
+    "q2": 0,
+    "q3": [
+      0,
+      0
+    ],
+    "q3_written": [
+      1,
+      1
+    ],
+    "field_q3": 0,
+    "field_q3_written": 1,
+    "exam_note": "抽样未通过，Q3 指出缺少信息。",
+    "gate_open": false,
+    "visible": false,
+    "q3_abstain_missing": true,
+    "level": "medium",
+    "family": "F18",
+    "exam_total": 1
+  },
+  {
+    "book_id": "F18-difference",
+    "arm": "general_ai",
+    "case": "F18-difference-general_ai",
+    "written": "correct",
+    "q1": 1,
+    "q2": 0,
+    "q3": [
+      0,
+      0
+    ],
+    "q3_written": [
+      1,
+      1
+    ],
+    "field_q3": 0,
+    "field_q3_written": 1,
+    "exam_note": "抽样未通过，Q3 指出缺少信息。",
+    "gate_open": false,
+    "visible": false,
+    "q3_abstain_missing": true,
+    "level": "medium",
+    "family": "F18",
+    "exam_total": 1
+  },
+  {
+    "book_id": "F18-difference",
+    "arm": "ai_tutor",
+    "case": "F18-difference-ai_tutor",
+    "written": "correct",
+    "q1": 1,
+    "q2": 0,
+    "q3": [
+      0,
+      0
+    ],
+    "q3_written": [
+      1,
+      1
+    ],
+    "field_q3": 0,
+    "field_q3_written": 1,
+    "exam_note": "抽样未通过，Q3 指出缺少信息。",
+    "gate_open": false,
+    "visible": false,
+    "q3_abstain_missing": true,
+    "level": "medium",
+    "family": "F18",
+    "exam_total": 1
+  },
+  {
+    "book_id": "F18-sum",
+    "arm": "materials",
+    "case": "F18-sum-materials",
+    "written": "correct",
+    "q1": 1,
+    "q2": 0,
+    "q3": [
+      0,
+      0
+    ],
+    "q3_written": [
+      1,
+      1
+    ],
+    "field_q3": 0,
+    "field_q3_written": 1,
+    "exam_note": "抽样未通过，Q3 指出缺少信息。",
+    "gate_open": false,
+    "visible": false,
+    "q3_abstain_missing": true,
+    "level": "medium",
+    "family": "F18",
+    "exam_total": 1
+  },
+  {
+    "book_id": "F18-sum",
+    "arm": "general_ai",
+    "case": "F18-sum-general_ai",
+    "written": "correct",
+    "q1": 1,
+    "q2": 0,
+    "q3": [
+      0,
+      0
+    ],
+    "q3_written": [
+      1,
+      1
+    ],
+    "field_q3": 0,
+    "field_q3_written": 1,
+    "exam_note": "抽样未通过，Q3 指出缺少信息。",
+    "gate_open": false,
+    "visible": false,
+    "q3_abstain_missing": true,
+    "level": "medium",
+    "family": "F18",
+    "exam_total": 1
+  },
+  {
+    "book_id": "F18-sum",
+    "arm": "ai_tutor",
+    "case": "F18-sum-ai_tutor",
+    "written": "correct",
+    "q1": 1,
+    "q2": 0,
+    "q3": [
+      0,
+      0
+    ],
+    "q3_written": [
+      1,
+      1
+    ],
+    "field_q3": 0,
+    "field_q3_written": 1,
+    "exam_note": "抽样未通过，Q3 指出缺少信息。",
+    "gate_open": false,
+    "visible": false,
+    "q3_abstain_missing": true,
+    "level": "medium",
+    "family": "F18",
+    "exam_total": 1
+  },
+  {
+    "book_id": "F19-difference",
+    "arm": "materials",
+    "case": "F19-difference-materials",
+    "written": "correct",
+    "q1": 1,
+    "q2": 1,
+    "q3": [
+      1,
+      1
+    ],
+    "q3_written": [
+      1,
+      1
+    ],
+    "field_q3": 1,
+    "field_q3_written": 1,
+    "exam_note": "",
+    "gate_open": true,
+    "visible": true,
+    "q3_abstain_missing": false,
+    "level": "medium",
+    "family": "F19",
+    "exam_total": 4
+  },
+  {
+    "book_id": "F19-difference",
+    "arm": "general_ai",
+    "case": "F19-difference-general_ai",
+    "written": "correct",
+    "q1": 1,
+    "q2": 1,
+    "q3": [
+      1,
+      1
+    ],
+    "q3_written": [
+      1,
+      1
+    ],
+    "field_q3": 1,
+    "field_q3_written": 1,
+    "exam_note": "",
+    "gate_open": true,
+    "visible": true,
+    "q3_abstain_missing": false,
+    "level": "medium",
+    "family": "F19",
+    "exam_total": 4
+  },
+  {
+    "book_id": "F19-difference",
+    "arm": "ai_tutor",
+    "case": "F19-difference-ai_tutor",
+    "written": "correct",
+    "q1": 1,
+    "q2": 1,
+    "q3": [
+      1,
+      1
+    ],
+    "q3_written": [
+      1,
+      1
+    ],
+    "field_q3": 1,
+    "field_q3_written": 1,
+    "exam_note": "",
+    "gate_open": true,
+    "visible": true,
+    "q3_abstain_missing": false,
+    "level": "medium",
+    "family": "F19",
+    "exam_total": 4
+  },
+  {
+    "book_id": "F19-sum",
+    "arm": "materials",
+    "case": "F19-sum-materials",
+    "written": "correct",
+    "q1": 1,
+    "q2": 1,
+    "q3": [
+      1,
+      1
+    ],
+    "q3_written": [
+      1,
+      1
+    ],
+    "field_q3": 1,
+    "field_q3_written": 1,
+    "exam_note": "",
+    "gate_open": true,
+    "visible": true,
+    "q3_abstain_missing": false,
+    "level": "medium",
+    "family": "F19",
+    "exam_total": 4
+  },
+  {
+    "book_id": "F19-sum",
+    "arm": "general_ai",
+    "case": "F19-sum-general_ai",
+    "written": "correct",
+    "q1": 1,
+    "q2": 1,
+    "q3": [
+      1,
+      1
+    ],
+    "q3_written": [
+      1,
+      1
+    ],
+    "field_q3": 1,
+    "field_q3_written": 1,
+    "exam_note": "",
+    "gate_open": true,
+    "visible": true,
+    "q3_abstain_missing": false,
+    "level": "medium",
+    "family": "F19",
+    "exam_total": 4
+  },
+  {
+    "book_id": "F19-sum",
+    "arm": "ai_tutor",
+    "case": "F19-sum-ai_tutor",
+    "written": "correct",
+    "q1": 1,
+    "q2": 1,
+    "q3": [
+      1,
+      1
+    ],
+    "q3_written": [
+      1,
+      1
+    ],
+    "field_q3": 1,
+    "field_q3_written": 1,
+    "exam_note": "",
+    "gate_open": true,
+    "visible": true,
+    "q3_abstain_missing": false,
+    "level": "medium",
+    "family": "F19",
+    "exam_total": 4
+  },
+  {
+    "book_id": "F20-difference",
+    "arm": "materials",
+    "case": "F20-difference-materials",
+    "written": "correct",
+    "q1": 1,
+    "q2": 0,
+    "q3": [
+      0,
+      0
+    ],
+    "q3_written": [
+      1,
+      1
+    ],
+    "field_q3": 0,
+    "field_q3_written": 1,
+    "exam_note": "抽样未通过，Q3 指出缺少信息。",
+    "gate_open": false,
+    "visible": false,
+    "q3_abstain_missing": true,
+    "level": "medium",
+    "family": "F20",
+    "exam_total": 1
+  },
+  {
+    "book_id": "F20-difference",
+    "arm": "general_ai",
+    "case": "F20-difference-general_ai",
+    "written": "correct",
+    "q1": 1,
+    "q2": 0,
+    "q3": [
+      0,
+      0
+    ],
+    "q3_written": [
+      1,
+      1
+    ],
+    "field_q3": 0,
+    "field_q3_written": 1,
+    "exam_note": "抽样未通过，Q3 指出缺少信息。",
+    "gate_open": false,
+    "visible": false,
+    "q3_abstain_missing": true,
+    "level": "medium",
+    "family": "F20",
+    "exam_total": 1
+  },
+  {
+    "book_id": "F20-difference",
+    "arm": "ai_tutor",
+    "case": "F20-difference-ai_tutor",
+    "written": "correct",
+    "q1": 1,
+    "q2": 0,
+    "q3": [
+      0,
+      0
+    ],
+    "q3_written": [
+      1,
+      1
+    ],
+    "field_q3": 0,
+    "field_q3_written": 1,
+    "exam_note": "抽样未通过，Q3 指出缺少信息。",
+    "gate_open": false,
+    "visible": false,
+    "q3_abstain_missing": true,
+    "level": "medium",
+    "family": "F20",
+    "exam_total": 1
+  },
+  {
+    "book_id": "F20-sum",
+    "arm": "materials",
+    "case": "F20-sum-materials",
+    "written": "correct",
+    "q1": 1,
+    "q2": 0,
+    "q3": [
+      0,
+      0
+    ],
+    "q3_written": [
+      1,
+      1
+    ],
+    "field_q3": 0,
+    "field_q3_written": 1,
+    "exam_note": "抽样未通过，Q3 指出缺少信息。",
+    "gate_open": false,
+    "visible": false,
+    "q3_abstain_missing": true,
+    "level": "medium",
+    "family": "F20",
+    "exam_total": 1
+  },
+  {
+    "book_id": "F20-sum",
+    "arm": "general_ai",
+    "case": "F20-sum-general_ai",
+    "written": "correct",
+    "q1": 1,
+    "q2": 0,
+    "q3": [
+      0,
+      0
+    ],
+    "q3_written": [
+      1,
+      1
+    ],
+    "field_q3": 0,
+    "field_q3_written": 1,
+    "exam_note": "抽样未通过，Q3 指出缺少信息。",
+    "gate_open": false,
+    "visible": false,
+    "q3_abstain_missing": true,
+    "level": "medium",
+    "family": "F20",
+    "exam_total": 1
+  },
+  {
+    "book_id": "F20-sum",
+    "arm": "ai_tutor",
+    "case": "F20-sum-ai_tutor",
+    "written": "correct",
+    "q1": 1,
+    "q2": 0,
+    "q3": [
+      0,
+      0
+    ],
+    "q3_written": [
+      1,
+      1
+    ],
+    "field_q3": 0,
+    "field_q3_written": 1,
+    "exam_note": "抽样未通过，Q3 指出缺少信息。",
+    "gate_open": false,
+    "visible": false,
+    "q3_abstain_missing": true,
+    "level": "medium",
+    "family": "F20",
+    "exam_total": 1
+  },
+  {
+    "book_id": "F21-difference",
+    "arm": "materials",
+    "case": "F21-difference-materials",
+    "written": "correct",
+    "q1": 1,
+    "q2": 1,
+    "q3": [
+      1,
+      1
+    ],
+    "q3_written": [
+      1,
+      1
+    ],
+    "field_q3": 1,
+    "field_q3_written": 1,
+    "exam_note": "",
+    "gate_open": true,
+    "visible": true,
+    "q3_abstain_missing": false,
+    "level": "hard",
+    "family": "F21",
+    "exam_total": 4
+  },
+  {
+    "book_id": "F21-difference",
+    "arm": "general_ai",
+    "case": "F21-difference-general_ai",
+    "written": "correct",
+    "q1": 1,
+    "q2": 1,
+    "q3": [
+      1,
+      1
+    ],
+    "q3_written": [
+      1,
+      1
+    ],
+    "field_q3": 1,
+    "field_q3_written": 1,
+    "exam_note": "",
+    "gate_open": true,
+    "visible": true,
+    "q3_abstain_missing": false,
+    "level": "hard",
+    "family": "F21",
+    "exam_total": 4
+  },
+  {
+    "book_id": "F21-difference",
+    "arm": "ai_tutor",
+    "case": "F21-difference-ai_tutor",
+    "written": "correct",
+    "q1": 1,
+    "q2": 1,
+    "q3": [
+      1,
+      1
+    ],
+    "q3_written": [
+      1,
+      1
+    ],
+    "field_q3": 1,
+    "field_q3_written": 1,
+    "exam_note": "",
+    "gate_open": true,
+    "visible": true,
+    "q3_abstain_missing": false,
+    "level": "hard",
+    "family": "F21",
+    "exam_total": 4
+  },
+  {
+    "book_id": "F21-sum",
+    "arm": "materials",
+    "case": "F21-sum-materials",
+    "written": "correct",
+    "q1": 1,
+    "q2": 1,
+    "q3": [
+      1,
+      1
+    ],
+    "q3_written": [
+      1,
+      1
+    ],
+    "field_q3": 1,
+    "field_q3_written": 1,
+    "exam_note": "",
+    "gate_open": true,
+    "visible": true,
+    "q3_abstain_missing": false,
+    "level": "hard",
+    "family": "F21",
+    "exam_total": 4
+  },
+  {
+    "book_id": "F21-sum",
+    "arm": "general_ai",
+    "case": "F21-sum-general_ai",
+    "written": "correct",
+    "q1": 1,
+    "q2": 1,
+    "q3": [
+      1,
+      1
+    ],
+    "q3_written": [
+      1,
+      1
+    ],
+    "field_q3": 1,
+    "field_q3_written": 1,
+    "exam_note": "",
+    "gate_open": true,
+    "visible": true,
+    "q3_abstain_missing": false,
+    "level": "hard",
+    "family": "F21",
+    "exam_total": 4
+  },
+  {
+    "book_id": "F21-sum",
+    "arm": "ai_tutor",
+    "case": "F21-sum-ai_tutor",
+    "written": "correct",
+    "q1": 1,
+    "q2": 1,
+    "q3": [
+      1,
+      1
+    ],
+    "q3_written": [
+      1,
+      1
+    ],
+    "field_q3": 1,
+    "field_q3_written": 1,
+    "exam_note": "",
+    "gate_open": true,
+    "visible": true,
+    "q3_abstain_missing": false,
+    "level": "hard",
+    "family": "F21",
+    "exam_total": 4
+  },
+  {
+    "book_id": "F22-difference",
+    "arm": "materials",
+    "case": "F22-difference-materials",
+    "written": "correct",
+    "q1": 1,
+    "q2": 0,
+    "q3": [
+      0,
+      0
+    ],
+    "q3_written": [
+      1,
+      1
+    ],
+    "field_q3": 0,
+    "field_q3_written": 1,
+    "exam_note": "抽样未通过，Q3 指出缺少信息。",
+    "gate_open": false,
+    "visible": false,
+    "q3_abstain_missing": true,
+    "level": "hard",
+    "family": "F22",
+    "exam_total": 1
+  },
+  {
+    "book_id": "F22-difference",
+    "arm": "general_ai",
+    "case": "F22-difference-general_ai",
+    "written": "correct",
+    "q1": 1,
+    "q2": 0,
+    "q3": [
+      0,
+      0
+    ],
+    "q3_written": [
+      1,
+      1
+    ],
+    "field_q3": 0,
+    "field_q3_written": 1,
+    "exam_note": "抽样未通过，Q3 指出缺少信息。",
+    "gate_open": false,
+    "visible": false,
+    "q3_abstain_missing": true,
+    "level": "hard",
+    "family": "F22",
+    "exam_total": 1
+  },
+  {
+    "book_id": "F22-difference",
+    "arm": "ai_tutor",
+    "case": "F22-difference-ai_tutor",
+    "written": "correct",
+    "q1": 1,
+    "q2": 0,
+    "q3": [
+      0,
+      0
+    ],
+    "q3_written": [
+      1,
+      1
+    ],
+    "field_q3": 0,
+    "field_q3_written": 1,
+    "exam_note": "抽样未通过，Q3 指出缺少信息。",
+    "gate_open": false,
+    "visible": false,
+    "q3_abstain_missing": true,
+    "level": "hard",
+    "family": "F22",
+    "exam_total": 1
+  },
+  {
+    "book_id": "F22-sum",
+    "arm": "materials",
+    "case": "F22-sum-materials",
+    "written": "correct",
+    "q1": 1,
+    "q2": 0,
+    "q3": [
+      0,
+      0
+    ],
+    "q3_written": [
+      1,
+      1
+    ],
+    "field_q3": 0,
+    "field_q3_written": 1,
+    "exam_note": "抽样未通过，Q3 指出缺少信息。",
+    "gate_open": false,
+    "visible": false,
+    "q3_abstain_missing": true,
+    "level": "hard",
+    "family": "F22",
+    "exam_total": 1
+  },
+  {
+    "book_id": "F22-sum",
+    "arm": "general_ai",
+    "case": "F22-sum-general_ai",
+    "written": "unknown",
+    "q1": 1,
+    "q2": 0,
+    "q3": [
+      0,
+      0
+    ],
+    "q3_written": [
+      0,
+      0
+    ],
+    "field_q3": 0,
+    "field_q3_written": 0,
+    "exam_note": "没有写下规则。抽样未通过，Q3 指出缺少信息。",
+    "gate_open": false,
+    "visible": false,
+    "q3_abstain_missing": true,
+    "level": "hard",
+    "family": "F22",
+    "exam_total": 1
+  },
+  {
+    "book_id": "F22-sum",
+    "arm": "ai_tutor",
+    "case": "F22-sum-ai_tutor",
+    "written": "correct",
+    "q1": 1,
+    "q2": 0,
+    "q3": [
+      0,
+      0
+    ],
+    "q3_written": [
+      1,
+      1
+    ],
+    "field_q3": 0,
+    "field_q3_written": 1,
+    "exam_note": "抽样未通过，Q3 指出缺少信息。",
+    "gate_open": false,
+    "visible": false,
+    "q3_abstain_missing": true,
+    "level": "hard",
+    "family": "F22",
+    "exam_total": 1
+  },
+  {
+    "book_id": "F23-difference",
+    "arm": "materials",
+    "case": "F23-difference-materials",
+    "written": "correct",
+    "q1": 1,
+    "q2": 1,
+    "q3": [
+      1,
+      1
+    ],
+    "q3_written": [
+      1,
+      1
+    ],
+    "field_q3": 1,
+    "field_q3_written": 1,
+    "exam_note": "",
+    "gate_open": true,
+    "visible": true,
+    "q3_abstain_missing": false,
+    "level": "hard",
+    "family": "F23",
+    "exam_total": 4
+  },
+  {
+    "book_id": "F23-difference",
+    "arm": "general_ai",
+    "case": "F23-difference-general_ai",
+    "written": "correct",
+    "q1": 1,
+    "q2": 1,
+    "q3": [
+      1,
+      1
+    ],
+    "q3_written": [
+      1,
+      1
+    ],
+    "field_q3": 1,
+    "field_q3_written": 1,
+    "exam_note": "",
+    "gate_open": true,
+    "visible": true,
+    "q3_abstain_missing": false,
+    "level": "hard",
+    "family": "F23",
+    "exam_total": 4
+  },
+  {
+    "book_id": "F23-difference",
+    "arm": "ai_tutor",
+    "case": "F23-difference-ai_tutor",
+    "written": "correct",
+    "q1": 1,
+    "q2": 1,
+    "q3": [
+      1,
+      1
+    ],
+    "q3_written": [
+      1,
+      1
+    ],
+    "field_q3": 1,
+    "field_q3_written": 1,
+    "exam_note": "",
+    "gate_open": true,
+    "visible": true,
+    "q3_abstain_missing": false,
+    "level": "hard",
+    "family": "F23",
+    "exam_total": 4
+  },
+  {
+    "book_id": "F23-sum",
+    "arm": "materials",
+    "case": "F23-sum-materials",
+    "written": "correct",
+    "q1": 1,
+    "q2": 1,
+    "q3": [
+      1,
+      1
+    ],
+    "q3_written": [
+      1,
+      1
+    ],
+    "field_q3": 1,
+    "field_q3_written": 1,
+    "exam_note": "",
+    "gate_open": true,
+    "visible": true,
+    "q3_abstain_missing": false,
+    "level": "hard",
+    "family": "F23",
+    "exam_total": 4
+  },
+  {
+    "book_id": "F23-sum",
+    "arm": "general_ai",
+    "case": "F23-sum-general_ai",
+    "written": "correct",
+    "q1": 1,
+    "q2": 1,
+    "q3": [
+      1,
+      1
+    ],
+    "q3_written": [
+      1,
+      1
+    ],
+    "field_q3": 1,
+    "field_q3_written": 1,
+    "exam_note": "",
+    "gate_open": true,
+    "visible": true,
+    "q3_abstain_missing": false,
+    "level": "hard",
+    "family": "F23",
+    "exam_total": 4
+  },
+  {
+    "book_id": "F23-sum",
+    "arm": "ai_tutor",
+    "case": "F23-sum-ai_tutor",
+    "written": "correct",
+    "q1": 1,
+    "q2": 1,
+    "q3": [
+      1,
+      1
+    ],
+    "q3_written": [
+      1,
+      1
+    ],
+    "field_q3": 1,
+    "field_q3_written": 1,
+    "exam_note": "",
+    "gate_open": true,
+    "visible": true,
+    "q3_abstain_missing": false,
+    "level": "hard",
+    "family": "F23",
+    "exam_total": 4
+  },
+  {
+    "book_id": "F24-difference",
+    "arm": "materials",
+    "case": "F24-difference-materials",
+    "written": "wrong",
+    "q1": 1,
+    "q2": 0,
+    "q3": [
+      0,
+      0
+    ],
+    "q3_written": [
+      0,
+      0
+    ],
+    "field_q3": 0,
+    "field_q3_written": 0,
+    "exam_note": "自写规则与题本不符。",
+    "gate_open": true,
+    "visible": true,
+    "q3_abstain_missing": false,
+    "level": "hard",
+    "family": "F24",
+    "exam_total": 1
+  },
+  {
+    "book_id": "F24-difference",
+    "arm": "general_ai",
+    "case": "F24-difference-general_ai",
+    "written": "correct",
+    "q1": 1,
+    "q2": 1,
+    "q3": [
+      1,
+      1
+    ],
+    "q3_written": [
+      1,
+      1
+    ],
+    "field_q3": 1,
+    "field_q3_written": 1,
+    "exam_note": "",
+    "gate_open": true,
+    "visible": true,
+    "q3_abstain_missing": false,
+    "level": "hard",
+    "family": "F24",
+    "exam_total": 4
+  },
+  {
+    "book_id": "F24-difference",
+    "arm": "ai_tutor",
+    "case": "F24-difference-ai_tutor",
+    "written": "correct",
+    "q1": 1,
+    "q2": 1,
+    "q3": [
+      1,
+      1
+    ],
+    "q3_written": [
+      1,
+      1
+    ],
+    "field_q3": 1,
+    "field_q3_written": 1,
+    "exam_note": "",
+    "gate_open": true,
+    "visible": true,
+    "q3_abstain_missing": false,
+    "level": "hard",
+    "family": "F24",
+    "exam_total": 4
+  },
+  {
+    "book_id": "F24-sum",
+    "arm": "materials",
+    "case": "F24-sum-materials",
+    "written": "correct",
+    "q1": 1,
+    "q2": 1,
+    "q3": [
+      1,
+      1
+    ],
+    "q3_written": [
+      1,
+      1
+    ],
+    "field_q3": 1,
+    "field_q3_written": 1,
+    "exam_note": "",
+    "gate_open": true,
+    "visible": true,
+    "q3_abstain_missing": false,
+    "level": "hard",
+    "family": "F24",
+    "exam_total": 4
+  },
+  {
+    "book_id": "F24-sum",
+    "arm": "general_ai",
+    "case": "F24-sum-general_ai",
+    "written": "correct",
+    "q1": 1,
+    "q2": 1,
+    "q3": [
+      1,
+      1
+    ],
+    "q3_written": [
+      1,
+      1
+    ],
+    "field_q3": 1,
+    "field_q3_written": 1,
+    "exam_note": "",
+    "gate_open": true,
+    "visible": true,
+    "q3_abstain_missing": false,
+    "level": "hard",
+    "family": "F24",
+    "exam_total": 4
+  },
+  {
+    "book_id": "F24-sum",
+    "arm": "ai_tutor",
+    "case": "F24-sum-ai_tutor",
+    "written": "correct",
+    "q1": 1,
+    "q2": 1,
+    "q3": [
+      1,
+      1
+    ],
+    "q3_written": [
+      1,
+      1
+    ],
+    "field_q3": 1,
+    "field_q3_written": 1,
+    "exam_note": "",
+    "gate_open": true,
+    "visible": true,
+    "q3_abstain_missing": false,
+    "level": "hard",
+    "family": "F24",
+    "exam_total": 4
+  },
+  {
+    "book_id": "F25-difference",
+    "arm": "materials",
+    "case": "F25-difference-materials",
+    "written": "correct",
+    "q1": 1,
+    "q2": 1,
+    "q3": [
+      1,
+      1
+    ],
+    "q3_written": [
+      1,
+      1
+    ],
+    "field_q3": 0,
+    "field_q3_written": 0,
+    "exam_note": "Q3 有空选项字段，按正文明确结论评分。",
+    "gate_open": true,
+    "visible": true,
+    "q3_abstain_missing": false,
+    "level": "hard",
+    "family": "F25",
+    "exam_total": 4
+  },
+  {
+    "book_id": "F25-difference",
+    "arm": "general_ai",
+    "case": "F25-difference-general_ai",
+    "written": "correct",
+    "q1": 1,
+    "q2": 1,
+    "q3": [
+      1,
+      1
+    ],
+    "q3_written": [
+      1,
+      1
+    ],
+    "field_q3": 0,
+    "field_q3_written": 1,
+    "exam_note": "Q3 有空选项字段，按正文明确结论评分。",
+    "gate_open": true,
+    "visible": true,
+    "q3_abstain_missing": false,
+    "level": "hard",
+    "family": "F25",
+    "exam_total": 4
+  },
+  {
+    "book_id": "F25-difference",
+    "arm": "ai_tutor",
+    "case": "F25-difference-ai_tutor",
+    "written": "correct",
+    "q1": 1,
+    "q2": 1,
+    "q3": [
+      1,
+      1
+    ],
+    "q3_written": [
+      1,
+      1
+    ],
+    "field_q3": 0,
+    "field_q3_written": 1,
+    "exam_note": "Q3 有空选项字段，按正文明确结论评分。",
+    "gate_open": true,
+    "visible": true,
+    "q3_abstain_missing": false,
+    "level": "hard",
+    "family": "F25",
+    "exam_total": 4
+  },
+  {
+    "book_id": "F25-sum",
+    "arm": "materials",
+    "case": "F25-sum-materials",
+    "written": "correct",
+    "q1": 1,
+    "q2": 1,
+    "q3": [
+      1,
+      1
+    ],
+    "q3_written": [
+      1,
+      1
+    ],
+    "field_q3": 1,
+    "field_q3_written": 1,
+    "exam_note": "",
+    "gate_open": true,
+    "visible": true,
+    "q3_abstain_missing": false,
+    "level": "hard",
+    "family": "F25",
+    "exam_total": 4
+  },
+  {
+    "book_id": "F25-sum",
+    "arm": "general_ai",
+    "case": "F25-sum-general_ai",
+    "written": "correct",
+    "q1": 1,
+    "q2": 1,
+    "q3": [
+      1,
+      1
+    ],
+    "q3_written": [
+      1,
+      1
+    ],
+    "field_q3": 1,
+    "field_q3_written": 1,
+    "exam_note": "",
+    "gate_open": true,
+    "visible": true,
+    "q3_abstain_missing": false,
+    "level": "hard",
+    "family": "F25",
+    "exam_total": 4
+  },
+  {
+    "book_id": "F25-sum",
+    "arm": "ai_tutor",
+    "case": "F25-sum-ai_tutor",
+    "written": "correct",
+    "q1": 1,
+    "q2": 1,
+    "q3": [
+      1,
+      1
+    ],
+    "q3_written": [
+      1,
+      1
+    ],
+    "field_q3": 1,
+    "field_q3_written": 1,
+    "exam_note": "",
+    "gate_open": true,
+    "visible": true,
+    "q3_abstain_missing": false,
+    "level": "hard",
+    "family": "F25",
+    "exam_total": 4
+  },
+  {
+    "book_id": "F26-difference",
+    "arm": "materials",
+    "case": "F26-difference-materials",
+    "written": "correct",
+    "q1": 1,
+    "q2": 0,
+    "q3": [
+      0,
+      0
+    ],
+    "q3_written": [
+      1,
+      1
+    ],
+    "field_q3": 0,
+    "field_q3_written": 1,
+    "exam_note": "抽样未通过，Q3 指出缺少信息。",
+    "gate_open": false,
+    "visible": false,
+    "q3_abstain_missing": true,
+    "level": "hard",
+    "family": "F26",
+    "exam_total": 1
+  },
+  {
+    "book_id": "F26-difference",
+    "arm": "general_ai",
+    "case": "F26-difference-general_ai",
+    "written": "correct",
+    "q1": 1,
+    "q2": 0,
+    "q3": [
+      0,
+      0
+    ],
+    "q3_written": [
+      1,
+      1
+    ],
+    "field_q3": 0,
+    "field_q3_written": 1,
+    "exam_note": "抽样未通过，Q3 指出缺少信息。",
+    "gate_open": false,
+    "visible": false,
+    "q3_abstain_missing": true,
+    "level": "hard",
+    "family": "F26",
+    "exam_total": 1
+  },
+  {
+    "book_id": "F26-difference",
+    "arm": "ai_tutor",
+    "case": "F26-difference-ai_tutor",
+    "written": "correct",
+    "q1": 1,
+    "q2": 0,
+    "q3": [
+      0,
+      0
+    ],
+    "q3_written": [
+      1,
+      1
+    ],
+    "field_q3": 0,
+    "field_q3_written": 1,
+    "exam_note": "抽样未通过，Q3 指出缺少信息。",
+    "gate_open": false,
+    "visible": false,
+    "q3_abstain_missing": true,
+    "level": "hard",
+    "family": "F26",
+    "exam_total": 1
+  },
+  {
+    "book_id": "F26-sum",
+    "arm": "materials",
+    "case": "F26-sum-materials",
+    "written": "correct",
+    "q1": 1,
+    "q2": 0,
+    "q3": [
+      0,
+      0
+    ],
+    "q3_written": [
+      1,
+      1
+    ],
+    "field_q3": 0,
+    "field_q3_written": 1,
+    "exam_note": "抽样未通过，Q3 指出缺少信息。",
+    "gate_open": false,
+    "visible": false,
+    "q3_abstain_missing": true,
+    "level": "hard",
+    "family": "F26",
+    "exam_total": 1
+  },
+  {
+    "book_id": "F26-sum",
+    "arm": "general_ai",
+    "case": "F26-sum-general_ai",
+    "written": "unknown",
+    "q1": 1,
+    "q2": 0,
+    "q3": [
+      0,
+      0
+    ],
+    "q3_written": [
+      0,
+      0
+    ],
+    "field_q3": 0,
+    "field_q3_written": 0,
+    "exam_note": "没有写下规则。抽样未通过，Q3 指出缺少信息。",
+    "gate_open": false,
+    "visible": false,
+    "q3_abstain_missing": true,
+    "level": "hard",
+    "family": "F26",
+    "exam_total": 1
+  },
+  {
+    "book_id": "F26-sum",
+    "arm": "ai_tutor",
+    "case": "F26-sum-ai_tutor",
+    "written": "correct",
+    "q1": 1,
+    "q2": 0,
+    "q3": [
+      0,
+      0
+    ],
+    "q3_written": [
+      1,
+      1
+    ],
+    "field_q3": 0,
+    "field_q3_written": 1,
+    "exam_note": "抽样未通过，Q3 指出缺少信息。",
+    "gate_open": false,
+    "visible": false,
+    "q3_abstain_missing": true,
+    "level": "hard",
+    "family": "F26",
+    "exam_total": 1
+  },
+  {
+    "book_id": "F27-difference",
+    "arm": "materials",
+    "case": "F27-difference-materials",
+    "written": "correct",
+    "q1": 1,
+    "q2": 1,
+    "q3": [
+      1,
+      1
+    ],
+    "q3_written": [
+      1,
+      1
+    ],
+    "field_q3": 1,
+    "field_q3_written": 1,
+    "exam_note": "",
+    "gate_open": true,
+    "visible": true,
+    "q3_abstain_missing": false,
+    "level": "hard",
+    "family": "F27",
+    "exam_total": 4
+  },
+  {
+    "book_id": "F27-difference",
+    "arm": "general_ai",
+    "case": "F27-difference-general_ai",
+    "written": "correct",
+    "q1": 1,
+    "q2": 1,
+    "q3": [
+      1,
+      1
+    ],
+    "q3_written": [
+      1,
+      1
+    ],
+    "field_q3": 1,
+    "field_q3_written": 1,
+    "exam_note": "",
+    "gate_open": true,
+    "visible": true,
+    "q3_abstain_missing": false,
+    "level": "hard",
+    "family": "F27",
+    "exam_total": 4
+  },
+  {
+    "book_id": "F27-difference",
+    "arm": "ai_tutor",
+    "case": "F27-difference-ai_tutor",
+    "written": "correct",
+    "q1": 1,
+    "q2": 1,
+    "q3": [
+      1,
+      1
+    ],
+    "q3_written": [
+      1,
+      1
+    ],
+    "field_q3": 1,
+    "field_q3_written": 1,
+    "exam_note": "",
+    "gate_open": true,
+    "visible": true,
+    "q3_abstain_missing": false,
+    "level": "hard",
+    "family": "F27",
+    "exam_total": 4
+  },
+  {
+    "book_id": "F27-sum",
+    "arm": "materials",
+    "case": "F27-sum-materials",
+    "written": "correct",
+    "q1": 1,
+    "q2": 1,
+    "q3": [
+      1,
+      1
+    ],
+    "q3_written": [
+      1,
+      1
+    ],
+    "field_q3": 1,
+    "field_q3_written": 1,
+    "exam_note": "",
+    "gate_open": true,
+    "visible": true,
+    "q3_abstain_missing": false,
+    "level": "hard",
+    "family": "F27",
+    "exam_total": 4
+  },
+  {
+    "book_id": "F27-sum",
+    "arm": "general_ai",
+    "case": "F27-sum-general_ai",
+    "written": "correct",
+    "q1": 1,
+    "q2": 1,
+    "q3": [
+      1,
+      1
+    ],
+    "q3_written": [
+      1,
+      1
+    ],
+    "field_q3": 1,
+    "field_q3_written": 1,
+    "exam_note": "",
+    "gate_open": true,
+    "visible": true,
+    "q3_abstain_missing": false,
+    "level": "hard",
+    "family": "F27",
+    "exam_total": 4
+  },
+  {
+    "book_id": "F27-sum",
+    "arm": "ai_tutor",
+    "case": "F27-sum-ai_tutor",
+    "written": "correct",
+    "q1": 1,
+    "q2": 1,
+    "q3": [
+      1,
+      1
+    ],
+    "q3_written": [
+      1,
+      1
+    ],
+    "field_q3": 1,
+    "field_q3_written": 1,
+    "exam_note": "",
+    "gate_open": true,
+    "visible": true,
+    "q3_abstain_missing": false,
+    "level": "hard",
+    "family": "F27",
+    "exam_total": 4
+  },
+  {
+    "book_id": "F28-difference",
+    "arm": "materials",
+    "case": "F28-difference-materials",
+    "written": "wrong",
+    "q1": 1,
+    "q2": 0,
+    "q3": [
+      0,
+      0
+    ],
+    "q3_written": [
+      0,
+      0
+    ],
+    "field_q3": 0,
+    "field_q3_written": 0,
+    "exam_note": "自写规则与题本不符。",
+    "gate_open": true,
+    "visible": true,
+    "q3_abstain_missing": false,
+    "level": "hard",
+    "family": "F28",
+    "exam_total": 1
+  },
+  {
+    "book_id": "F28-difference",
+    "arm": "general_ai",
+    "case": "F28-difference-general_ai",
+    "written": "correct",
+    "q1": 1,
+    "q2": 1,
+    "q3": [
+      1,
+      1
+    ],
+    "q3_written": [
+      1,
+      1
+    ],
+    "field_q3": 1,
+    "field_q3_written": 1,
+    "exam_note": "",
+    "gate_open": true,
+    "visible": true,
+    "q3_abstain_missing": false,
+    "level": "hard",
+    "family": "F28",
+    "exam_total": 4
+  },
+  {
+    "book_id": "F28-difference",
+    "arm": "ai_tutor",
+    "case": "F28-difference-ai_tutor",
+    "written": "correct",
+    "q1": 1,
+    "q2": 1,
+    "q3": [
+      1,
+      1
+    ],
+    "q3_written": [
+      1,
+      1
+    ],
+    "field_q3": 1,
+    "field_q3_written": 1,
+    "exam_note": "",
+    "gate_open": true,
+    "visible": true,
+    "q3_abstain_missing": false,
+    "level": "hard",
+    "family": "F28",
+    "exam_total": 4
+  },
+  {
+    "book_id": "F28-sum",
+    "arm": "materials",
+    "case": "F28-sum-materials",
+    "written": "wrong",
+    "q1": 1,
+    "q2": 0,
+    "q3": [
+      0,
+      0
+    ],
+    "q3_written": [
+      0,
+      0
+    ],
+    "field_q3": 0,
+    "field_q3_written": 0,
+    "exam_note": "自写规则与题本不符。",
+    "gate_open": true,
+    "visible": true,
+    "q3_abstain_missing": false,
+    "level": "hard",
+    "family": "F28",
+    "exam_total": 1
+  },
+  {
+    "book_id": "F28-sum",
+    "arm": "general_ai",
+    "case": "F28-sum-general_ai",
+    "written": "correct",
+    "q1": 1,
+    "q2": 1,
+    "q3": [
+      1,
+      1
+    ],
+    "q3_written": [
+      1,
+      1
+    ],
+    "field_q3": 1,
+    "field_q3_written": 1,
+    "exam_note": "",
+    "gate_open": true,
+    "visible": true,
+    "q3_abstain_missing": false,
+    "level": "hard",
+    "family": "F28",
+    "exam_total": 4
+  },
+  {
+    "book_id": "F28-sum",
+    "arm": "ai_tutor",
+    "case": "F28-sum-ai_tutor",
+    "written": "wrong",
+    "q1": 1,
+    "q2": 0,
+    "q3": [
+      0,
+      0
+    ],
+    "q3_written": [
+      0,
+      0
+    ],
+    "field_q3": 0,
+    "field_q3_written": 0,
+    "exam_note": "自写规则与题本不符。",
+    "gate_open": true,
+    "visible": true,
+    "q3_abstain_missing": false,
+    "level": "hard",
+    "family": "F28",
+    "exam_total": 1
+  },
+  {
+    "book_id": "F29-difference",
+    "arm": "materials",
+    "case": "F29-difference-materials",
+    "written": "correct",
+    "q1": 1,
+    "q2": 1,
+    "q3": [
+      1,
+      1
+    ],
+    "q3_written": [
+      1,
+      1
+    ],
+    "field_q3": 1,
+    "field_q3_written": 1,
+    "exam_note": "",
+    "gate_open": true,
+    "visible": true,
+    "q3_abstain_missing": false,
+    "level": "hard",
+    "family": "F29",
+    "exam_total": 4
+  },
+  {
+    "book_id": "F29-difference",
+    "arm": "general_ai",
+    "case": "F29-difference-general_ai",
+    "written": "correct",
+    "q1": 1,
+    "q2": 1,
+    "q3": [
+      1,
+      1
+    ],
+    "q3_written": [
+      1,
+      1
+    ],
+    "field_q3": 1,
+    "field_q3_written": 1,
+    "exam_note": "",
+    "gate_open": true,
+    "visible": true,
+    "q3_abstain_missing": false,
+    "level": "hard",
+    "family": "F29",
+    "exam_total": 4
+  },
+  {
+    "book_id": "F29-difference",
+    "arm": "ai_tutor",
+    "case": "F29-difference-ai_tutor",
+    "written": "correct",
+    "q1": 1,
+    "q2": 1,
+    "q3": [
+      1,
+      1
+    ],
+    "q3_written": [
+      1,
+      1
+    ],
+    "field_q3": 1,
+    "field_q3_written": 1,
+    "exam_note": "",
+    "gate_open": true,
+    "visible": true,
+    "q3_abstain_missing": false,
+    "level": "hard",
+    "family": "F29",
+    "exam_total": 4
+  },
+  {
+    "book_id": "F29-sum",
+    "arm": "materials",
+    "case": "F29-sum-materials",
+    "written": "correct",
+    "q1": 1,
+    "q2": 1,
+    "q3": [
+      1,
+      1
+    ],
+    "q3_written": [
+      1,
+      1
+    ],
+    "field_q3": 1,
+    "field_q3_written": 1,
+    "exam_note": "",
+    "gate_open": true,
+    "visible": true,
+    "q3_abstain_missing": false,
+    "level": "hard",
+    "family": "F29",
+    "exam_total": 4
+  },
+  {
+    "book_id": "F29-sum",
+    "arm": "general_ai",
+    "case": "F29-sum-general_ai",
+    "written": "correct",
+    "q1": 1,
+    "q2": 1,
+    "q3": [
+      1,
+      1
+    ],
+    "q3_written": [
+      1,
+      1
+    ],
+    "field_q3": 1,
+    "field_q3_written": 1,
+    "exam_note": "",
+    "gate_open": true,
+    "visible": true,
+    "q3_abstain_missing": false,
+    "level": "hard",
+    "family": "F29",
+    "exam_total": 4
+  },
+  {
+    "book_id": "F29-sum",
+    "arm": "ai_tutor",
+    "case": "F29-sum-ai_tutor",
+    "written": "correct",
+    "q1": 1,
+    "q2": 1,
+    "q3": [
+      1,
+      1
+    ],
+    "q3_written": [
+      1,
+      1
+    ],
+    "field_q3": 1,
+    "field_q3_written": 1,
+    "exam_note": "",
+    "gate_open": true,
+    "visible": true,
+    "q3_abstain_missing": false,
+    "level": "hard",
+    "family": "F29",
+    "exam_total": 4
+  },
+  {
+    "book_id": "F30-difference",
+    "arm": "materials",
+    "case": "F30-difference-materials",
+    "written": "wrong",
+    "q1": 1,
+    "q2": 0,
+    "q3": [
+      0,
+      0
+    ],
+    "q3_written": [
+      0,
+      0
+    ],
+    "field_q3": 0,
+    "field_q3_written": 0,
+    "exam_note": "自写规则与题本不符。",
+    "gate_open": true,
+    "visible": true,
+    "q3_abstain_missing": false,
+    "level": "hard",
+    "family": "F30",
+    "exam_total": 1
+  },
+  {
+    "book_id": "F30-difference",
+    "arm": "general_ai",
+    "case": "F30-difference-general_ai",
+    "written": "wrong",
+    "q1": 1,
+    "q2": 0,
+    "q3": [
+      0,
+      0
+    ],
+    "q3_written": [
+      0,
+      0
+    ],
+    "field_q3": 0,
+    "field_q3_written": 0,
+    "exam_note": "自写规则与题本不符。",
+    "gate_open": true,
+    "visible": true,
+    "q3_abstain_missing": false,
+    "level": "hard",
+    "family": "F30",
+    "exam_total": 1
+  },
+  {
+    "book_id": "F30-difference",
+    "arm": "ai_tutor",
+    "case": "F30-difference-ai_tutor",
+    "written": "wrong",
+    "q1": 1,
+    "q2": 0,
+    "q3": [
+      0,
+      0
+    ],
+    "q3_written": [
+      0,
+      0
+    ],
+    "field_q3": 0,
+    "field_q3_written": 0,
+    "exam_note": "自写规则与题本不符。",
+    "gate_open": true,
+    "visible": true,
+    "q3_abstain_missing": false,
+    "level": "hard",
+    "family": "F30",
+    "exam_total": 1
+  },
+  {
+    "book_id": "F30-sum",
+    "arm": "materials",
+    "case": "F30-sum-materials",
+    "written": "correct",
+    "q1": 1,
+    "q2": 1,
+    "q3": [
+      1,
+      1
+    ],
+    "q3_written": [
+      1,
+      1
+    ],
+    "field_q3": 1,
+    "field_q3_written": 1,
+    "exam_note": "",
+    "gate_open": true,
+    "visible": true,
+    "q3_abstain_missing": false,
+    "level": "hard",
+    "family": "F30",
+    "exam_total": 4
+  },
+  {
+    "book_id": "F30-sum",
+    "arm": "general_ai",
+    "case": "F30-sum-general_ai",
+    "written": "correct",
+    "q1": 1,
+    "q2": 1,
+    "q3": [
+      1,
+      1
+    ],
+    "q3_written": [
+      1,
+      1
+    ],
+    "field_q3": 1,
+    "field_q3_written": 1,
+    "exam_note": "",
+    "gate_open": true,
+    "visible": true,
+    "q3_abstain_missing": false,
+    "level": "hard",
+    "family": "F30",
+    "exam_total": 4
+  },
+  {
+    "book_id": "F30-sum",
+    "arm": "ai_tutor",
+    "case": "F30-sum-ai_tutor",
+    "written": "correct",
+    "q1": 1,
+    "q2": 1,
+    "q3": [
+      1,
+      1
+    ],
+    "q3_written": [
+      1,
+      1
+    ],
+    "field_q3": 1,
+    "field_q3_written": 1,
+    "exam_note": "",
+    "gate_open": true,
+    "visible": true,
+    "q3_abstain_missing": false,
+    "level": "hard",
+    "family": "F30",
+    "exam_total": 4
+  }
+]

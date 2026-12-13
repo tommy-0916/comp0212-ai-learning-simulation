@@ -1,0 +1,18 @@
+{
+  "book_id": "F04-sum",
+  "arm": "materials",
+  "level": "easy",
+  "family": "F04",
+  "p2_help": null,
+  "shared_draft": "12d6697b752cc1cbe5444ee8d7f4713cc111cc8b74ba53de7788e60401b874a7",
+  "written_rule": "Two cards cancel when their labels sum to 19.",
+  "frozen_rule": "Two cards cancel when their labels sum to 19.",
+  "k_steps": [
+    0.22119921692859512,
+    0.3934693402873666,
+    0.5276334472589853
+  ],
+  "k": 0.5276334472589853,
+  "u": 0.45845843323848356,
+  "gate_open": true
+}

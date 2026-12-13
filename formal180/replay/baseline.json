@@ -1,0 +1,145 @@
+{
+  "k": 0.5276334472589853,
+  "arms": {
+    "materials": {
+      "exact": 0.4572823209577873,
+      "mc": 0.45743616666666664,
+      "batch_sd": 0.08236970599085787,
+      "mc_se": 0.00026047588112952734,
+      "p025": 0.3,
+      "p975": 0.6166666666666667,
+      "direct_full": 52,
+      "observed_full": 32,
+      "actual_gate_replay_full": 32,
+      "opened_books": 38,
+      "mismatched_books": []
+    },
+    "general_ai": {
+      "exact": 0.46607621174543706,
+      "mc": 0.4662805,
+      "batch_sd": 0.08278889295247331,
+      "mc_se": 0.0002618014666936777,
+      "p025": 0.3,
+      "p975": 0.6333333333333333,
+      "direct_full": 53,
+      "observed_full": 34,
+      "actual_gate_replay_full": 34,
+      "opened_books": 38,
+      "mismatched_books": []
+    },
+    "ai_tutor": {
+      "exact": 0.4924578841083863,
+      "mc": 0.49267066666666665,
+      "batch_sd": 0.08647017854600247,
+      "mc_se": 0.00027344271388679467,
+      "p025": 0.31666666666666665,
+      "p975": 0.6666666666666666,
+      "direct_full": 56,
+      "observed_full": 34,
+      "actual_gate_replay_full": 34,
+      "opened_books": 38,
+      "mismatched_books": []
+    },
+    "all": {
+      "exact": 0.4719388056038702,
+      "mc": 0.4721291111111111,
+      "batch_sd": 0.08278889295247331,
+      "mc_se": 0.0002618014666936777,
+      "p025": 0.3111111111111111,
+      "p975": 0.6333333333333333,
+      "direct_full": 161,
+      "observed_full": 100,
+      "actual_gate_replay_full": 100,
+      "opened_books": 114
+    }
+  },
+  "difference": {
+    "exact": 0.03517556315059902,
+    "mc": 0.035234499999999995,
+    "batch_sd": 0.023534201711673676,
+    "mc_se": 7.442168032272209e-05,
+    "p025": -0.016666666666666666,
+    "p975": 0.08333333333333333,
+    "win_exact": 0.8731699635919143,
+    "win_mc": 0.87464,
+    "tie_exact": 0.09747243647354967,
+    "tie_mc": 0.09745,
+    "loss_exact": 0.029357599934535846,
+    "loss_mc": 0.02791
+  },
+  "distribution": [
+    {
+      "tutor_minus_self_full_count": -2,
+      "difference_pp": -3.3333333333333335,
+      "probability_exact": 0.0030927119165458958,
+      "mc_batches": 321,
+      "probability_mc": 0.00321
+    },
+    {
+      "tutor_minus_self_full_count": -1,
+      "difference_pp": -1.6666666666666667,
+      "probability_exact": 0.02626488801798995,
+      "mc_batches": 2470,
+      "probability_mc": 0.0247
+    },
+    {
+      "tutor_minus_self_full_count": 0,
+      "difference_pp": 0.0,
+      "probability_exact": 0.09747243647354967,
+      "mc_batches": 9745,
+      "probability_mc": 0.09745
+    },
+    {
+      "tutor_minus_self_full_count": 1,
+      "difference_pp": 1.6666666666666667,
+      "probability_exact": 0.2064536895889537,
+      "mc_batches": 20744,
+      "probability_mc": 0.20744
+    },
+    {
+      "tutor_minus_self_full_count": 2,
+      "difference_pp": 3.3333333333333335,
+      "probability_exact": 0.2729580543305768,
+      "mc_batches": 27297,
+      "probability_mc": 0.27297
+    },
+    {
+      "tutor_minus_self_full_count": 3,
+      "difference_pp": 5.0,
+      "probability_exact": 0.23066451023131163,
+      "mc_batches": 23058,
+      "probability_mc": 0.23058
+    },
+    {
+      "tutor_minus_self_full_count": 4,
+      "difference_pp": 6.666666666666667,
+      "probability_exact": 0.12166228629261433,
+      "mc_batches": 12276,
+      "probability_mc": 0.12276
+    },
+    {
+      "tutor_minus_self_full_count": 5,
+      "difference_pp": 8.333333333333334,
+      "probability_exact": 0.036616912118224536,
+      "mc_batches": 3631,
+      "probability_mc": 0.03631
+    },
+    {
+      "tutor_minus_self_full_count": 6,
+      "difference_pp": 10.0,
+      "probability_exact": 0.004814511030233439,
+      "mc_batches": 458,
+      "probability_mc": 0.00458
+    }
+  ],
+  "gate_open_families": 19,
+  "mismatches": 0,
+  "parameters": {
+    "k0": 0.0,
+    "rate": 0.25,
+    "units": 3,
+    "batches": 100000,
+    "seed": 20261211
+  },
+  "difference_definition": "Tutor minus self, matched Q3 full-credit rate, conditional on fixed responses."
+}

@@ -1,0 +1,18 @@
+{
+  "book_id": "N5-sum",
+  "arm": "general_ai",
+  "level": "hard",
+  "family": "N5",
+  "p2_help": "Your answer is correct: **sum 29** is the only proposed rule that fits our workbook.\n\nCheck each rule on our workbook’s cancelling pair **(7, 22)**:\n\n- **Sum 29:** \\(7+22=29\\) → fits.\n- **Absolute difference 21:** \\(|7-22|=15\\neq 21\\) → excluded.\n- **Twice first plus second = 33:** \\(2\\cdot 7+22=14+22=36\\neq 33\\) → excluded.\n\nSo only **sum 29** remains.\n\nThe other workbook’s pair **(7, 28)** is not evidence for our workbook’s rule; it just shows that workbook may use a different rule. Also, \\(7+28=35\\), so it would not fit “sum 29” anyway.",
+  "shared_draft": "9d61fab0d93bced8717a9ce0a0f29a39b5e6aa4f8927d6196e8003b8da17d0f2",
+  "written_rule": "Two cards cancel in this workbook exactly when their labels sum to 29.",
+  "frozen_rule": null,
+  "k_steps": [
+    0.22119921692859512,
+    0.3934693402873666,
+    0.5276334472589853
+  ],
+  "k": 0.5276334472589853,
+  "u": 0.5526944084045882,
+  "gate_open": false
+}

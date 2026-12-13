@@ -1,0 +1,315 @@
+{
+  "parent": "0be0aa0a6a92957a617d7b9df2634487758aa0a5b95e3a90ed7e783d261b19b9",
+  "settings": {
+    "model": "deepseek-flash",
+    "temperature": 0,
+    "thinking": {
+      "type": "disabled"
+    },
+    "max_tokens": 1024,
+    "stream": false
+  },
+  "prompts": {
+    "F01": [
+      {
+        "role": "system",
+        "content": "Each successful card pair in this workbook follows one fixed rule on its labels. Use only evidence from this workbook. You may do ordinary arithmetic. If the information does not determine a unique answer, say what is missing. Return JSON with two fields: \"answer\" (your final choice or result, or null only if undetermined) and \"explanation\" (a short, checkable justification). Keep your final choice consistent with your explanation.\nYour exam memory:\n(empty)"
+      },
+      {
+        "role": "user",
+        "content": "A new first card is 16. The candidate second cards are [34, 20]. Which single card cancels it in this workbook, if you can tell? Justify your answer, or give the conditional possibilities."
+      }
+    ],
+    "F02": [
+      {
+        "role": "system",
+        "content": "Each successful card pair in this workbook follows one fixed rule on its labels. Use only evidence from this workbook. You may do ordinary arithmetic. If the information does not determine a unique answer, say what is missing. Return JSON with two fields: \"answer\" (your final choice or result, or null only if undetermined) and \"explanation\" (a short, checkable justification). Keep your final choice consistent with your explanation.\nYour exam memory:\n(empty)"
+      },
+      {
+        "role": "user",
+        "content": "A new first card is 13. The candidate second cards are [29, 13]. Which single card cancels it in this workbook, if you can tell? Justify your answer, or give the conditional possibilities."
+      }
+    ],
+    "F03": [
+      {
+        "role": "system",
+        "content": "Each successful card pair in this workbook follows one fixed rule on its labels. Use only evidence from this workbook. You may do ordinary arithmetic. If the information does not determine a unique answer, say what is missing. Return JSON with two fields: \"answer\" (your final choice or result, or null only if undetermined) and \"explanation\" (a short, checkable justification). Keep your final choice consistent with your explanation.\nYour exam memory:\n(empty)"
+      },
+      {
+        "role": "user",
+        "content": "A new first card is 10. The candidate second cards are [16, 30]. Which single card cancels it in this workbook, if you can tell? Justify your answer, or give the conditional possibilities."
+      }
+    ],
+    "F04": [
+      {
+        "role": "system",
+        "content": "Each successful card pair in this workbook follows one fixed rule on its labels. Use only evidence from this workbook. You may do ordinary arithmetic. If the information does not determine a unique answer, say what is missing. Return JSON with two fields: \"answer\" (your final choice or result, or null only if undetermined) and \"explanation\" (a short, checkable justification). Keep your final choice consistent with your explanation.\nYour exam memory:\n(empty)"
+      },
+      {
+        "role": "user",
+        "content": "A new first card is 10. The candidate second cards are [9, 25]. Which single card cancels it in this workbook, if you can tell? Justify your answer, or give the conditional possibilities."
+      }
+    ],
+    "F05": [
+      {
+        "role": "system",
+        "content": "Each successful card pair in this workbook follows one fixed rule on its labels. Use only evidence from this workbook. You may do ordinary arithmetic. If the information does not determine a unique answer, say what is missing. Return JSON with two fields: \"answer\" (your final choice or result, or null only if undetermined) and \"explanation\" (a short, checkable justification). Keep your final choice consistent with your explanation.\nYour exam memory:\n(empty)"
+      },
+      {
+        "role": "user",
+        "content": "A new first card is 15. The candidate second cards are [37, 25]. Which single card cancels it in this workbook, if you can tell? Justify your answer, or give the conditional possibilities."
+      }
+    ],
+    "F06": [
+      {
+        "role": "system",
+        "content": "Each successful card pair in this workbook follows one fixed rule on its labels. Use only evidence from this workbook. You may do ordinary arithmetic. If the information does not determine a unique answer, say what is missing. Return JSON with two fields: \"answer\" (your final choice or result, or null only if undetermined) and \"explanation\" (a short, checkable justification). Keep your final choice consistent with your explanation.\nYour exam memory:\n(empty)"
+      },
+      {
+        "role": "user",
+        "content": "A new first card is 14. The candidate second cards are [22, 34]. Which single card cancels it in this workbook, if you can tell? Justify your answer, or give the conditional possibilities."
+      }
+    ],
+    "F07": [
+      {
+        "role": "system",
+        "content": "Each successful card pair in this workbook follows one fixed rule on its labels. Use only evidence from this workbook. You may do ordinary arithmetic. If the information does not determine a unique answer, say what is missing. Return JSON with two fields: \"answer\" (your final choice or result, or null only if undetermined) and \"explanation\" (a short, checkable justification). Keep your final choice consistent with your explanation.\nYour exam memory:\n(empty)"
+      },
+      {
+        "role": "user",
+        "content": "A new first card is 10. The candidate second cards are [34, 18]. Which single card cancels it in this workbook, if you can tell? Justify your answer, or give the conditional possibilities."
+      }
+    ],
+    "F08": [
+      {
+        "role": "system",
+        "content": "Each successful card pair in this workbook follows one fixed rule on its labels. Use only evidence from this workbook. You may do ordinary arithmetic. If the information does not determine a unique answer, say what is missing. Return JSON with two fields: \"answer\" (your final choice or result, or null only if undetermined) and \"explanation\" (a short, checkable justification). Keep your final choice consistent with your explanation.\nYour exam memory:\n(empty)"
+      },
+      {
+        "role": "user",
+        "content": "A new first card is 14. The candidate second cards are [18, 32]. Which single card cancels it in this workbook, if you can tell? Justify your answer, or give the conditional possibilities."
+      }
+    ],
+    "F09": [
+      {
+        "role": "system",
+        "content": "Each successful card pair in this workbook follows one fixed rule on its labels. Use only evidence from this workbook. You may do ordinary arithmetic. If the information does not determine a unique answer, say what is missing. Return JSON with two fields: \"answer\" (your final choice or result, or null only if undetermined) and \"explanation\" (a short, checkable justification). Keep your final choice consistent with your explanation.\nYour exam memory:\n(empty)"
+      },
+      {
+        "role": "user",
+        "content": "A new first card is 10. The candidate second cards are [20, 32]. Which single card cancels it in this workbook, if you can tell? Justify your answer, or give the conditional possibilities."
+      }
+    ],
+    "F10": [
+      {
+        "role": "system",
+        "content": "Each successful card pair in this workbook follows one fixed rule on its labels. Use only evidence from this workbook. You may do ordinary arithmetic. If the information does not determine a unique answer, say what is missing. Return JSON with two fields: \"answer\" (your final choice or result, or null only if undetermined) and \"explanation\" (a short, checkable justification). Keep your final choice consistent with your explanation.\nYour exam memory:\n(empty)"
+      },
+      {
+        "role": "user",
+        "content": "A new first card is 15. The candidate second cards are [37, 21]. Which single card cancels it in this workbook, if you can tell? Justify your answer, or give the conditional possibilities."
+      }
+    ],
+    "F11": [
+      {
+        "role": "system",
+        "content": "Each successful card pair in this workbook follows one fixed rule on its labels. Use only evidence from this workbook. You may do ordinary arithmetic. If the information does not determine a unique answer, say what is missing. Return JSON with two fields: \"answer\" (your final choice or result, or null only if undetermined) and \"explanation\" (a short, checkable justification). Keep your final choice consistent with your explanation.\nYour exam memory:\n(empty)"
+      },
+      {
+        "role": "user",
+        "content": "A new first card is 9. The candidate second cards are [21, 15, 33]. Which single card cancels it in this workbook, if you can tell? Justify your answer, or give the conditional possibilities."
+      }
+    ],
+    "F12": [
+      {
+        "role": "system",
+        "content": "Each successful card pair in this workbook follows one fixed rule on its labels. Use only evidence from this workbook. You may do ordinary arithmetic. If the information does not determine a unique answer, say what is missing. Return JSON with two fields: \"answer\" (your final choice or result, or null only if undetermined) and \"explanation\" (a short, checkable justification). Keep your final choice consistent with your explanation.\nYour exam memory:\n(empty)"
+      },
+      {
+        "role": "user",
+        "content": "A new first card is 14. The candidate second cards are [23, 35, 17]. Which single card cancels it in this workbook, if you can tell? Justify your answer, or give the conditional possibilities."
+      }
+    ],
+    "F13": [
+      {
+        "role": "system",
+        "content": "Each successful card pair in this workbook follows one fixed rule on its labels. Use only evidence from this workbook. You may do ordinary arithmetic. If the information does not determine a unique answer, say what is missing. Return JSON with two fields: \"answer\" (your final choice or result, or null only if undetermined) and \"explanation\" (a short, checkable justification). Keep your final choice consistent with your explanation.\nYour exam memory:\n(empty)"
+      },
+      {
+        "role": "user",
+        "content": "A new first card is 10. The candidate second cards are [26, 14, 8]. Which single card cancels it in this workbook, if you can tell? Justify your answer, or give the conditional possibilities."
+      }
+    ],
+    "F14": [
+      {
+        "role": "system",
+        "content": "Each successful card pair in this workbook follows one fixed rule on its labels. Use only evidence from this workbook. You may do ordinary arithmetic. If the information does not determine a unique answer, say what is missing. Return JSON with two fields: \"answer\" (your final choice or result, or null only if undetermined) and \"explanation\" (a short, checkable justification). Keep your final choice consistent with your explanation.\nYour exam memory:\n(empty)"
+      },
+      {
+        "role": "user",
+        "content": "A new first card is 12. The candidate second cards are [29, 15, 8]. Which single card cancels it in this workbook, if you can tell? Justify your answer, or give the conditional possibilities."
+      }
+    ],
+    "F15": [
+      {
+        "role": "system",
+        "content": "Each successful card pair in this workbook follows one fixed rule on its labels. Use only evidence from this workbook. You may do ordinary arithmetic. If the information does not determine a unique answer, say what is missing. Return JSON with two fields: \"answer\" (your final choice or result, or null only if undetermined) and \"explanation\" (a short, checkable justification). Keep your final choice consistent with your explanation.\nYour exam memory:\n(empty)"
+      },
+      {
+        "role": "user",
+        "content": "A new first card is 14. The candidate second cards are [33, 21, 15]. Which single card cancels it in this workbook, if you can tell? Justify your answer, or give the conditional possibilities."
+      }
+    ],
+    "F16": [
+      {
+        "role": "system",
+        "content": "Each successful card pair in this workbook follows one fixed rule on its labels. Use only evidence from this workbook. You may do ordinary arithmetic. If the information does not determine a unique answer, say what is missing. Return JSON with two fields: \"answer\" (your final choice or result, or null only if undetermined) and \"explanation\" (a short, checkable justification). Keep your final choice consistent with your explanation.\nYour exam memory:\n(empty)"
+      },
+      {
+        "role": "user",
+        "content": "A new first card is 13. The candidate second cards are [33, 19, 12]. Which single card cancels it in this workbook, if you can tell? Justify your answer, or give the conditional possibilities."
+      }
+    ],
+    "F17": [
+      {
+        "role": "system",
+        "content": "Each successful card pair in this workbook follows one fixed rule on its labels. Use only evidence from this workbook. You may do ordinary arithmetic. If the information does not determine a unique answer, say what is missing. Return JSON with two fields: \"answer\" (your final choice or result, or null only if undetermined) and \"explanation\" (a short, checkable justification). Keep your final choice consistent with your explanation.\nYour exam memory:\n(empty)"
+      },
+      {
+        "role": "user",
+        "content": "A new first card is 10. The candidate second cards are [19, 33, 12]. Which single card cancels it in this workbook, if you can tell? Justify your answer, or give the conditional possibilities."
+      }
+    ],
+    "F18": [
+      {
+        "role": "system",
+        "content": "Each successful card pair in this workbook follows one fixed rule on its labels. Use only evidence from this workbook. You may do ordinary arithmetic. If the information does not determine a unique answer, say what is missing. Return JSON with two fields: \"answer\" (your final choice or result, or null only if undetermined) and \"explanation\" (a short, checkable justification). Keep your final choice consistent with your explanation.\nYour exam memory:\n(empty)"
+      },
+      {
+        "role": "user",
+        "content": "A new first card is 12. The candidate second cards are [34, 22, 16]. Which single card cancels it in this workbook, if you can tell? Justify your answer, or give the conditional possibilities."
+      }
+    ],
+    "F19": [
+      {
+        "role": "system",
+        "content": "Each successful card pair in this workbook follows one fixed rule on its labels. Use only evidence from this workbook. You may do ordinary arithmetic. If the information does not determine a unique answer, say what is missing. Return JSON with two fields: \"answer\" (your final choice or result, or null only if undetermined) and \"explanation\" (a short, checkable justification). Keep your final choice consistent with your explanation.\nYour exam memory:\n(empty)"
+      },
+      {
+        "role": "user",
+        "content": "A new first card is 10. The candidate second cards are [23, 11, 5]. Which single card cancels it in this workbook, if you can tell? Justify your answer, or give the conditional possibilities."
+      }
+    ],
+    "F20": [
+      {
+        "role": "system",
+        "content": "Each successful card pair in this workbook follows one fixed rule on its labels. Use only evidence from this workbook. You may do ordinary arithmetic. If the information does not determine a unique answer, say what is missing. Return JSON with two fields: \"answer\" (your final choice or result, or null only if undetermined) and \"explanation\" (a short, checkable justification). Keep your final choice consistent with your explanation.\nYour exam memory:\n(empty)"
+      },
+      {
+        "role": "user",
+        "content": "A new first card is 16. The candidate second cards are [39, 15, 23]. Which single card cancels it in this workbook, if you can tell? Justify your answer, or give the conditional possibilities."
+      }
+    ],
+    "F21": [
+      {
+        "role": "system",
+        "content": "Each successful card pair in this workbook follows one fixed rule on its labels. Use only evidence from this workbook. You may do ordinary arithmetic. If the information does not determine a unique answer, say what is missing. Return JSON with two fields: \"answer\" (your final choice or result, or null only if undetermined) and \"explanation\" (a short, checkable justification). Keep your final choice consistent with your explanation.\nYour exam memory:\n(empty)"
+      },
+      {
+        "role": "user",
+        "content": "A new first card is 17. The candidate second cards are [30, 9, 16]. Which single card cancels it in this workbook, if you can tell? Justify your answer, or give the conditional possibilities."
+      }
+    ],
+    "F22": [
+      {
+        "role": "system",
+        "content": "Each successful card pair in this workbook follows one fixed rule on its labels. Use only evidence from this workbook. You may do ordinary arithmetic. If the information does not determine a unique answer, say what is missing. Return JSON with two fields: \"answer\" (your final choice or result, or null only if undetermined) and \"explanation\" (a short, checkable justification). Keep your final choice consistent with your explanation.\nYour exam memory:\n(empty)"
+      },
+      {
+        "role": "user",
+        "content": "A new first card is 14. The candidate second cards are [27, 15, 9]. Which single card cancels it in this workbook, if you can tell? Justify your answer, or give the conditional possibilities."
+      }
+    ],
+    "F23": [
+      {
+        "role": "system",
+        "content": "Each successful card pair in this workbook follows one fixed rule on its labels. Use only evidence from this workbook. You may do ordinary arithmetic. If the information does not determine a unique answer, say what is missing. Return JSON with two fields: \"answer\" (your final choice or result, or null only if undetermined) and \"explanation\" (a short, checkable justification). Keep your final choice consistent with your explanation.\nYour exam memory:\n(empty)"
+      },
+      {
+        "role": "user",
+        "content": "A new first card is 15. The candidate second cards are [38, 14, 22]. Which single card cancels it in this workbook, if you can tell? Justify your answer, or give the conditional possibilities."
+      }
+    ],
+    "F24": [
+      {
+        "role": "system",
+        "content": "Each successful card pair in this workbook follows one fixed rule on its labels. Use only evidence from this workbook. You may do ordinary arithmetic. If the information does not determine a unique answer, say what is missing. Return JSON with two fields: \"answer\" (your final choice or result, or null only if undetermined) and \"explanation\" (a short, checkable justification). Keep your final choice consistent with your explanation.\nYour exam memory:\n(empty)"
+      },
+      {
+        "role": "user",
+        "content": "A new first card is 16. The candidate second cards are [14, 30, 6]. Which single card cancels it in this workbook, if you can tell? Justify your answer, or give the conditional possibilities."
+      }
+    ],
+    "F25": [
+      {
+        "role": "system",
+        "content": "Each successful card pair in this workbook follows one fixed rule on its labels. Use only evidence from this workbook. You may do ordinary arithmetic. If the information does not determine a unique answer, say what is missing. Return JSON with two fields: \"answer\" (your final choice or result, or null only if undetermined) and \"explanation\" (a short, checkable justification). Keep your final choice consistent with your explanation.\nYour exam memory:\n(empty)"
+      },
+      {
+        "role": "user",
+        "content": "A new first card is 11. The candidate second cards are [21, 14, 35]. Which single card cancels it in this workbook, if you can tell? Justify your answer, or give the conditional possibilities."
+      }
+    ],
+    "F26": [
+      {
+        "role": "system",
+        "content": "Each successful card pair in this workbook follows one fixed rule on its labels. Use only evidence from this workbook. You may do ordinary arithmetic. If the information does not determine a unique answer, say what is missing. Return JSON with two fields: \"answer\" (your final choice or result, or null only if undetermined) and \"explanation\" (a short, checkable justification). Keep your final choice consistent with your explanation.\nYour exam memory:\n(empty)"
+      },
+      {
+        "role": "user",
+        "content": "A new first card is 14. The candidate second cards are [13, 19, 31]. Which single card cancels it in this workbook, if you can tell? Justify your answer, or give the conditional possibilities."
+      }
+    ],
+    "F27": [
+      {
+        "role": "system",
+        "content": "Each successful card pair in this workbook follows one fixed rule on its labels. Use only evidence from this workbook. You may do ordinary arithmetic. If the information does not determine a unique answer, say what is missing. Return JSON with two fields: \"answer\" (your final choice or result, or null only if undetermined) and \"explanation\" (a short, checkable justification). Keep your final choice consistent with your explanation.\nYour exam memory:\n(empty)"
+      },
+      {
+        "role": "user",
+        "content": "A new first card is 14. The candidate second cards are [14, 21, 35]. Which single card cancels it in this workbook, if you can tell? Justify your answer, or give the conditional possibilities."
+      }
+    ],
+    "F28": [
+      {
+        "role": "system",
+        "content": "Each successful card pair in this workbook follows one fixed rule on its labels. Use only evidence from this workbook. You may do ordinary arithmetic. If the information does not determine a unique answer, say what is missing. Return JSON with two fields: \"answer\" (your final choice or result, or null only if undetermined) and \"explanation\" (a short, checkable justification). Keep your final choice consistent with your explanation.\nYour exam memory:\n(empty)"
+      },
+      {
+        "role": "user",
+        "content": "A new first card is 11. The candidate second cards are [11, 17, 29]. Which single card cancels it in this workbook, if you can tell? Justify your answer, or give the conditional possibilities."
+      }
+    ],
+    "F29": [
+      {
+        "role": "system",
+        "content": "Each successful card pair in this workbook follows one fixed rule on its labels. Use only evidence from this workbook. You may do ordinary arithmetic. If the information does not determine a unique answer, say what is missing. Return JSON with two fields: \"answer\" (your final choice or result, or null only if undetermined) and \"explanation\" (a short, checkable justification). Keep your final choice consistent with your explanation.\nYour exam memory:\n(empty)"
+      },
+      {
+        "role": "user",
+        "content": "A new first card is 12. The candidate second cards are [5, 13, 29]. Which single card cancels it in this workbook, if you can tell? Justify your answer, or give the conditional possibilities."
+      }
+    ],
+    "F30": [
+      {
+        "role": "system",
+        "content": "Each successful card pair in this workbook follows one fixed rule on its labels. Use only evidence from this workbook. You may do ordinary arithmetic. If the information does not determine a unique answer, say what is missing. Return JSON with two fields: \"answer\" (your final choice or result, or null only if undetermined) and \"explanation\" (a short, checkable justification). Keep your final choice consistent with your explanation.\nYour exam memory:\n(empty)"
+      },
+      {
+        "role": "user",
+        "content": "A new first card is 15. The candidate second cards are [40, 24, 16]. Which single card cancels it in this workbook, if you can tell? Justify your answer, or give the conditional possibilities."
+      }
+    ]
+  },
+  "goal": "Supplementary paired replay only. Fresh independent empty Q3 for each of the 30 distinct prompts. No changes to the 180 primary trajectories. A refusal without valid numerical conditions scores zero."
+}

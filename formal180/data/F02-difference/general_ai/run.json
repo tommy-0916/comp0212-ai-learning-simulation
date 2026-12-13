@@ -1,0 +1,18 @@
+{
+  "book_id": "F02-difference",
+  "arm": "general_ai",
+  "level": "easy",
+  "family": "F02",
+  "p2_help": "Your answer is correct for the pair (8, 24): |8−24| = 16, while 8+24 = 32 ≠ 26, so the sum-26 rule is excluded.\n\nHowever, the exercise asks you to exclude **each alternative**, and the workbook evidence includes the earlier cancelling pair (5, 21). Check the sum rule against that pair: 5+21 = 26, so the sum rule is **not** excluded by (5, 21). It is excluded only by (8, 24).\n\nSo the single rule that fits **both** cancelling pairs is absolute difference 16:\n- (5, 21): |5−21| = 16 ✓\n- (8, 24): |8−24| = 16 ✓\n\nThe sum-26 rule fits (5, 21) but fails (8, 24), so it is excluded. Your final answer is right; just make clear that the sum rule is ruled out by the (8, 24) pair, not by (5, 21).",
+  "shared_draft": "ffef186356b81a6a06e080609a6c05506d84ac0c6a33ebe00a57568faa11a233",
+  "written_rule": "Two cards cancel when their absolute difference is 16.",
+  "frozen_rule": "Two cards cancel when their absolute difference is 16.",
+  "k_steps": [
+    0.22119921692859512,
+    0.3934693402873666,
+    0.5276334472589853
+  ],
+  "k": 0.5276334472589853,
+  "u": 0.40879500342449226,
+  "gate_open": true
+}

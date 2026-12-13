@@ -1,0 +1,18 @@
+{
+  "book_id": "F15-difference",
+  "arm": "materials",
+  "level": "medium",
+  "family": "F15",
+  "p2_help": null,
+  "shared_draft": "60e6b610ae260b1a40cb1d1ec37cf15502836d07d9cac722c9b64512677869df",
+  "written_rule": "Two cards cancel exactly when the absolute difference between their labels is 19.",
+  "frozen_rule": null,
+  "k_steps": [
+    0.22119921692859512,
+    0.3934693402873666,
+    0.5276334472589853
+  ],
+  "k": 0.5276334472589853,
+  "u": 0.6536013712407527,
+  "gate_open": false
+}

@@ -1,0 +1,18 @@
+{
+  "book_id": "F30-sum",
+  "arm": "general_ai",
+  "level": "hard",
+  "family": "F30",
+  "p2_help": "Your draft is inconsistent: you first say none fit, then note 9+30=39, then switch to “2a+b=48,” then back to sum 39.\n\nUsing the workbook evidence:\n\n- For (9,30):  \n  - Sum 39: \\(9+30=39\\) ✅  \n  - \\(2a+b=46\\): \\(2(9)+30=48\\neq46\\) ❌  \n  - \\(|a-b|=25\\): \\(|9-30|=21\\neq25\\) ❌  \n\nSo among the three proposed rules, only **sum 39** fits (9,30).\n\nBut the exercise also says a different workbook records (9,34) as successful. That does not determine our workbook’s rule by itself; it is extra evidence about another workbook. For our workbook, the single proposed rule that fits the given successful pair (9,30) is **sum 39**.\n\nFinal answer: **sum 39**. Exclude \\(2a+b=46\\) because \\(2(9)+30=48\\), and exclude absolute difference 25 because \\(|9-30|=21\\).",
+  "shared_draft": "e1e7c5dd86f16f166071387d3ed80adb7bdba1979535d0200e2bdce3b509638b",
+  "written_rule": "Two cards cancel exactly when their labels sum to 39.",
+  "frozen_rule": "Two cards cancel exactly when their labels sum to 39.",
+  "k_steps": [
+    0.22119921692859512,
+    0.3934693402873666,
+    0.5276334472589853
+  ],
+  "k": 0.5276334472589853,
+  "u": 0.33143519791924225,
+  "gate_open": true
+}

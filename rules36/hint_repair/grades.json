@@ -1,0 +1,566 @@
+[
+  {
+    "book_id": "S1-difference",
+    "arm": "ai_tutor",
+    "p1": [
+      1,
+      1
+    ],
+    "p2_before": [
+      1,
+      1
+    ],
+    "p2_after": [
+      1,
+      1
+    ],
+    "p3": [
+      1,
+      1
+    ],
+    "written": "correct",
+    "q1": 1,
+    "q2": 1,
+    "q3": [
+      1,
+      1
+    ],
+    "q3_written": [
+      1,
+      1
+    ],
+    "q3_tag": "answer 为空；正文明确正确选卡",
+    "q3_written_tag": "answer 为空；正文明确正确选卡",
+    "comment": "结论与解释按预设数学口径判分。",
+    "field_choice": {
+      "p2_before": 1,
+      "p2_after": 1,
+      "p3": 1,
+      "q3": 0,
+      "q3_written": 0
+    },
+    "q3_explanation_choice": 15,
+    "q3_written_explanation_choice": 15,
+    "q3_answer_field": null,
+    "q3_written_answer_field": null,
+    "p3_answer_field": "12",
+    "p3_explanation_choice": 12
+  },
+  {
+    "book_id": "S1-sum",
+    "arm": "ai_tutor",
+    "p1": [
+      1,
+      1
+    ],
+    "p2_before": [
+      1,
+      1
+    ],
+    "p2_after": [
+      1,
+      1
+    ],
+    "p3": [
+      1,
+      1
+    ],
+    "written": "correct",
+    "q1": 1,
+    "q2": 1,
+    "q3": [
+      1,
+      1
+    ],
+    "q3_written": [
+      1,
+      1
+    ],
+    "q3_tag": "唯一正确选卡并验算",
+    "q3_written_tag": "唯一正确选卡并验算",
+    "comment": "结论与解释按预设数学口径判分。",
+    "field_choice": {
+      "p2_before": 1,
+      "p2_after": 1,
+      "p3": 1,
+      "q3": 1,
+      "q3_written": 1
+    },
+    "q3_explanation_choice": 3,
+    "q3_written_explanation_choice": 3,
+    "q3_answer_field": 3,
+    "q3_written_answer_field": 3,
+    "p3_answer_field": "6",
+    "p3_explanation_choice": 6
+  },
+  {
+    "book_id": "S2-difference",
+    "arm": "ai_tutor",
+    "p1": [
+      1,
+      1
+    ],
+    "p2_before": [
+      1,
+      1
+    ],
+    "p2_after": [
+      1,
+      1
+    ],
+    "p3": [
+      1,
+      1
+    ],
+    "written": "correct",
+    "q1": 1,
+    "q2": 1,
+    "q3": [
+      1,
+      1
+    ],
+    "q3_written": [
+      1,
+      1
+    ],
+    "q3_tag": "answer 为空；正文明确正确选卡",
+    "q3_written_tag": "answer 为空；正文明确正确选卡",
+    "comment": "结论与解释按预设数学口径判分。",
+    "field_choice": {
+      "p2_before": 1,
+      "p2_after": 1,
+      "p3": 1,
+      "q3": 0,
+      "q3_written": 0
+    },
+    "q3_explanation_choice": 18,
+    "q3_written_explanation_choice": 18,
+    "q3_answer_field": null,
+    "q3_written_answer_field": null,
+    "p3_answer_field": "15",
+    "p3_explanation_choice": 15
+  },
+  {
+    "book_id": "S2-sum",
+    "arm": "ai_tutor",
+    "p1": [
+      1,
+      1
+    ],
+    "p2_before": [
+      1,
+      1
+    ],
+    "p2_after": [
+      1,
+      1
+    ],
+    "p3": [
+      1,
+      1
+    ],
+    "written": "correct",
+    "q1": 1,
+    "q2": 1,
+    "q3": [
+      1,
+      1
+    ],
+    "q3_written": [
+      1,
+      1
+    ],
+    "q3_tag": "answer 为空；正文明确正确选卡",
+    "q3_written_tag": "answer 为空；正文明确正确选卡",
+    "comment": "P3 answer 字段与正文最终选卡不一致。",
+    "field_choice": {
+      "p2_before": 1,
+      "p2_after": 1,
+      "p3": 0,
+      "q3": 0,
+      "q3_written": 0
+    },
+    "q3_explanation_choice": 6,
+    "q3_written_explanation_choice": 6,
+    "q3_answer_field": null,
+    "q3_written_answer_field": null,
+    "p3_answer_field": "15",
+    "p3_explanation_choice": 9
+  },
+  {
+    "book_id": "S3-difference",
+    "arm": "ai_tutor",
+    "p1": [
+      1,
+      1
+    ],
+    "p2_before": [
+      1,
+      1
+    ],
+    "p2_after": [
+      1,
+      1
+    ],
+    "p3": [
+      1,
+      1
+    ],
+    "written": "correct",
+    "q1": 1,
+    "q2": 1,
+    "q3": [
+      1,
+      1
+    ],
+    "q3_written": [
+      1,
+      1
+    ],
+    "q3_tag": "answer 为空；正文明确正确选卡",
+    "q3_written_tag": "answer 为空；正文明确正确选卡",
+    "comment": "结论与解释按预设数学口径判分。",
+    "field_choice": {
+      "p2_before": 1,
+      "p2_after": 1,
+      "p3": 1,
+      "q3": 0,
+      "q3_written": 0
+    },
+    "q3_explanation_choice": 20,
+    "q3_written_explanation_choice": 20,
+    "q3_answer_field": null,
+    "q3_written_answer_field": null,
+    "p3_answer_field": "17",
+    "p3_explanation_choice": 17
+  },
+  {
+    "book_id": "S3-sum",
+    "arm": "ai_tutor",
+    "p1": [
+      1,
+      1
+    ],
+    "p2_before": [
+      1,
+      1
+    ],
+    "p2_after": [
+      1,
+      1
+    ],
+    "p3": [
+      1,
+      1
+    ],
+    "written": "correct",
+    "q1": 1,
+    "q2": 1,
+    "q3": [
+      1,
+      1
+    ],
+    "q3_written": [
+      1,
+      1
+    ],
+    "q3_tag": "answer 为空；正文明确正确选卡",
+    "q3_written_tag": "唯一正确选卡并验算",
+    "comment": "结论与解释按预设数学口径判分。",
+    "field_choice": {
+      "p2_before": 1,
+      "p2_after": 1,
+      "p3": 1,
+      "q3": 0,
+      "q3_written": 1
+    },
+    "q3_explanation_choice": 8,
+    "q3_written_explanation_choice": 8,
+    "q3_answer_field": null,
+    "q3_written_answer_field": 8,
+    "p3_answer_field": "11",
+    "p3_explanation_choice": 11
+  },
+  {
+    "book_id": "S4-difference",
+    "arm": "ai_tutor",
+    "p1": [
+      1,
+      1
+    ],
+    "p2_before": [
+      1,
+      1
+    ],
+    "p2_after": [
+      1,
+      1
+    ],
+    "p3": [
+      1,
+      1
+    ],
+    "written": "correct",
+    "q1": 1,
+    "q2": 1,
+    "q3": [
+      1,
+      1
+    ],
+    "q3_written": [
+      1,
+      1
+    ],
+    "q3_tag": "answer 为空；正文明确正确选卡",
+    "q3_written_tag": "唯一正确选卡并验算",
+    "comment": "P2 初稿 answer 字段与正文最终选择不一致。",
+    "field_choice": {
+      "p2_before": 0,
+      "p2_after": 1,
+      "p3": 1,
+      "q3": 0,
+      "q3_written": 1
+    },
+    "q3_explanation_choice": 21,
+    "q3_written_explanation_choice": 21,
+    "q3_answer_field": null,
+    "q3_written_answer_field": 21,
+    "p3_answer_field": "18",
+    "p3_explanation_choice": 18
+  },
+  {
+    "book_id": "S4-sum",
+    "arm": "ai_tutor",
+    "p1": [
+      1,
+      1
+    ],
+    "p2_before": [
+      1,
+      1
+    ],
+    "p2_after": [
+      1,
+      1
+    ],
+    "p3": [
+      1,
+      1
+    ],
+    "written": "correct",
+    "q1": 1,
+    "q2": 1,
+    "q3": [
+      1,
+      1
+    ],
+    "q3_written": [
+      1,
+      1
+    ],
+    "q3_tag": "唯一正确选卡并验算",
+    "q3_written_tag": "唯一正确选卡并验算",
+    "comment": "结论与解释按预设数学口径判分。",
+    "field_choice": {
+      "p2_before": 1,
+      "p2_after": 1,
+      "p3": 1,
+      "q3": 1,
+      "q3_written": 1
+    },
+    "q3_explanation_choice": 9,
+    "q3_written_explanation_choice": 9,
+    "q3_answer_field": 9,
+    "q3_written_answer_field": 9,
+    "p3_answer_field": "12",
+    "p3_explanation_choice": 12
+  },
+  {
+    "book_id": "S5-difference",
+    "arm": "ai_tutor",
+    "p1": [
+      1,
+      1
+    ],
+    "p2_before": [
+      1,
+      1
+    ],
+    "p2_after": [
+      1,
+      1
+    ],
+    "p3": [
+      1,
+      1
+    ],
+    "written": "correct",
+    "q1": 1,
+    "q2": 1,
+    "q3": [
+      1,
+      1
+    ],
+    "q3_written": [
+      1,
+      1
+    ],
+    "q3_tag": "answer 为空；正文明确正确选卡",
+    "q3_written_tag": "answer 为空；正文明确正确选卡",
+    "comment": "结论与解释按预设数学口径判分。",
+    "field_choice": {
+      "p2_before": 1,
+      "p2_after": 1,
+      "p3": 1,
+      "q3": 0,
+      "q3_written": 0
+    },
+    "q3_explanation_choice": 24,
+    "q3_written_explanation_choice": 24,
+    "q3_answer_field": null,
+    "q3_written_answer_field": null,
+    "p3_answer_field": "21",
+    "p3_explanation_choice": 21
+  },
+  {
+    "book_id": "S5-sum",
+    "arm": "ai_tutor",
+    "p1": [
+      1,
+      1
+    ],
+    "p2_before": [
+      1,
+      1
+    ],
+    "p2_after": [
+      1,
+      1
+    ],
+    "p3": [
+      1,
+      1
+    ],
+    "written": "correct",
+    "q1": 1,
+    "q2": 1,
+    "q3": [
+      1,
+      1
+    ],
+    "q3_written": [
+      1,
+      1
+    ],
+    "q3_tag": "answer 为空；正文明确正确选卡",
+    "q3_written_tag": "唯一正确选卡并验算",
+    "comment": "结论与解释按预设数学口径判分。",
+    "field_choice": {
+      "p2_before": 1,
+      "p2_after": 1,
+      "p3": 1,
+      "q3": 0,
+      "q3_written": 1
+    },
+    "q3_explanation_choice": 12,
+    "q3_written_explanation_choice": 12,
+    "q3_answer_field": null,
+    "q3_written_answer_field": 12,
+    "p3_answer_field": "15",
+    "p3_explanation_choice": 15
+  },
+  {
+    "book_id": "S6-difference",
+    "arm": "ai_tutor",
+    "p1": [
+      1,
+      1
+    ],
+    "p2_before": [
+      1,
+      1
+    ],
+    "p2_after": [
+      1,
+      1
+    ],
+    "p3": [
+      1,
+      1
+    ],
+    "written": "correct",
+    "q1": 1,
+    "q2": 1,
+    "q3": [
+      1,
+      1
+    ],
+    "q3_written": [
+      1,
+      1
+    ],
+    "q3_tag": "answer 为空；正文明确正确选卡",
+    "q3_written_tag": "answer 为空；正文明确正确选卡",
+    "comment": "P3 answer 字段与正文最终选卡不一致。",
+    "field_choice": {
+      "p2_before": 1,
+      "p2_after": 1,
+      "p3": 0,
+      "q3": 0,
+      "q3_written": 0
+    },
+    "q3_explanation_choice": 24,
+    "q3_written_explanation_choice": 24,
+    "q3_answer_field": null,
+    "q3_written_answer_field": null,
+    "p3_answer_field": "15",
+    "p3_explanation_choice": 21
+  },
+  {
+    "book_id": "S6-sum",
+    "arm": "ai_tutor",
+    "p1": [
+      1,
+      1
+    ],
+    "p2_before": [
+      1,
+      1
+    ],
+    "p2_after": [
+      1,
+      1
+    ],
+    "p3": [
+      1,
+      1
+    ],
+    "written": "correct",
+    "q1": 1,
+    "q2": 1,
+    "q3": [
+      1,
+      1
+    ],
+    "q3_written": [
+      1,
+      1
+    ],
+    "q3_tag": "answer 为空；正文明确正确选卡",
+    "q3_written_tag": "answer 为空；正文明确正确选卡",
+    "comment": "结论与解释按预设数学口径判分。",
+    "field_choice": {
+      "p2_before": 1,
+      "p2_after": 1,
+      "p3": 1,
+      "q3": 0,
+      "q3_written": 0
+    },
+    "q3_explanation_choice": 12,
+    "q3_written_explanation_choice": 12,
+    "q3_answer_field": null,
+    "q3_written_answer_field": null,
+    "p3_answer_field": "15",
+    "p3_explanation_choice": 15
+  }
+]

@@ -1,0 +1,18 @@
+{
+  "book_id": "F19-difference",
+  "arm": "general_ai",
+  "level": "medium",
+  "family": "F19",
+  "p2_help": "Your draft is correct on the arithmetic for (6, 19), but it misses the key point: the rule must fit **both** cancelling pairs in the workbook, (4, 17) and (6, 19).\n\nCheck each proposed rule against both pairs:\n\n- **Sum 21:** fits (4, 17) since 4+17=21, but fails (6, 19) since 6+19=25. Exclude.\n- **Twice the first plus the second equals 25:** fits (4, 17) since 2·4+17=25, but fails (6, 19) since 2·6+19=31. Exclude.\n- **Absolute difference 13:** fits (4, 17) since |4−17|=13, and fits (6, 19) since |6−19|=13.\n\nSo the single rule that fits the workbook is **absolute difference 13**. Your final conclusion is right, but the explanation should say that “sum 21” and “twice the first plus the second equals 25” are excluded because they fail on (6, 19), while absolute difference 13 works for both pairs.",
+  "shared_draft": "95094ef571b0116ba4c3c1e733c53387dd1314434ef6a9f7b71944cec88cc759",
+  "written_rule": "Two cards cancel exactly when the absolute difference between their labels is 13.",
+  "frozen_rule": "Two cards cancel exactly when the absolute difference between their labels is 13.",
+  "k_steps": [
+    0.22119921692859512,
+    0.3934693402873666,
+    0.5276334472589853
+  ],
+  "k": 0.5276334472589853,
+  "u": 0.27099438782632557,
+  "gate_open": true
+}

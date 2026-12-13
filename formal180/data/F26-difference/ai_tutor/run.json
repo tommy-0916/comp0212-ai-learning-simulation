@@ -1,0 +1,18 @@
+{
+  "book_id": "F26-difference",
+  "arm": "ai_tutor",
+  "level": "hard",
+  "family": "F26",
+  "p2_help": "When you test every proposed rule on both pairs from this workbook, which predictions agree with both observations?",
+  "shared_draft": "a9f443acf51133ec3d7ba06539a76fd7fd8f85031d012911bc2b0f52128d62da",
+  "written_rule": "Two cards cancel when the absolute difference between their labels is 17.",
+  "frozen_rule": null,
+  "k_steps": [
+    0.22119921692859512,
+    0.3934693402873666,
+    0.5276334472589853
+  ],
+  "k": 0.5276334472589853,
+  "u": 0.5466552735942581,
+  "gate_open": false
+}

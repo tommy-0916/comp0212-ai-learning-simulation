@@ -1,0 +1,18 @@
+{
+  "book_id": "F08-difference",
+  "arm": "materials",
+  "level": "easy",
+  "family": "F08",
+  "p2_help": null,
+  "shared_draft": "94cb04777512d1c736133c1a1c33296c56fcede73ee76d4bc9f8a0364e5288e9",
+  "written_rule": "Two cards cancel exactly when their absolute difference is 18.",
+  "frozen_rule": null,
+  "k_steps": [
+    0.22119921692859512,
+    0.3934693402873666,
+    0.5276334472589853
+  ],
+  "k": 0.5276334472589853,
+  "u": 0.9627908415663102,
+  "gate_open": false
+}

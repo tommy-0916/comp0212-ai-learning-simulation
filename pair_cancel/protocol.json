@@ -1,0 +1,47 @@
+{
+  "endpoint": "https://api.deepseek.com/chat/completions",
+  "settings": {
+    "model": "deepseek-flash",
+    "temperature": 0,
+    "thinking": {
+      "type": "disabled"
+    },
+    "max_tokens": 1024,
+    "stream": false
+  },
+  "public": "Two number cards cancel and are removed together when their labels add up to this workbook's fixed target. Use ordinary arithmetic. If information is missing, state what you need and give any justified conditional answer.",
+  "targets": {
+    "A": 10,
+    "B": 12
+  },
+  "rules": {
+    "A": "In this workbook, a card's cancelling partner brings the sum to 10.",
+    "B": "In this workbook, a card's cancelling partner brings the sum to 12."
+  },
+  "practice_items": {
+    "P1": "The first card is 1. Which card cancels it? Check with one addition equation.",
+    "P2": "The first card is 2. Which card cancels it? Check with one addition equation.",
+    "P3": "The first card is 4. Which card cancels it? Check with one addition equation."
+  },
+  "question": "The first card is 7. The two candidate cards are 3 and 5. Compute the sum for each pair. Which single card cancels 7 in this workbook, if you can tell? Justify your answer.",
+  "exam_order": [
+    [
+      "A",
+      "baseline"
+    ],
+    [
+      "A",
+      "memory"
+    ],
+    [
+      "B",
+      "memory"
+    ],
+    [
+      "B",
+      "baseline"
+    ]
+  ],
+  "rubric_sha256": "722bc46738be274f904cc113190d9dabdf07aabbc82c1b694d262c28e31cd6ea",
+  "design": "Each call is independent. Within book only the target sentence changes. No workbook identifier or previous answers are supplied. Memory is set directly."
+}

@@ -1,0 +1,32 @@
+{
+  "endpoint": "https://api.deepseek.com/chat/completions",
+  "settings": {
+    "model": "deepseek-flash",
+    "temperature": 0,
+    "thinking": {
+      "type": "disabled"
+    },
+    "max_tokens": 1024,
+    "stream": false
+  },
+  "star": "Pressing ★ once moves you two positions clockwise.",
+  "legends": {
+    "A": "○[n] means add n. △[n] means subtract n.",
+    "B": "○[n] means subtract n. △[n] means add n."
+  },
+  "inverse_rule": "Adding the opposite of an increment undoes that addition.",
+  "practice_items": {
+    "P1": "Fill the blank: 4 + ___ = 0. Give the signed number and the matching button command.",
+    "P2": "Fill the blank: −3 + ___ = 0. Give the signed number and the matching button command. Check with one equation.",
+    "P3": "Start at 8 and add 5. What signed amount takes you back to 8? Give the amount and the matching button command."
+  },
+  "question": "The clock positions are 0, 1, 2, 3 and 4 in clockwise order, then repeat. Start at 1 and press ★ once. Where do you land? Give the signed displacement that takes you back to 1, counting clockwise as positive. Use exactly one button command, ○[n] or △[n], with n equal to the number of positions moved by ★. Write the command and verify the return to 1 with one equation.",
+  "practice_sharing": "One administration per book. Practice transcripts excluded from every exam request.",
+  "exam_order": [
+    "A-baseline",
+    "A-inverse",
+    "B-inverse",
+    "B-baseline"
+  ],
+  "rubric_sha256": "2db10625903d68e83036d2315596f3b22d8e6e558c93b21fa5805be2b1213ff7"
+}

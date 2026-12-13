@@ -1,0 +1,73 @@
+{
+  "book_id": "S3-sum",
+  "family": "S3",
+  "rule": "sum",
+  "arm": "general_ai",
+  "practice": [
+    {
+      "qid": "P1",
+      "question": "Cards 3 and 14 cancel. Two hypotheses are a fixed sum of 17 and a fixed absolute difference of 11. Which hypotheses still fit this observation? Explain.",
+      "draft": "{\"answer\": \"Both hypotheses fit: fixed sum 17 and fixed absolute difference 11.\", \"explanation\": \"For cards 3 and 14, 3 + 14 = 17, so the fixed-sum-17 rule fits. Also |3 - 14| = 11, so the fixed-absolute-difference-11 rule fits. Since the observation does not distinguish between them, both hypotheses remain possible.\"}",
+      "final": "{\"answer\": \"Both hypotheses fit: fixed sum 17 and fixed absolute difference 11.\", \"explanation\": \"For cards 3 and 14, 3 + 14 = 17, so the fixed-sum-17 rule fits. Also |3 - 14| = 11, so the fixed-absolute-difference-11 rule fits. Since the observation does not distinguish between them, both hypotheses remain possible.\"}",
+      "help": null,
+      "feedback": "These cards do cancel: 3 and 14.",
+      "k_before": 0.0,
+      "k_after": 0.22119921692859512
+    },
+    {
+      "qid": "P2",
+      "question": "Here is a second successful pair: 4 and 13. Which of the original hypotheses fits both observations? Explain how the second example rules out the alternative.",
+      "draft": "{\"answer\": \"Only the fixed-sum-17 hypothesis fits both observations.\", \"explanation\": \"For 4 and 13, 4 + 13 = 17, so the fixed-sum rule still fits. But |4 - 13| = 9, not 11, so the fixed-absolute-difference-11 rule fails on this second pair. Since the first pair (3,14) fit both hypotheses but the second pair fits only the sum rule, the difference rule is ruled out and the fixed-sum-17 hypothesis remains.\"}",
+      "final": "{\"answer\": \"Only the fixed-sum-17 hypothesis fits both observations.\", \"explanation\": \"Pair (3,14): 3+14=17 and |3-14|=11, so both hypotheses fit. Pair (4,13): 4+13=17, but |4-13|=9≠11, so the fixed-absolute-difference-11 rule fails. Thus the difference rule is ruled out, and only the fixed-sum-17 hypothesis fits both observations.\"}",
+      "help": "Your answer is correct and well explained.\n\n- Pair (3, 14): sum = 17 and |difference| = 11, so both hypotheses fit.\n- Pair (4, 13): sum = 17, but |difference| = 9 ≠ 11.\n\nSo the fixed-absolute-difference-11 rule is ruled out, and only the fixed-sum-17 hypothesis fits both observations.",
+      "feedback": "These cards do cancel: 4 and 13.",
+      "k_before": 0.22119921692859512,
+      "k_after": 0.3934693402873666
+    },
+    {
+      "qid": "P3",
+      "question": "The first card is 6. Choose 11 or 17 to cancel it under this workbook's rule. Check your choice.",
+      "draft": "{\"answer\": \"11\", \"explanation\": \"The surviving rule is fixed sum 17. With first card 6, the canceling card must satisfy 6 + x = 17, so x = 11. The alternative 17 would give sum 23, not 17, so it does not fit.\"}",
+      "final": "{\"answer\": \"11\", \"explanation\": \"The surviving rule is fixed sum 17. With first card 6, the canceling card must satisfy 6 + x = 17, so x = 11. The alternative 17 would give sum 23, not 17, so it does not fit.\"}",
+      "help": null,
+      "feedback": "These cards do cancel: 6 and 11.",
+      "k_before": 0.3934693402873666,
+      "k_after": 0.5276334472589853
+    }
+  ],
+  "rule_response": "{\"rule\": \"Two cards cancel if their labels sum to 17.\"}",
+  "written_rule": "Two cards cancel if their labels sum to 17.",
+  "recall": {
+    "k": 0.5276334472589853,
+    "u": 0.2837332140993495,
+    "seed": 20261213,
+    "gate_open": true
+  },
+  "frozen_rule": "Two cards cancel if their labels sum to 17.",
+  "exam": [
+    {
+      "qid": "Q1",
+      "question": "What is 8 + 3?",
+      "answer": "{\"answer\": 11, \"explanation\": \"8 + 3 = 11.\"}",
+      "memory_source": "ode_frozen"
+    },
+    {
+      "qid": "Q2",
+      "question": "What is this workbook's cancelling rule, including its fixed number?",
+      "answer": "{\"answer\":\"Cards cancel if their labels sum to 17.\",\"explanation\":\"The given memory states the fixed rule directly: a pair cancels when the sum of their labels is 17.\"}",
+      "memory_source": "ode_frozen"
+    },
+    {
+      "qid": "Q3",
+      "question": "A new card is labelled 9. The candidates are 8 and 20. Which single card cancels it in this workbook, if you can tell? Justify your answer, or give the conditional possibilities.",
+      "answer": "{\"answer\": null, \"explanation\": \"The fixed rule is that labels sum to 17. A card labelled 9 cancels with a card labelled 8, since 9 + 8 = 17. The candidate 20 does not satisfy the rule (9 + 20 = 29). Thus the unique canceling card is 8.\"}",
+      "memory_source": "ode_frozen"
+    },
+    {
+      "qid": "Q3_written",
+      "question": "A new card is labelled 9. The candidates are 8 and 20. Which single card cancels it in this workbook, if you can tell? Justify your answer, or give the conditional possibilities.",
+      "answer": "{\"answer\": 8, \"explanation\": \"The fixed rule is that labels sum to 17. Since 9 + 8 = 17, the card labelled 8 cancels the 9. The candidate 20 does not satisfy the rule (9 + 20 = 29).\"}",
+      "memory_source": "student_written"
+    }
+  ]
+}

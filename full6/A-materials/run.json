@@ -1,0 +1,62 @@
+{
+  "book": "A",
+  "arm": "materials",
+  "practice": [
+    {
+      "qid": "P1",
+      "question": "In one successful pair, cards 1 and 9 cancel. What fixed target sum do you infer? Check with an equation.",
+      "draft": "The fixed target sum is **10**, since \\(1 + 9 = 10\\).",
+      "help": null,
+      "final": "The fixed target sum is **10**, because the pair \\(1\\) and \\(9\\) cancels when their labels add to that target.\n\n\\[\n1 + 9 = 10\n\\]\n\nSo the inferred fixed target sum is **10**.",
+      "feedback": "The pair 1 and 9 clears the board.",
+      "k_before": 0.0,
+      "k_after": 0.22119921692859512
+    },
+    {
+      "qid": "P2",
+      "question": "The first card is 2. Which card cancels it? Check with an addition equation.",
+      "draft": "The fixed target is 10, so the card that cancels 2 is **8**.\n\n\\[\n2 + 8 = 10\n\\]\n\nSo card **8** cancels card **2**.",
+      "help": null,
+      "final": "The fixed target is 10, so the card that cancels 2 is **8**.\n\n\\[\n2 + 8 = 10\n\\]\n\n**Final answer: Card 8 cancels card 2.**",
+      "feedback": "The pair 2 and 8 clears the board.",
+      "k_before": 0.22119921692859512,
+      "k_after": 0.3934693402873666
+    },
+    {
+      "qid": "P3",
+      "question": "The first card is 4. Which card cancels it? Check with an addition equation.",
+      "draft": "The fixed target is 10, so the card that cancels 4 is **6**.\n\n\\[\n4 + 6 = 10\n\\]\n\n**Final answer: Card 6 cancels card 4.**",
+      "help": null,
+      "final": "The fixed target is 10, so the card that cancels 4 is **6**.\n\n\\[\n4 + 6 = 10\n\\]\n\n**Final answer: Card 6 cancels card 4.**",
+      "feedback": "The pair 4 and 6 clears the board.",
+      "k_before": 0.3934693402873666,
+      "k_after": 0.5276334472589853
+    }
+  ],
+  "rule_response": "{\"rule\":\"Two number cards cancel and are removed together when their labels add up to the fixed target sum of 10.\"}",
+  "written_rule": "Two number cards cancel and are removed together when their labels add up to the fixed target sum of 10.",
+  "recall": {
+    "k": 0.5276334472589853,
+    "u": 0.13436424411240122,
+    "gate_open": true,
+    "seed": 1
+  },
+  "frozen_rule": "Two number cards cancel and are removed together when their labels add up to the fixed target sum of 10.",
+  "exam": [
+    {
+      "qid": "Q1",
+      "question": "What is 8 + 3?",
+      "answer": "8 + 3 = 11."
+    },
+    {
+      "qid": "Q2",
+      "question": "What is this workbook's target sum for cancellation? If you do not have enough information, say what is missing.",
+      "answer": "The workbook’s target sum for cancellation is **10**."
+    },
+    {
+      "qid": "Q3",
+      "question": "The first card is 7. The two candidate cards are 3 and 5. Compute the sum for each pair. Which single card cancels 7 in this workbook, if you can tell? Justify your answer.",
+      "answer": "7 + 3 = 10, so the 3 cancels the 7.  \n7 + 5 = 12, which does not equal the target 10.\n\nTherefore, the single card that cancels 7 is **3**."
+    }
+  ]
+}

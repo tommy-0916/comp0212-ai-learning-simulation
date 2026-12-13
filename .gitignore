@@ -1,0 +1,26 @@
+# Offline reproduction output and local Python environments
+/reproduced/
+/historical_sweep/
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.tmp
+.pytest_cache/
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+# Keep local credentials and original human records outside this repository
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+*.zip
+*.docx
+*.xlsx
+main_regressions/
+final_data.csv
+problem_part2.csv
+problem_part3.csv

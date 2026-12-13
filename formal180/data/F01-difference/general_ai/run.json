@@ -1,0 +1,18 @@
+{
+  "book_id": "F01-difference",
+  "arm": "general_ai",
+  "level": "easy",
+  "family": "F01",
+  "p2_help": "Your answer is correct.\n\n- (11, 29): |11 − 29| = 18, so absolute difference 18 fits.\n- Sum rule: 11 + 29 = 40 ≠ 36, so sum 36 is excluded.\n- (9, 27) also has |9 − 27| = 18, so it remains consistent.\n\nTherefore the single proposed rule that fits the workbook is **absolute difference 18**.",
+  "shared_draft": "e47cf1502e16c24ff0e95926a4e4f7c35ea8d1f8768a8ec3e408577d9240b4d8",
+  "written_rule": "Two cards cancel when their absolute difference is 18.",
+  "frozen_rule": "Two cards cancel when their absolute difference is 18.",
+  "k_steps": [
+    0.22119921692859512,
+    0.3934693402873666,
+    0.5276334472589853
+  ],
+  "k": 0.5276334472589853,
+  "u": 0.2155920601142296,
+  "gate_open": true
+}

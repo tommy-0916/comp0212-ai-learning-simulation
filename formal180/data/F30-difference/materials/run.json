@@ -1,0 +1,18 @@
+{
+  "book_id": "F30-difference",
+  "arm": "materials",
+  "level": "hard",
+  "family": "F30",
+  "p2_help": null,
+  "shared_draft": "28b2f6552c23b1e16ba41bbd573cb10fd4130823b62cb29abcb5c73a529bdf10",
+  "written_rule": "The labels of a cancelling pair have a sum of 39.",
+  "frozen_rule": "The labels of a cancelling pair have a sum of 39.",
+  "k_steps": [
+    0.22119921692859512,
+    0.3934693402873666,
+    0.5276334472589853
+  ],
+  "k": 0.5276334472589853,
+  "u": 0.33143519791924225,
+  "gate_open": true
+}

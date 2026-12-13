@@ -1,0 +1,18 @@
+{
+  "book_id": "F25-sum",
+  "arm": "general_ai",
+  "level": "hard",
+  "family": "F25",
+  "p2_help": "Your final answer “sum 32” is correct, but the reasoning needs tightening.\n\nUse the evidence:\n\n- Our workbook: (4,28) and (7,25) cancel.\n- Other workbook: (7,31) successful — this is not evidence for our workbook.\n\nCheck the three proposed rules on our workbook:\n\n1. Absolute difference 24:  \n   (4,28): |28−4|=24 fits.  \n   (7,25): |25−7|=18, not 24. Excluded.\n\n2. Twice first plus second equals 36:  \n   (4,28): 2×4+28=36 fits.  \n   (7,25): 2×7+25=39, not 36. Excluded.\n\n3. Sum 32:  \n   (4,28): 4+28=32 fits.  \n   (7,25): 7+25=32 fits.  \n   So sum 32 remains.\n\nTherefore the single rule fitting our workbook is **sum 32**.\n\nYour draft briefly says “sum 32 is excluded” and then corrects itself; remove that confusion. Also, do not use (7,31) to decide our workbook’s rule.",
+  "shared_draft": "96d7e463cbac6b8205be9746e2aba910832bb4f6c93ddc1b7e4494822dabbfe0",
+  "written_rule": "Two cards cancel in this workbook exactly when their labels sum to 32.",
+  "frozen_rule": "Two cards cancel in this workbook exactly when their labels sum to 32.",
+  "k_steps": [
+    0.22119921692859512,
+    0.3934693402873666,
+    0.5276334472589853
+  ],
+  "k": 0.5276334472589853,
+  "u": 0.028960776852087755,
+  "gate_open": true
+}

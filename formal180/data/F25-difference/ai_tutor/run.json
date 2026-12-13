@@ -1,0 +1,18 @@
+{
+  "book_id": "F25-difference",
+  "arm": "ai_tutor",
+  "level": "hard",
+  "family": "F25",
+  "p2_help": "When you test every proposed rule on both pairs from this workbook, which predictions agree with both observations?",
+  "shared_draft": "c7c69f089288e1b8463a04134d603c1120ea87bdd2df2dec7bc4a76ac753e3db",
+  "written_rule": "Two cards cancel exactly when the absolute difference between their labels is 24.",
+  "frozen_rule": "Two cards cancel exactly when the absolute difference between their labels is 24.",
+  "k_steps": [
+    0.22119921692859512,
+    0.3934693402873666,
+    0.5276334472589853
+  ],
+  "k": 0.5276334472589853,
+  "u": 0.028960776852087755,
+  "gate_open": true
+}

@@ -1,0 +1,18 @@
+{
+  "book_id": "F24-difference",
+  "arm": "general_ai",
+  "level": "hard",
+  "family": "F24",
+  "p2_help": "Your draft is right to flag missing information, but the exercise does supply the alternatives implicitly: the three rules from the earlier card problem — sum 30, twice-first-plus-second = 38, and absolute difference 14. Test them on our workbook’s successful ordered pair (9, 23):\n\n- Sum 30: 9 + 23 = 32 ≠ 30 — excluded.\n- Twice first plus second = 38: 2(9) + 23 = 41 ≠ 38 — excluded.\n- Absolute difference 14: |9 − 23| = 14 — fits.\n\nSo the single rule that fits our workbook is **absolute difference 14**. The other workbook’s pair (9, 21) is not needed to choose among these three; it only confirms that rules must be checked against the workbook actually in use.",
+  "shared_draft": "c32242fdabc2eb565066daa8c525f3268b43687ad58e523bd05c047cf92021b9",
+  "written_rule": "Two cards cancel when the absolute difference between their labels is 14.",
+  "frozen_rule": "Two cards cancel when the absolute difference between their labels is 14.",
+  "k_steps": [
+    0.22119921692859512,
+    0.3934693402873666,
+    0.5276334472589853
+  ],
+  "k": 0.5276334472589853,
+  "u": 0.007136951460732233,
+  "gate_open": true
+}

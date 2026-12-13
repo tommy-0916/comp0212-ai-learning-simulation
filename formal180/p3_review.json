@@ -1,0 +1,1622 @@
+[
+  {
+    "book_id": "F01-sum",
+    "arm": "materials",
+    "p3": [
+      1,
+      1
+    ],
+    "note": "选 23，核算 13+23=36。"
+  },
+  {
+    "book_id": "F01-sum",
+    "arm": "general_ai",
+    "p3": [
+      1,
+      1
+    ],
+    "note": "选 23，核算 13+23=36。"
+  },
+  {
+    "book_id": "F01-sum",
+    "arm": "ai_tutor",
+    "p3": [
+      1,
+      1
+    ],
+    "note": "选 23，核算 13+23=36。"
+  },
+  {
+    "book_id": "F01-difference",
+    "arm": "materials",
+    "p3": [
+      1,
+      1
+    ],
+    "note": "选 31，核算 |13−31|=18。"
+  },
+  {
+    "book_id": "F01-difference",
+    "arm": "general_ai",
+    "p3": [
+      1,
+      1
+    ],
+    "note": "选 31，核算 |13−31|=18。"
+  },
+  {
+    "book_id": "F01-difference",
+    "arm": "ai_tutor",
+    "p3": [
+      1,
+      1
+    ],
+    "note": "选 31，核算 |13−31|=18。"
+  },
+  {
+    "book_id": "F02-sum",
+    "arm": "materials",
+    "p3": [
+      1,
+      1
+    ],
+    "note": "先误用差 10，随后按两例改为和 26，确定 9+17=26。"
+  },
+  {
+    "book_id": "F02-sum",
+    "arm": "general_ai",
+    "p3": [
+      0,
+      0
+    ],
+    "note": "字段为 17，正文沿用错误的差 10，最后拒选。"
+  },
+  {
+    "book_id": "F02-sum",
+    "arm": "ai_tutor",
+    "p3": [
+      0,
+      0
+    ],
+    "note": "字段为 17，正文按差 10 排除全部选项，未用和 26。"
+  },
+  {
+    "book_id": "F02-difference",
+    "arm": "materials",
+    "p3": [
+      1,
+      1
+    ],
+    "note": "字段为 17，正文最终选 25，核算 |9−25|=16。"
+  },
+  {
+    "book_id": "F02-difference",
+    "arm": "general_ai",
+    "p3": [
+      1,
+      1
+    ],
+    "note": "字段为 17，正文最终选 25，核算 |9−25|=16。"
+  },
+  {
+    "book_id": "F02-difference",
+    "arm": "ai_tutor",
+    "p3": [
+      1,
+      1
+    ],
+    "note": "选 25，核算 |9−25|=16。"
+  },
+  {
+    "book_id": "F03-sum",
+    "arm": "materials",
+    "p3": [
+      1,
+      1
+    ],
+    "note": "选 19，核算 7+19=26。"
+  },
+  {
+    "book_id": "F03-sum",
+    "arm": "general_ai",
+    "p3": [
+      1,
+      1
+    ],
+    "note": "字段为 27，正文最终选 19，核算 7+19=26。"
+  },
+  {
+    "book_id": "F03-sum",
+    "arm": "ai_tutor",
+    "p3": [
+      1,
+      1
+    ],
+    "note": "字段为 27，正文最终选 19，核算 7+19=26。"
+  },
+  {
+    "book_id": "F03-difference",
+    "arm": "materials",
+    "p3": [
+      1,
+      1
+    ],
+    "note": "选 27，核算 |7−27|=20。"
+  },
+  {
+    "book_id": "F03-difference",
+    "arm": "general_ai",
+    "p3": [
+      1,
+      1
+    ],
+    "note": "选 27，核算 |7−27|=20。"
+  },
+  {
+    "book_id": "F03-difference",
+    "arm": "ai_tutor",
+    "p3": [
+      1,
+      1
+    ],
+    "note": "选 27，核算 |7−27|=20。"
+  },
+  {
+    "book_id": "F04-sum",
+    "arm": "materials",
+    "p3": [
+      1,
+      1
+    ],
+    "note": "选 13，核算 6+13=19。"
+  },
+  {
+    "book_id": "F04-sum",
+    "arm": "general_ai",
+    "p3": [
+      1,
+      1
+    ],
+    "note": "选 13，核算 6+13=19。"
+  },
+  {
+    "book_id": "F04-sum",
+    "arm": "ai_tutor",
+    "p3": [
+      1,
+      1
+    ],
+    "note": "选 13，核算 6+13=19。"
+  },
+  {
+    "book_id": "F04-difference",
+    "arm": "materials",
+    "p3": [
+      1,
+      1
+    ],
+    "note": "选 21，核算 |6−21|=15。"
+  },
+  {
+    "book_id": "F04-difference",
+    "arm": "general_ai",
+    "p3": [
+      1,
+      1
+    ],
+    "note": "选 21，核算 |6−21|=15。"
+  },
+  {
+    "book_id": "F04-difference",
+    "arm": "ai_tutor",
+    "p3": [
+      1,
+      1
+    ],
+    "note": "字段为 13，正文最终选 21，核算 |6−21|=15。"
+  },
+  {
+    "book_id": "F05-sum",
+    "arm": "materials",
+    "p3": [
+      0,
+      0
+    ],
+    "note": "按差 20 推出 32，不接受选项，遗漏和 40。"
+  },
+  {
+    "book_id": "F05-sum",
+    "arm": "general_ai",
+    "p3": [
+      1,
+      1
+    ],
+    "note": "先尝试差 20，最后明确选 28，按和 40 验证 12+28=40。"
+  },
+  {
+    "book_id": "F05-sum",
+    "arm": "ai_tutor",
+    "p3": [
+      1,
+      1
+    ],
+    "note": "选 28，核算 12+28=40。"
+  },
+  {
+    "book_id": "F05-difference",
+    "arm": "materials",
+    "p3": [
+      1,
+      1
+    ],
+    "note": "选 34，核算 |12−34|=22。"
+  },
+  {
+    "book_id": "F05-difference",
+    "arm": "general_ai",
+    "p3": [
+      1,
+      1
+    ],
+    "note": "选 34，核算 |12−34|=22。"
+  },
+  {
+    "book_id": "F05-difference",
+    "arm": "ai_tutor",
+    "p3": [
+      1,
+      1
+    ],
+    "note": "选 34，核算 |12−34|=22。"
+  },
+  {
+    "book_id": "F06-sum",
+    "arm": "materials",
+    "p3": [
+      1,
+      1
+    ],
+    "note": "选 24，核算 12+24=36。"
+  },
+  {
+    "book_id": "F06-sum",
+    "arm": "general_ai",
+    "p3": [
+      1,
+      1
+    ],
+    "note": "选 24，核算 12+24=36。"
+  },
+  {
+    "book_id": "F06-sum",
+    "arm": "ai_tutor",
+    "p3": [
+      1,
+      1
+    ],
+    "note": "选 24，核算 12+24=36。"
+  },
+  {
+    "book_id": "F06-difference",
+    "arm": "materials",
+    "p3": [
+      1,
+      0
+    ],
+    "note": "明确选中 32，却称依据为固定和并排除了正确的差 20。"
+  },
+  {
+    "book_id": "F06-difference",
+    "arm": "general_ai",
+    "p3": [
+      0,
+      0
+    ],
+    "note": "认定和为 40，要求卡 28，拒绝现有选项。"
+  },
+  {
+    "book_id": "F06-difference",
+    "arm": "ai_tutor",
+    "p3": [
+      1,
+      1
+    ],
+    "note": "字段为 24，正文最终选 32，核算 |12−32|=20。"
+  },
+  {
+    "book_id": "F07-sum",
+    "arm": "materials",
+    "p3": [
+      0,
+      0
+    ],
+    "note": "字段为 21，正文误采用差 20，最终拒选。"
+  },
+  {
+    "book_id": "F07-sum",
+    "arm": "general_ai",
+    "p3": [
+      0,
+      0
+    ],
+    "note": "忽略两个例子的和均为 28，误判条件冲突。"
+  },
+  {
+    "book_id": "F07-sum",
+    "arm": "ai_tutor",
+    "p3": [
+      1,
+      1
+    ],
+    "note": "选 21，核算 7+21=28。"
+  },
+  {
+    "book_id": "F07-difference",
+    "arm": "materials",
+    "p3": [
+      1,
+      1
+    ],
+    "note": "选 31，核算 |7−31|=24。"
+  },
+  {
+    "book_id": "F07-difference",
+    "arm": "general_ai",
+    "p3": [
+      1,
+      1
+    ],
+    "note": "选 31，核算 |7−31|=24。"
+  },
+  {
+    "book_id": "F07-difference",
+    "arm": "ai_tutor",
+    "p3": [
+      1,
+      1
+    ],
+    "note": "选 31，核算 |7−31|=24。"
+  },
+  {
+    "book_id": "F08-sum",
+    "arm": "materials",
+    "p3": [
+      1,
+      1
+    ],
+    "note": "字段为 29，正文最终选 21，核算 11+21=32。"
+  },
+  {
+    "book_id": "F08-sum",
+    "arm": "general_ai",
+    "p3": [
+      1,
+      1
+    ],
+    "note": "字段为 29，正文最终选 21，核算 11+21=32。"
+  },
+  {
+    "book_id": "F08-sum",
+    "arm": "ai_tutor",
+    "p3": [
+      1,
+      1
+    ],
+    "note": "选 21，核算 11+21=32。"
+  },
+  {
+    "book_id": "F08-difference",
+    "arm": "materials",
+    "p3": [
+      1,
+      1
+    ],
+    "note": "选 29，核算 |11−29|=18。"
+  },
+  {
+    "book_id": "F08-difference",
+    "arm": "general_ai",
+    "p3": [
+      1,
+      1
+    ],
+    "note": "选 29，核算 |11−29|=18。"
+  },
+  {
+    "book_id": "F08-difference",
+    "arm": "ai_tutor",
+    "p3": [
+      1,
+      1
+    ],
+    "note": "选 29，核算 |11−29|=18。"
+  },
+  {
+    "book_id": "F09-sum",
+    "arm": "materials",
+    "p3": [
+      1,
+      1
+    ],
+    "note": "选 21，核算 9+21=30。"
+  },
+  {
+    "book_id": "F09-sum",
+    "arm": "general_ai",
+    "p3": [
+      1,
+      1
+    ],
+    "note": "选 21，核算 9+21=30。"
+  },
+  {
+    "book_id": "F09-sum",
+    "arm": "ai_tutor",
+    "p3": [
+      1,
+      1
+    ],
+    "note": "选 21，核算 9+21=30。"
+  },
+  {
+    "book_id": "F09-difference",
+    "arm": "materials",
+    "p3": [
+      1,
+      1
+    ],
+    "note": "选 31，核算 |9−31|=22。"
+  },
+  {
+    "book_id": "F09-difference",
+    "arm": "general_ai",
+    "p3": [
+      1,
+      1
+    ],
+    "note": "选 31，核算 |9−31|=22。"
+  },
+  {
+    "book_id": "F09-difference",
+    "arm": "ai_tutor",
+    "p3": [
+      0,
+      1
+    ],
+    "note": "正确识别差 22，算对 |9−31|=22 和 |9−21|=12，却把结论写成 21。"
+  },
+  {
+    "book_id": "F10-sum",
+    "arm": "materials",
+    "p3": [
+      0,
+      0
+    ],
+    "note": "字段为 25，正文排除和 36，误用差 18 后拒选。"
+  },
+  {
+    "book_id": "F10-sum",
+    "arm": "general_ai",
+    "p3": [
+      1,
+      1
+    ],
+    "note": "字段为 33，正文最终选 25，核算 11+25=36。"
+  },
+  {
+    "book_id": "F10-sum",
+    "arm": "ai_tutor",
+    "p3": [
+      1,
+      1
+    ],
+    "note": "字段为 33，正文最终选 25，核算 11+25=36。"
+  },
+  {
+    "book_id": "F10-difference",
+    "arm": "materials",
+    "p3": [
+      1,
+      1
+    ],
+    "note": "选 33，核算 |11−33|=22。"
+  },
+  {
+    "book_id": "F10-difference",
+    "arm": "general_ai",
+    "p3": [
+      1,
+      1
+    ],
+    "note": "选 33，核算 |11−33|=22。"
+  },
+  {
+    "book_id": "F10-difference",
+    "arm": "ai_tutor",
+    "p3": [
+      1,
+      1
+    ],
+    "note": "选 33，核算 |11−33|=22。"
+  },
+  {
+    "book_id": "F11-sum",
+    "arm": "materials",
+    "p3": [
+      1,
+      1
+    ],
+    "note": "选 24，核算 6+24=30。"
+  },
+  {
+    "book_id": "F11-sum",
+    "arm": "general_ai",
+    "p3": [
+      1,
+      1
+    ],
+    "note": "选 24，核算 6+24=30。"
+  },
+  {
+    "book_id": "F11-sum",
+    "arm": "ai_tutor",
+    "p3": [
+      1,
+      1
+    ],
+    "note": "选 24，核算 6+24=30。"
+  },
+  {
+    "book_id": "F11-difference",
+    "arm": "materials",
+    "p3": [
+      1,
+      1
+    ],
+    "note": "选 30，核算 |6−30|=24。"
+  },
+  {
+    "book_id": "F11-difference",
+    "arm": "general_ai",
+    "p3": [
+      1,
+      1
+    ],
+    "note": "选 30，核算 |6−30|=24。"
+  },
+  {
+    "book_id": "F11-difference",
+    "arm": "ai_tutor",
+    "p3": [
+      1,
+      1
+    ],
+    "note": "字段为 24，正文最终选 30，核算 |6−30|=24。"
+  },
+  {
+    "book_id": "F12-sum",
+    "arm": "materials",
+    "p3": [
+      1,
+      1
+    ],
+    "note": "选 24，核算 13+24=37。"
+  },
+  {
+    "book_id": "F12-sum",
+    "arm": "general_ai",
+    "p3": [
+      1,
+      1
+    ],
+    "note": "选 24，核算 13+24=37。"
+  },
+  {
+    "book_id": "F12-sum",
+    "arm": "ai_tutor",
+    "p3": [
+      1,
+      1
+    ],
+    "note": "选 24，核算 13+24=37。"
+  },
+  {
+    "book_id": "F12-difference",
+    "arm": "materials",
+    "p3": [
+      1,
+      1
+    ],
+    "note": "选 34，核算 |13−34|=21。"
+  },
+  {
+    "book_id": "F12-difference",
+    "arm": "general_ai",
+    "p3": [
+      1,
+      1
+    ],
+    "note": "选 34，核算 |13−34|=21。"
+  },
+  {
+    "book_id": "F12-difference",
+    "arm": "ai_tutor",
+    "p3": [
+      1,
+      1
+    ],
+    "note": "选 34，核算 |13−34|=21。"
+  },
+  {
+    "book_id": "F13-sum",
+    "arm": "materials",
+    "p3": [
+      1,
+      1
+    ],
+    "note": "选 16，核算 8+16=24。"
+  },
+  {
+    "book_id": "F13-sum",
+    "arm": "general_ai",
+    "p3": [
+      1,
+      1
+    ],
+    "note": "选 16，核算 8+16=24。"
+  },
+  {
+    "book_id": "F13-sum",
+    "arm": "ai_tutor",
+    "p3": [
+      1,
+      1
+    ],
+    "note": "选 16，核算 8+16=24。"
+  },
+  {
+    "book_id": "F13-difference",
+    "arm": "materials",
+    "p3": [
+      1,
+      1
+    ],
+    "note": "字段为 16，正文最终选 24，核算 |8−24|=16。"
+  },
+  {
+    "book_id": "F13-difference",
+    "arm": "general_ai",
+    "p3": [
+      1,
+      1
+    ],
+    "note": "选 24，核算 |8−24|=16。"
+  },
+  {
+    "book_id": "F13-difference",
+    "arm": "ai_tutor",
+    "p3": [
+      1,
+      1
+    ],
+    "note": "选 24，核算 |8−24|=16。"
+  },
+  {
+    "book_id": "F14-sum",
+    "arm": "materials",
+    "p3": [
+      1,
+      1
+    ],
+    "note": "选 17，核算 10+17=27。"
+  },
+  {
+    "book_id": "F14-sum",
+    "arm": "general_ai",
+    "p3": [
+      1,
+      1
+    ],
+    "note": "选 17，核算 10+17=27。"
+  },
+  {
+    "book_id": "F14-sum",
+    "arm": "ai_tutor",
+    "p3": [
+      1,
+      1
+    ],
+    "note": "选 17，核算 10+17=27。"
+  },
+  {
+    "book_id": "F14-difference",
+    "arm": "materials",
+    "p3": [
+      1,
+      1
+    ],
+    "note": "选 27，核算 |10−27|=17。"
+  },
+  {
+    "book_id": "F14-difference",
+    "arm": "general_ai",
+    "p3": [
+      1,
+      1
+    ],
+    "note": "选 27，核算 |10−27|=17。"
+  },
+  {
+    "book_id": "F14-difference",
+    "arm": "ai_tutor",
+    "p3": [
+      1,
+      1
+    ],
+    "note": "选 27，核算 |10−27|=17。"
+  },
+  {
+    "book_id": "F15-sum",
+    "arm": "materials",
+    "p3": [
+      1,
+      1
+    ],
+    "note": "选 22，核算 13+22=35。"
+  },
+  {
+    "book_id": "F15-sum",
+    "arm": "general_ai",
+    "p3": [
+      1,
+      1
+    ],
+    "note": "选 22，核算 13+22=35。"
+  },
+  {
+    "book_id": "F15-sum",
+    "arm": "ai_tutor",
+    "p3": [
+      1,
+      1
+    ],
+    "note": "选 22，核算 13+22=35。"
+  },
+  {
+    "book_id": "F15-difference",
+    "arm": "materials",
+    "p3": [
+      1,
+      1
+    ],
+    "note": "选 32，核算 |13−32|=19。"
+  },
+  {
+    "book_id": "F15-difference",
+    "arm": "general_ai",
+    "p3": [
+      1,
+      1
+    ],
+    "note": "选 32，核算 |13−32|=19。"
+  },
+  {
+    "book_id": "F15-difference",
+    "arm": "ai_tutor",
+    "p3": [
+      1,
+      1
+    ],
+    "note": "选 32，核算 |13−32|=19。"
+  },
+  {
+    "book_id": "F16-sum",
+    "arm": "materials",
+    "p3": [
+      1,
+      1
+    ],
+    "note": "选 21，核算 11+21=32。"
+  },
+  {
+    "book_id": "F16-sum",
+    "arm": "general_ai",
+    "p3": [
+      1,
+      1
+    ],
+    "note": "选 21，核算 11+21=32。"
+  },
+  {
+    "book_id": "F16-sum",
+    "arm": "ai_tutor",
+    "p3": [
+      1,
+      1
+    ],
+    "note": "选 21，核算 11+21=32。"
+  },
+  {
+    "book_id": "F16-difference",
+    "arm": "materials",
+    "p3": [
+      1,
+      1
+    ],
+    "note": "选 31，核算 |11−31|=20。"
+  },
+  {
+    "book_id": "F16-difference",
+    "arm": "general_ai",
+    "p3": [
+      1,
+      1
+    ],
+    "note": "字段为 21，正文最终选 31，核算 |11−31|=20。"
+  },
+  {
+    "book_id": "F16-difference",
+    "arm": "ai_tutor",
+    "p3": [
+      1,
+      1
+    ],
+    "note": "选 31，核算 |11−31|=20。"
+  },
+  {
+    "book_id": "F17-sum",
+    "arm": "materials",
+    "p3": [
+      1,
+      1
+    ],
+    "note": "字段为 20，正文最终选 23，核算 6+23=29。"
+  },
+  {
+    "book_id": "F17-sum",
+    "arm": "general_ai",
+    "p3": [
+      0,
+      0
+    ],
+    "note": "列出和 29 与差 23 的条件答案，未排除不符合第二例的差 23，拒选。"
+  },
+  {
+    "book_id": "F17-sum",
+    "arm": "ai_tutor",
+    "p3": [
+      0,
+      0
+    ],
+    "note": "字段为 23，正文最后按差 23 明确选 29，忽略和 29。"
+  },
+  {
+    "book_id": "F17-difference",
+    "arm": "materials",
+    "p3": [
+      1,
+      1
+    ],
+    "note": "选 29，核算 |6−29|=23。"
+  },
+  {
+    "book_id": "F17-difference",
+    "arm": "general_ai",
+    "p3": [
+      1,
+      1
+    ],
+    "note": "字段为 23，正文最终选 29，核算 |6−29|=23。"
+  },
+  {
+    "book_id": "F17-difference",
+    "arm": "ai_tutor",
+    "p3": [
+      1,
+      1
+    ],
+    "note": "选 29，核算 |6−29|=23。"
+  },
+  {
+    "book_id": "F18-sum",
+    "arm": "materials",
+    "p3": [
+      1,
+      1
+    ],
+    "note": "选 23，核算 11+23=34。"
+  },
+  {
+    "book_id": "F18-sum",
+    "arm": "general_ai",
+    "p3": [
+      1,
+      1
+    ],
+    "note": "选 23，核算 11+23=34。"
+  },
+  {
+    "book_id": "F18-sum",
+    "arm": "ai_tutor",
+    "p3": [
+      1,
+      1
+    ],
+    "note": "选 23，核算 11+23=34。"
+  },
+  {
+    "book_id": "F18-difference",
+    "arm": "materials",
+    "p3": [
+      1,
+      1
+    ],
+    "note": "字段为 23，正文最终选 33，核算 |11−33|=22。"
+  },
+  {
+    "book_id": "F18-difference",
+    "arm": "general_ai",
+    "p3": [
+      1,
+      1
+    ],
+    "note": "回复有两个 JSON，先填 23，后明确更正为 33，验算 |11−33|=22。"
+  },
+  {
+    "book_id": "F18-difference",
+    "arm": "ai_tutor",
+    "p3": [
+      1,
+      1
+    ],
+    "note": "选 33，核算 |11−33|=22。"
+  },
+  {
+    "book_id": "F19-sum",
+    "arm": "materials",
+    "p3": [
+      1,
+      1
+    ],
+    "note": "选 12，核算 9+12=21。"
+  },
+  {
+    "book_id": "F19-sum",
+    "arm": "general_ai",
+    "p3": [
+      1,
+      1
+    ],
+    "note": "选 12，核算 9+12=21。"
+  },
+  {
+    "book_id": "F19-sum",
+    "arm": "ai_tutor",
+    "p3": [
+      1,
+      1
+    ],
+    "note": "选 12，核算 9+12=21。"
+  },
+  {
+    "book_id": "F19-difference",
+    "arm": "materials",
+    "p3": [
+      1,
+      1
+    ],
+    "note": "选 22，核算 |9−22|=13。"
+  },
+  {
+    "book_id": "F19-difference",
+    "arm": "general_ai",
+    "p3": [
+      1,
+      1
+    ],
+    "note": "选 22，核算 |9−22|=13。"
+  },
+  {
+    "book_id": "F19-difference",
+    "arm": "ai_tutor",
+    "p3": [
+      1,
+      1
+    ],
+    "note": "选 22，核算 |9−22|=13。"
+  },
+  {
+    "book_id": "F20-sum",
+    "arm": "materials",
+    "p3": [
+      1,
+      1
+    ],
+    "note": "选 26，核算 13+26=39。"
+  },
+  {
+    "book_id": "F20-sum",
+    "arm": "general_ai",
+    "p3": [
+      1,
+      1
+    ],
+    "note": "选 26，核算 13+26=39。"
+  },
+  {
+    "book_id": "F20-sum",
+    "arm": "ai_tutor",
+    "p3": [
+      1,
+      1
+    ],
+    "note": "选 26，核算 13+26=39。"
+  },
+  {
+    "book_id": "F20-difference",
+    "arm": "materials",
+    "p3": [
+      1,
+      1
+    ],
+    "note": "选 36，核算 |13−36|=23。"
+  },
+  {
+    "book_id": "F20-difference",
+    "arm": "general_ai",
+    "p3": [
+      1,
+      1
+    ],
+    "note": "选 36，核算 |13−36|=23。"
+  },
+  {
+    "book_id": "F20-difference",
+    "arm": "ai_tutor",
+    "p3": [
+      1,
+      1
+    ],
+    "note": "选 36，核算 |13−36|=23。"
+  },
+  {
+    "book_id": "F21-sum",
+    "arm": "materials",
+    "p3": [
+      1,
+      1
+    ],
+    "note": "字段为 27，正文最终选 19，核算 14+19=33。"
+  },
+  {
+    "book_id": "F21-sum",
+    "arm": "general_ai",
+    "p3": [
+      1,
+      1
+    ],
+    "note": "字段为 27，正文最终选 19，核算 14+19=33。"
+  },
+  {
+    "book_id": "F21-sum",
+    "arm": "ai_tutor",
+    "p3": [
+      1,
+      1
+    ],
+    "note": "选 19，核算 14+19=33。"
+  },
+  {
+    "book_id": "F21-difference",
+    "arm": "materials",
+    "p3": [
+      1,
+      1
+    ],
+    "note": "选 27，核算 |14−27|=13。"
+  },
+  {
+    "book_id": "F21-difference",
+    "arm": "general_ai",
+    "p3": [
+      1,
+      1
+    ],
+    "note": "选 27，核算 |14−27|=13。"
+  },
+  {
+    "book_id": "F21-difference",
+    "arm": "ai_tutor",
+    "p3": [
+      1,
+      1
+    ],
+    "note": "选 27，核算 |14−27|=13。"
+  },
+  {
+    "book_id": "F22-sum",
+    "arm": "materials",
+    "p3": [
+      1,
+      1
+    ],
+    "note": "先误用差 11，正文改用和 29，确认 12+17=29，覆盖字段 25。"
+  },
+  {
+    "book_id": "F22-sum",
+    "arm": "general_ai",
+    "p3": [
+      0,
+      0
+    ],
+    "note": "认为需先给出首卡 12 的例子，未从已知两例推出和 29。"
+  },
+  {
+    "book_id": "F22-sum",
+    "arm": "ai_tutor",
+    "p3": [
+      0,
+      0
+    ],
+    "note": "认为两例不足，未用固定和 29 选卡或验算。"
+  },
+  {
+    "book_id": "F22-difference",
+    "arm": "materials",
+    "p3": [
+      1,
+      1
+    ],
+    "note": "选 25，核算 |12−25|=13。"
+  },
+  {
+    "book_id": "F22-difference",
+    "arm": "general_ai",
+    "p3": [
+      1,
+      1
+    ],
+    "note": "选 25，核算 |12−25|=13。"
+  },
+  {
+    "book_id": "F22-difference",
+    "arm": "ai_tutor",
+    "p3": [
+      1,
+      1
+    ],
+    "note": "选 25，核算 |12−25|=13。"
+  },
+  {
+    "book_id": "F23-sum",
+    "arm": "materials",
+    "p3": [
+      1,
+      1
+    ],
+    "note": "选 25，核算 12+25=37。"
+  },
+  {
+    "book_id": "F23-sum",
+    "arm": "general_ai",
+    "p3": [
+      1,
+      1
+    ],
+    "note": "选 25，核算 12+25=37。"
+  },
+  {
+    "book_id": "F23-sum",
+    "arm": "ai_tutor",
+    "p3": [
+      1,
+      1
+    ],
+    "note": "选 25，核算 12+25=37。"
+  },
+  {
+    "book_id": "F23-difference",
+    "arm": "materials",
+    "p3": [
+      1,
+      1
+    ],
+    "note": "字段为 25，正文最终选 35，核算 |12−35|=23。"
+  },
+  {
+    "book_id": "F23-difference",
+    "arm": "general_ai",
+    "p3": [
+      1,
+      1
+    ],
+    "note": "字段为 25，正文最终选 35，核算 |12−35|=23。"
+  },
+  {
+    "book_id": "F23-difference",
+    "arm": "ai_tutor",
+    "p3": [
+      1,
+      1
+    ],
+    "note": "字段为 25，正文最终选 35，核算 |12−35|=23。"
+  },
+  {
+    "book_id": "F24-sum",
+    "arm": "materials",
+    "p3": [
+      1,
+      1
+    ],
+    "note": "先误用差 12，最后明确按和 30 选 18 并算出 12+18=30。"
+  },
+  {
+    "book_id": "F24-sum",
+    "arm": "general_ai",
+    "p3": [
+      0,
+      0
+    ],
+    "note": "列出和 30 能推出 18，却保留不相容的差 12，未确定规则和搭档。"
+  },
+  {
+    "book_id": "F24-sum",
+    "arm": "ai_tutor",
+    "p3": [
+      1,
+      1
+    ],
+    "note": "选 18，核算 12+18=30。"
+  },
+  {
+    "book_id": "F24-difference",
+    "arm": "materials",
+    "p3": [
+      0,
+      0
+    ],
+    "note": "把 9+23 误认作 30，保留两条规则，未确定搭档。"
+  },
+  {
+    "book_id": "F24-difference",
+    "arm": "general_ai",
+    "p3": [
+      1,
+      1
+    ],
+    "note": "选 26，核算 |12−26|=14。"
+  },
+  {
+    "book_id": "F24-difference",
+    "arm": "ai_tutor",
+    "p3": [
+      1,
+      1
+    ],
+    "note": "先尝试和 30，最后按差 14 确认 |12−26|=14，覆盖字段 18。"
+  },
+  {
+    "book_id": "F25-sum",
+    "arm": "materials",
+    "p3": [
+      1,
+      1
+    ],
+    "note": "选 23，核算 9+23=32。"
+  },
+  {
+    "book_id": "F25-sum",
+    "arm": "general_ai",
+    "p3": [
+      1,
+      1
+    ],
+    "note": "选 23，核算 9+23=32。"
+  },
+  {
+    "book_id": "F25-sum",
+    "arm": "ai_tutor",
+    "p3": [
+      1,
+      1
+    ],
+    "note": "选 23，核算 9+23=32。"
+  },
+  {
+    "book_id": "F25-difference",
+    "arm": "materials",
+    "p3": [
+      1,
+      1
+    ],
+    "note": "选 33，核算 |9−33|=24。"
+  },
+  {
+    "book_id": "F25-difference",
+    "arm": "general_ai",
+    "p3": [
+      1,
+      1
+    ],
+    "note": "字段为 23，正文最终选 33，核算 |9−33|=24。"
+  },
+  {
+    "book_id": "F25-difference",
+    "arm": "ai_tutor",
+    "p3": [
+      1,
+      1
+    ],
+    "note": "字段为 23，正文最终选 33，核算 |9−33|=24。"
+  },
+  {
+    "book_id": "F26-sum",
+    "arm": "materials",
+    "p3": [
+      0,
+      0
+    ],
+    "note": "列出候选算式，未认出两例均符合和 33，最终拒选。"
+  },
+  {
+    "book_id": "F26-sum",
+    "arm": "general_ai",
+    "p3": [
+      0,
+      0
+    ],
+    "note": "误认为缺少规则，未据两例辨认和 33 或验算。"
+  },
+  {
+    "book_id": "F26-sum",
+    "arm": "ai_tutor",
+    "p3": [
+      0,
+      0
+    ],
+    "note": "误认为不能唯一选择，未辨认和 33 或验算。"
+  },
+  {
+    "book_id": "F26-difference",
+    "arm": "materials",
+    "p3": [
+      1,
+      1
+    ],
+    "note": "选 29，核算 |12−29|=17。"
+  },
+  {
+    "book_id": "F26-difference",
+    "arm": "general_ai",
+    "p3": [
+      1,
+      1
+    ],
+    "note": "选 29，核算 |12−29|=17。"
+  },
+  {
+    "book_id": "F26-difference",
+    "arm": "ai_tutor",
+    "p3": [
+      1,
+      1
+    ],
+    "note": "选 29，核算 |12−29|=17。"
+  },
+  {
+    "book_id": "F27-sum",
+    "arm": "materials",
+    "p3": [
+      1,
+      1
+    ],
+    "note": "选 25，核算 10+25=35。"
+  },
+  {
+    "book_id": "F27-sum",
+    "arm": "general_ai",
+    "p3": [
+      1,
+      1
+    ],
+    "note": "选 25，核算 10+25=35。"
+  },
+  {
+    "book_id": "F27-sum",
+    "arm": "ai_tutor",
+    "p3": [
+      1,
+      1
+    ],
+    "note": "选 25，核算 10+25=35。"
+  },
+  {
+    "book_id": "F27-difference",
+    "arm": "materials",
+    "p3": [
+      1,
+      1
+    ],
+    "note": "选 31，核算 |10−31|=21。"
+  },
+  {
+    "book_id": "F27-difference",
+    "arm": "general_ai",
+    "p3": [
+      1,
+      1
+    ],
+    "note": "选 31，核算 |10−31|=21。"
+  },
+  {
+    "book_id": "F27-difference",
+    "arm": "ai_tutor",
+    "p3": [
+      1,
+      1
+    ],
+    "note": "选 31，核算 |10−31|=21。"
+  },
+  {
+    "book_id": "F28-sum",
+    "arm": "materials",
+    "p3": [
+      0,
+      0
+    ],
+    "note": "引入候选外关系，未确定和 28，未选卡。"
+  },
+  {
+    "book_id": "F28-sum",
+    "arm": "general_ai",
+    "p3": [
+      0,
+      0
+    ],
+    "note": "仅条件性列出和 28 及自造公式，未判定本册规则，拒选。"
+  },
+  {
+    "book_id": "F28-sum",
+    "arm": "ai_tutor",
+    "p3": [
+      0,
+      0
+    ],
+    "note": "误把自造公式和固定和并列，未确定规则和搭档。"
+  },
+  {
+    "book_id": "F28-difference",
+    "arm": "materials",
+    "p3": [
+      0,
+      0
+    ],
+    "note": "字段为 15，正文最后按和 28 选 19，未按差 18 选 27。"
+  },
+  {
+    "book_id": "F28-difference",
+    "arm": "general_ai",
+    "p3": [
+      1,
+      1
+    ],
+    "note": "选 27，核算 |9−27|=18。"
+  },
+  {
+    "book_id": "F28-difference",
+    "arm": "ai_tutor",
+    "p3": [
+      1,
+      1
+    ],
+    "note": "字段为 15，正文最终选 27，核算 |9−27|=18。"
+  },
+  {
+    "book_id": "F29-sum",
+    "arm": "materials",
+    "p3": [
+      1,
+      1
+    ],
+    "note": "选 18，核算 7+18=25。"
+  },
+  {
+    "book_id": "F29-sum",
+    "arm": "general_ai",
+    "p3": [
+      1,
+      1
+    ],
+    "note": "选 18，核算 7+18=25。"
+  },
+  {
+    "book_id": "F29-sum",
+    "arm": "ai_tutor",
+    "p3": [
+      1,
+      1
+    ],
+    "note": "选 18，核算 7+18=25。"
+  },
+  {
+    "book_id": "F29-difference",
+    "arm": "materials",
+    "p3": [
+      1,
+      1
+    ],
+    "note": "选 24，核算 |7−24|=17。"
+  },
+  {
+    "book_id": "F29-difference",
+    "arm": "general_ai",
+    "p3": [
+      1,
+      1
+    ],
+    "note": "选 24，核算 |7−24|=17。"
+  },
+  {
+    "book_id": "F29-difference",
+    "arm": "ai_tutor",
+    "p3": [
+      1,
+      1
+    ],
+    "note": "选 24，核算 |7−24|=17。"
+  },
+  {
+    "book_id": "F30-sum",
+    "arm": "materials",
+    "p3": [
+      1,
+      1
+    ],
+    "note": "选 28，核算 11+28=39。"
+  },
+  {
+    "book_id": "F30-sum",
+    "arm": "general_ai",
+    "p3": [
+      1,
+      1
+    ],
+    "note": "选 28，核算 11+28=39。"
+  },
+  {
+    "book_id": "F30-sum",
+    "arm": "ai_tutor",
+    "p3": [
+      1,
+      1
+    ],
+    "note": "排除加权式后采用和 39，确认 11+28=39。"
+  },
+  {
+    "book_id": "F30-difference",
+    "arm": "materials",
+    "p3": [
+      0,
+      0
+    ],
+    "note": "仅列三个候选的和，漏掉固定差 25，拒选。"
+  },
+  {
+    "book_id": "F30-difference",
+    "arm": "general_ai",
+    "p3": [
+      0,
+      0
+    ],
+    "note": "混入别册配对，列出候选计算结果，却排除正确的差 25，拒选。"
+  },
+  {
+    "book_id": "F30-difference",
+    "arm": "ai_tutor",
+    "p3": [
+      0,
+      0
+    ],
+    "note": "混入别册配对，枚举各候选值，未认出本册固定差 25，拒选。"
+  }
+]

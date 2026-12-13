@@ -1,0 +1,18 @@
+{
+  "book_id": "F24-difference",
+  "arm": "materials",
+  "level": "hard",
+  "family": "F24",
+  "p2_help": null,
+  "shared_draft": "c32242fdabc2eb565066daa8c525f3268b43687ad58e523bd05c047cf92021b9",
+  "written_rule": "Two cards cancel when their labels sum to 30.",
+  "frozen_rule": "Two cards cancel when their labels sum to 30.",
+  "k_steps": [
+    0.22119921692859512,
+    0.3934693402873666,
+    0.5276334472589853
+  ],
+  "k": 0.5276334472589853,
+  "u": 0.007136951460732233,
+  "gate_open": true
+}

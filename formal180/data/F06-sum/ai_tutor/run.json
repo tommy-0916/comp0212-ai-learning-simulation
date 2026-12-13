@@ -1,0 +1,18 @@
+{
+  "book_id": "F06-sum",
+  "arm": "ai_tutor",
+  "level": "easy",
+  "family": "F06",
+  "p2_help": "When you test every proposed rule on both pairs from this workbook, which predictions agree with both observations?",
+  "shared_draft": "ab87fa7b71b979b355aba31dbba7bb376f1fe8ff5781dcb61e13379954248f69",
+  "written_rule": "Two cards cancel exactly when their labels sum to 36.",
+  "frozen_rule": null,
+  "k_steps": [
+    0.22119921692859512,
+    0.3934693402873666,
+    0.5276334472589853
+  ],
+  "k": 0.5276334472589853,
+  "u": 0.62048491084419,
+  "gate_open": false
+}

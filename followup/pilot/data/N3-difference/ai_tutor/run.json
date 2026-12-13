@@ -1,0 +1,18 @@
+{
+  "book_id": "N3-difference",
+  "arm": "ai_tutor",
+  "level": "medium",
+  "family": "N3",
+  "p2_help": "What happens to the sum and the absolute difference when you compare the two pairs?",
+  "shared_draft": "a80fac05b13f17be19357a20a1d26a4c17cc43853706d34a3e221a2d7fcb295d",
+  "written_rule": "Two cards cancel when the absolute difference between their labels is 19.",
+  "frozen_rule": null,
+  "k_steps": [
+    0.22119921692859512,
+    0.3934693402873666,
+    0.5276334472589853
+  ],
+  "k": 0.5276334472589853,
+  "u": 0.6369434653071518,
+  "gate_open": false
+}

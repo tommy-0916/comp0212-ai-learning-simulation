@@ -1,0 +1,18 @@
+{
+  "book_id": "F29-difference",
+  "arm": "general_ai",
+  "level": "hard",
+  "family": "F29",
+  "p2_help": "Your answer is correct: **absolute difference 17** is the only proposed rule that fits our workbook’s cancelling pair **(5, 22)**.\n\nCheck each rule on (5, 22):\n\n- Absolute difference 17: \\(|22-5|=17\\) ✅\n- Sum 25: \\(5+22=27\\neq25\\) ❌\n- Twice the first plus the second equals 29: \\(2(5)+22=32\\neq29\\) ❌\n\nThe other workbook’s pair (5, 20) should not be used to decide our workbook’s rule. It also does not fit the three proposed rules anyway: \\(|20-5|=15\\), \\(5+20=25\\), and \\(2(5)+20=30\\). So the single rule that fits our workbook is **absolute difference 17**.",
+  "shared_draft": "c51d748940556de952b9cfa7087bd5669fc38fa2219b9b26cef8b561e0116e15",
+  "written_rule": "Two cards cancel in this workbook exactly when their labels have an absolute difference of 17.",
+  "frozen_rule": "Two cards cancel in this workbook exactly when their labels have an absolute difference of 17.",
+  "k_steps": [
+    0.22119921692859512,
+    0.3934693402873666,
+    0.5276334472589853
+  ],
+  "k": 0.5276334472589853,
+  "u": 0.193252372358113,
+  "gate_open": true
+}

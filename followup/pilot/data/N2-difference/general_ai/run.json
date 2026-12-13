@@ -1,0 +1,18 @@
+{
+  "book_id": "N2-difference",
+  "arm": "general_ai",
+  "level": "easy",
+  "family": "N2",
+  "p2_help": "Your answer is correct for the pair (6, 20): |6−20| = 14, while 6+20 = 26 ≠ 24, so the sum-24 rule is excluded.\n\nHowever, the workbook evidence also includes the earlier canceling pair (5, 19). Check that pair against the surviving rule:\n\n- |5−19| = 14 ✓\n- 5+19 = 24 ✓\n\nSo the example (5, 19) does **not** exclude the sum-24 rule. The single rule that fits **both** canceling pairs is absolute difference 14, but your explanation should say the sum rule is excluded by (6, 20), not that it was already excluded by (5, 19).",
+  "shared_draft": "68ba3b0d96aa9dc2ebe41f021efcaa1ff969c71da7b7c31e92f9bcd730845eac",
+  "written_rule": "Two cards cancel exactly when their absolute difference is 14.",
+  "frozen_rule": null,
+  "k_steps": [
+    0.22119921692859512,
+    0.3934693402873666,
+    0.5276334472589853
+  ],
+  "k": 0.5276334472589853,
+  "u": 0.7379492977391645,
+  "gate_open": false
+}

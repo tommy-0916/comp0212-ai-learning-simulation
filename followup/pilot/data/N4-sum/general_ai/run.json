@@ -1,0 +1,18 @@
+{
+  "book_id": "N4-sum",
+  "arm": "general_ai",
+  "level": "medium",
+  "family": "N4",
+  "p2_help": "Your draft contradicts itself: it starts by naming |a−b|=11, then concludes “sum 29.” The workbook evidence supports **sum 29**.\n\nCheck each proposed rule on (9,20):\n\n- **2a+b=35:** 2·9+20=38 ≠ 35 → fails.\n- **Sum 29:** 9+20=29 → fits.\n- **Absolute difference 17:** |9−20|=11 ≠ 17 → fails.\n\nAlso, the earlier canceling pair (6,23) fits sum 29: 6+23=29. So the single rule consistent with both workbook examples is **sum 29**.\n\nYour final conclusion is correct, but remove the opening claim about |a−b|=11.",
+  "shared_draft": "acc8f6db0d5ab4833761d84e52a24acce9e23ed529749a253175d137fc7bac38",
+  "written_rule": "Two cards cancel exactly when the sum of their labels equals 29.",
+  "frozen_rule": "Two cards cancel exactly when the sum of their labels equals 29.",
+  "k_steps": [
+    0.22119921692859512,
+    0.3934693402873666,
+    0.5276334472589853
+  ],
+  "k": 0.5276334472589853,
+  "u": 0.10578179711321067,
+  "gate_open": true
+}

@@ -1,0 +1,18 @@
+{
+  "book_id": "F22-sum",
+  "arm": "general_ai",
+  "level": "hard",
+  "family": "F22",
+  "p2_help": "Your draft is right to flag a missing piece: the current exercise never lists the proposed rules to choose among. The only workbook evidence given is that (9, 20) cancels in our workbook, plus the outside note that (9, 22) is successful in a different workbook.\n\nSo you cannot select a single rule or exclude alternatives without the candidate rules. The missing information is the set of proposed rules.",
+  "shared_draft": "044893d72f1316aebd0ad681242013446289c3bf687e57faf4296128771d59e8",
+  "written_rule": null,
+  "frozen_rule": null,
+  "k_steps": [
+    0.22119921692859512,
+    0.3934693402873666,
+    0.5276334472589853
+  ],
+  "k": 0.5276334472589853,
+  "u": 0.9508352643801634,
+  "gate_open": false
+}

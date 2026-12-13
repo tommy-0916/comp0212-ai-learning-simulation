@@ -1,0 +1,39 @@
+{
+  "condition": "star_only",
+  "qid": "Q2",
+  "request": {
+    "model": "deepseek-flash",
+    "temperature": 0,
+    "max_tokens": 1024,
+    "stream": false,
+    "thinking": {
+      "type": "disabled"
+    },
+    "messages": [
+      {
+        "role": "system",
+        "content": "Answer this exam question independently. You may use ordinary arithmetic and count positions. Use only the supplied memory for any task-specific symbol definitions. If information is missing, give any conditional answer you can justify or identify what you would need.\n\nFrozen memory:\nEach press of ★ advances the pointer two positions clockwise."
+      },
+      {
+        "role": "user",
+        "content": "The clock positions are 0, 1, 2, 3 and 4 in clockwise order, then repeat. From 0, press ★ once. Where do you land?"
+      }
+    ]
+  },
+  "response_id": "11439669-b919-4167-87a7-7d6d63f0ef4a",
+  "model_returned": "deepseek-flash",
+  "created": 1796936004,
+  "received_utc": "2026-12-10T20:53:24.862336+00:00",
+  "finish_reason": "stop",
+  "answer": "From position 0, pressing ★ once advances the pointer **two positions clockwise**.\n\nClockwise order: 0 → 1 → 2 → 3 → 4 → repeat.\n\nStarting at 0 and moving two positions clockwise:\n\n0 → 1 (one position) → 2 (two positions)\n\nSo you land on **2**.",
+  "usage": {
+    "prompt_tokens": 104,
+    "completion_tokens": 69,
+    "total_tokens": 173,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 104
+  }
+}

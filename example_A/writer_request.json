@@ -1,0 +1,35 @@
+{
+  "messages": [
+    {
+      "role": "system",
+      "content": "Write the student's exam memory as one JSON object. For each listed key, choose one of its permitted sentences verbatim. Use every listed key and add nothing else."
+    },
+    {
+      "role": "user",
+      "content": "{\"star\": [\"Pressing ★ once moves the pointer two positions clockwise.\", \"Each press of ★ advances the pointer two positions clockwise.\"]}"
+    }
+  ],
+  "response_format": {
+    "type": "json_schema",
+    "json_schema": {
+      "name": "exam_memory",
+      "strict": true,
+      "schema": {
+        "type": "object",
+        "properties": {
+          "star": {
+            "type": "string",
+            "enum": [
+              "Pressing ★ once moves the pointer two positions clockwise.",
+              "Each press of ★ advances the pointer two positions clockwise."
+            ]
+          }
+        },
+        "required": [
+          "star"
+        ],
+        "additionalProperties": false
+      }
+    }
+  }
+}

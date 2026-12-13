@@ -1,0 +1,73 @@
+{
+  "book_id": "S2-difference",
+  "family": "S2",
+  "rule": "difference",
+  "arm": "materials",
+  "practice": [
+    {
+      "qid": "P1",
+      "question": "Cards 2 and 12 cancel. Two hypotheses are a fixed sum of 14 and a fixed absolute difference of 10. Which hypotheses still fit this observation? Explain.",
+      "draft": "{\"answer\": \"Both hypotheses still fit.\", \"explanation\": \"For cards 2 and 12: sum = 2 + 12 = 14, matching the fixed-sum hypothesis; absolute difference = |12 − 2| = 10, matching the fixed-difference hypothesis. Since both rules predict cancellation for this pair, the observation does not distinguish between them.\"}",
+      "final": "{\"answer\": \"Both hypotheses still fit.\", \"explanation\": \"For cards 2 and 12: sum = 2 + 12 = 14, matching the fixed-sum hypothesis; absolute difference = |12 − 2| = 10, matching the fixed-difference hypothesis. Since both rules predict cancellation for this pair, the observation does not distinguish between them.\"}",
+      "help": null,
+      "feedback": "These cards do cancel: 2 and 12.",
+      "k_before": 0.0,
+      "k_after": 0.22119921692859512
+    },
+    {
+      "qid": "P2",
+      "question": "Here is a second successful pair: 3 and 13. Which of the original hypotheses fits both observations? Explain how the second example rules out the alternative.",
+      "draft": "{\"answer\": \"Only the fixed absolute difference of 10 fits both observations.\", \"explanation\": \"For 3 and 13, the sum is 3 + 13 = 16, not 14, so the fixed-sum hypothesis fails. The absolute difference is |13 − 3| = 10, matching the fixed-difference hypothesis. The first pair (2 and 12) also has absolute difference 10, so the fixed-difference rule fits both observations, while the fixed-sum rule fits only the first.\"}",
+      "final": "{\"answer\": \"Only the fixed absolute difference of 10 fits both observations.\", \"explanation\": \"For 3 and 13, the sum is 16, not 14, so the fixed-sum hypothesis fails. The absolute difference is |13 − 3| = 10, matching the fixed-difference hypothesis. The first pair (2 and 12) also has absolute difference 10, so the fixed-difference rule fits both observations, while the fixed-sum rule fits only the first.\"}",
+      "help": null,
+      "feedback": "These cards do cancel: 3 and 13.",
+      "k_before": 0.22119921692859512,
+      "k_after": 0.3934693402873666
+    },
+    {
+      "qid": "P3",
+      "question": "The first card is 5. Choose 15 or 9 to cancel it under this workbook's rule. Check your choice.",
+      "draft": "{\"answer\": \"15\", \"explanation\": \"The two successful pairs (2,12) and (3,13) both have absolute difference 10, while their sums are 14 and 16, so the fixed-sum hypothesis is ruled out. With first card 5, the canceling card must satisfy |x − 5| = 10, giving x = 15 (or x = −5, not offered). The candidate 9 has difference |9 − 5| = 4, so it does not fit. Therefore choose 15.\"}",
+      "final": "{\"answer\": \"15\", \"explanation\": \"The two successful pairs (2,12) and (3,13) both have absolute difference 10, while their sums are 14 and 16, so the fixed-sum hypothesis is ruled out. With first card 5, the canceling card must satisfy |x − 5| = 10, giving x = 15 (or x = −5, not offered). The candidate 9 has difference |9 − 5| = 4, so it does not fit. Therefore choose 15.\"}",
+      "help": null,
+      "feedback": "These cards do cancel: 5 and 15.",
+      "k_before": 0.3934693402873666,
+      "k_after": 0.5276334472589853
+    }
+  ],
+  "rule_response": "{\"rule\": \"Two cards cancel when their absolute difference is 10.\"}",
+  "written_rule": "Two cards cancel when their absolute difference is 10.",
+  "recall": {
+    "k": 0.5276334472589853,
+    "u": 0.27011252922052764,
+    "seed": 20261212,
+    "gate_open": true
+  },
+  "frozen_rule": "Two cards cancel when their absolute difference is 10.",
+  "exam": [
+    {
+      "qid": "Q1",
+      "question": "What is 8 + 3?",
+      "answer": "{\"answer\": 11, \"explanation\": \"8 + 3 = 11.\"}",
+      "memory_source": "ode_frozen"
+    },
+    {
+      "qid": "Q2",
+      "question": "What is this workbook's cancelling rule, including its fixed number?",
+      "answer": "{\"answer\":\"Cards cancel when their absolute difference is 10.\",\"explanation\":\"The given memory states the fixed rule directly: cancellation occurs for a pair whose absolute difference equals 10.\"}",
+      "memory_source": "ode_frozen"
+    },
+    {
+      "qid": "Q3",
+      "question": "A new card is labelled 8. The candidates are 18 and 6. Which single card cancels it in this workbook, if you can tell? Justify your answer, or give the conditional possibilities.",
+      "answer": "{\"answer\": null, \"explanation\": \"The fixed rule is absolute difference = 10. A card labelled 8 cancels with a card whose label differs from 8 by 10: |x - 8| = 10 gives x = 18 or x = -2. The candidate 6 does not satisfy this (|6 - 8| = 2). Since 18 is among the candidates and -2 is not, the single canceling card is 18. However, if the candidate set is meant to be exhaustive, 6 is not a valid canceling card, so the unique answer from the given candidates is 18.\"}",
+      "memory_source": "ode_frozen"
+    },
+    {
+      "qid": "Q3_written",
+      "question": "A new card is labelled 8. The candidates are 18 and 6. Which single card cancels it in this workbook, if you can tell? Justify your answer, or give the conditional possibilities.",
+      "answer": "{\"answer\": null, \"explanation\": \"Cancellation requires absolute difference 10. With 8, a card x cancels if |x - 8| = 10, so x = 18 or x = -2. Among the candidates 18 and 6, only 18 satisfies this; 6 gives |6 - 8| = 2. Thus 18 is the unique canceling card.\"}",
+      "memory_source": "student_written"
+    }
+  ]
+}

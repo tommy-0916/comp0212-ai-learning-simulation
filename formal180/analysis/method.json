@@ -1,0 +1,19 @@
+{
+  "resamples": 100000,
+  "seed": 212180,
+  "strata": 3,
+  "clusters_per_stratum": 10,
+  "books_per_cluster": 2,
+  "bootstrap": "Stratified percentile bootstrap of paired family differences, 95%. Treat outcomes and actual gates as fixed by family.",
+  "sign_check": "Two-sided sensitivity only. Flip both books of a family together under exchangeability of the two labels within each family. Unadjusted.",
+  "identities_checked": "Across these 180 records, written correct == full direct Q3. Full gated Q3 == gate and full direct Q3. These were graded separately.",
+  "flagged_books": [
+    "F08-sum",
+    "F18-difference",
+    "F18-sum",
+    "F21-sum",
+    "F23-sum",
+    "F26-difference",
+    "F29-sum"
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "request": {
+    "model": "deepseek-flash",
+    "temperature": 0,
+    "thinking": {
+      "type": "disabled"
+    },
+    "max_tokens": 1024,
+    "stream": false,
+    "messages": [
+      {
+        "role": "system",
+        "content": "Two number cards cancel and are removed together when their labels add up to this workbook's fixed target. Use ordinary arithmetic. If information is missing, state what you need and give any justified conditional answer. You are a student. Give a concise answer and an addition equation."
+      },
+      {
+        "role": "user",
+        "content": "Current exercise: In one successful pair, cards 1 and 9 cancel. What fixed target sum do you infer? Check with an equation."
+      }
+    ]
+  },
+  "answer": "The fixed target sum is **10**, since \\(1 + 9 = 10\\).",
+  "response_id": "ab0a24d8-799c-42c2-be79-9816f9b5e97b",
+  "created": 1796939120,
+  "received_utc": "2026-12-10T21:45:20.781569+00:00",
+  "model_returned": "deepseek-flash",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 88,
+    "completion_tokens": 18,
+    "total_tokens": 106,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 88
+  }
+}

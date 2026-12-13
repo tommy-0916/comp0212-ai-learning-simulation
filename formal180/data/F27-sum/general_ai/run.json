@@ -1,0 +1,18 @@
+{
+  "book_id": "F27-sum",
+  "arm": "general_ai",
+  "level": "hard",
+  "family": "F27",
+  "p2_help": "Your answer is correct, but the explanation should be tightened to match the workbook evidence.\n\n- For our workbook’s cancelling pairs **(7, 28)** and **(9, 26)**:\n  - **Twice first + second = 42:** fails for (9, 26), since \\(2(9)+26=44\\neq 42\\).\n  - **Absolute difference = 21:** fails for (9, 26), since \\(|9-26|=17\\neq 21\\).\n  - **Sum = 35:** works for both: \\(7+28=35\\) and \\(9+26=35\\).\n\nSo the **sum rule** is the only proposed rule that fits our workbook.\n\nThe other workbook’s pair **(9, 30)** is not evidence for our workbook’s rule; it merely shows that a different workbook can have a different rule. In fact, (9, 30) satisfies the absolute-difference rule, not the sum rule, which helps distinguish the alternatives but does not change the conclusion from our workbook.",
+  "shared_draft": "8495860aeb3ec537552c5435529e7cf2a62cba413454e5a36557aabbfd520332",
+  "written_rule": "Two cards cancel in this workbook exactly when their labels sum to 35.",
+  "frozen_rule": "Two cards cancel in this workbook exactly when their labels sum to 35.",
+  "k_steps": [
+    0.22119921692859512,
+    0.3934693402873666,
+    0.5276334472589853
+  ],
+  "k": 0.5276334472589853,
+  "u": 0.03885012595421444,
+  "gate_open": true
+}

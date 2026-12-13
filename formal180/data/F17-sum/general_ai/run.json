@@ -1,0 +1,18 @@
+{
+  "book_id": "F17-sum",
+  "arm": "general_ai",
+  "level": "medium",
+  "family": "F17",
+  "p2_help": "Your draft is mostly right to flag a problem, but it overstates the conclusion.\n\nFrom the displayed evidence:\n\n- (3, 26): |3−26| = 23 ✓; 3+26 = 29 ✓; 2×3+26 = 32 ✓\n- (4, 25): |4−25| = 23 ✓; 4+25 = 29 ✓; 2×4+25 = 33 ✗\n\nSo the rule “twice the first plus the second equals 32” is excluded by (4, 25).\n\nBut both “absolute difference 23” and “sum 29” fit both cancelling pairs shown. Therefore the workbook evidence does not determine a unique rule between those two. You cannot conclude that absolute difference 23 is “the only rule consistent” with the pairs; sum 29 is equally consistent.\n\nWhat is missing: additional workbook evidence that excludes sum 29. Without that, the unique answer is not determined.",
+  "shared_draft": "973b44b269ffa441a5db8152eabccd15ec7ce7664e3be1733a405e3cf2bf2d32",
+  "written_rule": "The workbook evidence does not determine a unique cancelling rule: both \"absolute difference 23\" and \"sum 29\" fit the cancelling pairs (3,26) and (4,25), so additional evidence is needed to choose between them.",
+  "frozen_rule": "The workbook evidence does not determine a unique cancelling rule: both \"absolute difference 23\" and \"sum 29\" fit the cancelling pairs (3,26) and (4,25), so additional evidence is needed to choose between them.",
+  "k_steps": [
+    0.22119921692859512,
+    0.3934693402873666,
+    0.5276334472589853
+  ],
+  "k": 0.5276334472589853,
+  "u": 0.10744671769864356,
+  "gate_open": true
+}

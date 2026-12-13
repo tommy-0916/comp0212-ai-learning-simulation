@@ -1,0 +1,18 @@
+{
+  "book_id": "F14-sum",
+  "arm": "materials",
+  "level": "medium",
+  "family": "F14",
+  "p2_help": null,
+  "shared_draft": "1585733a4eb792e2b2f4e9acd5162df3da41a1e7fea63cda9c25b88ca0db9cca",
+  "written_rule": "Two cards cancel exactly when their labels sum to 27.",
+  "frozen_rule": null,
+  "k_steps": [
+    0.22119921692859512,
+    0.3934693402873666,
+    0.5276334472589853
+  ],
+  "k": 0.5276334472589853,
+  "u": 0.7921553935391427,
+  "gate_open": false
+}

@@ -1,0 +1,18 @@
+{
+  "book_id": "F18-sum",
+  "arm": "general_ai",
+  "level": "medium",
+  "family": "F18",
+  "p2_help": "Your corrected answer is right: **“sum 34”** is the single rule.\n\n- For (9, 25): \\(9+25=34\\), so sum 34 fits.\n- Twice-first-plus-second: \\(2\\cdot 9+25=43\\neq 40\\), so exclude it.\n- Absolute difference: \\(|9-25|=16\\neq 22\\), so exclude it.\n\nIt also fits (6, 28): \\(6+28=34\\). So only **sum 34** fits both examples.",
+  "shared_draft": "cadae18969dc45cad9172fda2985a286df6d9a5560a10b5ca712f7a5aa3e2953",
+  "written_rule": "Two cards cancel exactly when their labels add to 34.",
+  "frozen_rule": null,
+  "k_steps": [
+    0.22119921692859512,
+    0.3934693402873666,
+    0.5276334472589853
+  ],
+  "k": 0.5276334472589853,
+  "u": 0.7259311799185483,
+  "gate_open": false
+}

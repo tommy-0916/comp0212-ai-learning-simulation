@@ -1,0 +1,18 @@
+{
+  "book_id": "N6-sum",
+  "arm": "general_ai",
+  "level": "hard",
+  "family": "N6",
+  "p2_help": "Your correction is right: for our workbook’s cancelling pair (9, 25), only **sum 34** fits.\n\n- Absolute difference 20: |25 − 9| = 16, not 20 — excluded.\n- Twice the first plus the second equals 41: 2×9 + 25 = 18 + 25 = 43, not 41 — excluded.\n- Sum 34: 9 + 25 = 34 — fits.\n\nThe pair (9, 29) is from a different workbook, so it should not be used to decide our rule. Using only our workbook evidence, the single proposed rule is **sum 34**.",
+  "shared_draft": "4d4b812fdf73789fd5a1ef2675bd8739774df5f98b007bc50f1b8931961016c4",
+  "written_rule": "Two cards cancel in this workbook exactly when their labels sum to 34.",
+  "frozen_rule": "Two cards cancel in this workbook exactly when their labels sum to 34.",
+  "k_steps": [
+    0.22119921692859512,
+    0.3934693402873666,
+    0.5276334472589853
+  ],
+  "k": 0.5276334472589853,
+  "u": 0.07366376887750148,
+  "gate_open": true
+}

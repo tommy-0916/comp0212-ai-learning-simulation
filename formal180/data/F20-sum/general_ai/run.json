@@ -1,0 +1,18 @@
+{
+  "book_id": "F20-sum",
+  "arm": "general_ai",
+  "level": "medium",
+  "family": "F20",
+  "p2_help": "Your answer is correct, but the explanation should be tightened to match the workbook evidence.\n\nFor the ordered pair (9, 30):\n\n- **Sum 39:** \\(9+30=39\\), so this rule fits.\n- **Absolute difference 23:** \\(|30-9|=21\\neq 23\\), so exclude it.\n- **Twice the first plus the second equals 47:** \\(2(9)+30=48\\neq 47\\), so exclude it.\n\nTherefore, the only proposed rule that fits the workbook pair (9, 30) is **sum 39**.",
+  "shared_draft": "6683a1aff2846f1bb3524fadc6fa641f6126038c364b944323c23d587e8395e6",
+  "written_rule": "Two cards cancel exactly when their labels sum to 39.",
+  "frozen_rule": null,
+  "k_steps": [
+    0.22119921692859512,
+    0.3934693402873666,
+    0.5276334472589853
+  ],
+  "k": 0.5276334472589853,
+  "u": 0.9374283079122269,
+  "gate_open": false
+}

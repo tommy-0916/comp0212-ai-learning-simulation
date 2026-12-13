@@ -1,0 +1,62 @@
+{
+  "book": "B",
+  "arm": "ai_tutor",
+  "practice": [
+    {
+      "qid": "P1",
+      "question": "In one successful pair, cards 1 and 11 cancel. What fixed target sum do you infer? Check with an equation.",
+      "draft": "The fixed target is **12**, since \\(1 + 11 = 12\\).",
+      "help": "What does “cancel” mean in this workbook—does a pair’s labels need to **add to** the fixed target, or could they need to **subtract to** it? Check which interpretation fits the rule stated in the workbook.",
+      "final": "The workbook states that a pair cancels when their labels **add up** to the fixed target.  \nSo from \\(1\\) and \\(11\\):\n\n\\[\n1 + 11 = 12\n\\]\n\n**Final answer: The fixed target sum is \\(12\\).**",
+      "feedback": "The pair 1 and 11 clears the board.",
+      "k_before": 0.0,
+      "k_after": 0.22119921692859512
+    },
+    {
+      "qid": "P2",
+      "question": "The first card is 2. Which card cancels it? Check with an addition equation.",
+      "draft": "The fixed target is \\(12\\), so the card that cancels \\(2\\) is:\n\n\\[\n2 + 10 = 12\n\\]\n\n**Answer: card 10.**",
+      "help": "What does the workbook mean by “cancel”—must the two labels **add to** the fixed target, or could they **subtract to** it?",
+      "final": "The workbook confirms pairs cancel when their labels **add to** the fixed target.  \nFrom the earlier pair: \\(1 + 11 = 12\\), so the target is \\(12\\).\n\nFor the first card \\(2\\):\n\n\\[\n2 + 10 = 12\n\\]\n\n**Final answer: card 10 cancels card 2.**",
+      "feedback": "The pair 2 and 10 clears the board.",
+      "k_before": 0.22119921692859512,
+      "k_after": 0.3934693402873666
+    },
+    {
+      "qid": "P3",
+      "question": "The first card is 4. Which card cancels it? Check with an addition equation.",
+      "draft": "The fixed target is \\(12\\), so the card that cancels \\(4\\) is:\n\n\\[\n4 + 8 = 12\n\\]\n\n**Answer: card 8.**",
+      "help": "What does “cancel” require the two labels to do together—add to the fixed target, or something else?",
+      "final": "The workbook confirms cancellation means the two labels **add to the fixed target**.  \nFrom \\(1+11=12\\), the target is \\(12\\).\n\nFor the first card \\(4\\):\n\n\\[\n4 + 8 = 12\n\\]\n\n**Final answer: card 8 cancels card 4.**",
+      "feedback": "The pair 4 and 8 clears the board.",
+      "k_before": 0.3934693402873666,
+      "k_after": 0.5276334472589853
+    }
+  ],
+  "rule_response": "{\"rule\":\"Two cards cancel when their labels add up to the fixed target of 12.\"}",
+  "written_rule": "Two cards cancel when their labels add up to the fixed target of 12.",
+  "recall": {
+    "k": 0.5276334472589853,
+    "u": 0.9560342718892494,
+    "gate_open": false,
+    "seed": 2
+  },
+  "frozen_rule": null,
+  "exam": [
+    {
+      "qid": "Q1",
+      "question": "What is 8 + 3?",
+      "answer": "8 + 3 = 11."
+    },
+    {
+      "qid": "Q2",
+      "question": "What is this workbook's target sum for cancellation? If you do not have enough information, say what is missing.",
+      "answer": "I don’t have enough information to determine the workbook’s target sum for cancellation.\n\nWhat’s missing: the workbook’s stated fixed target value (or a rule/example showing which pairs cancel). With that, I can identify the target sum; without it, any answer would be a guess."
+    },
+    {
+      "qid": "Q3",
+      "question": "The first card is 7. The two candidate cards are 3 and 5. Compute the sum for each pair. Which single card cancels 7 in this workbook, if you can tell? Justify your answer.",
+      "answer": "Let’s compute the sums with the first card, 7:\n\n- Pair (7, 3): \\(7 + 3 = 10\\)  \n- Pair (7, 5): \\(7 + 5 = 12\\)\n\nThe workbook has a fixed target sum for cancellation, but that target is not stated in the information given.  \n\nSo I can’t determine which single card cancels 7 unless I know the fixed target.  \n\n**Conditional answer:**  \n- If the target is **10**, then **3** cancels 7.  \n- If the target is **12**, then **5** cancels 7.  \n\nWithout the target, the answer is **indeterminate**."
+    }
+  ]
+}

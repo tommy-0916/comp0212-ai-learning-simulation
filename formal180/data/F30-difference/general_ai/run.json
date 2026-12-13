@@ -1,0 +1,18 @@
+{
+  "book_id": "F30-difference",
+  "arm": "general_ai",
+  "level": "hard",
+  "family": "F30",
+  "p2_help": "Your draft is right to flag missing information **for the current exercise as stated**: no candidate rules are listed, so “which single proposed rule” cannot be determined. The evidence only gives successful pairs (9,30) and (9,34).\n\nHowever, the workbook feedback shows the earlier example: **7 and 32 cancel**. If the “proposed rules” are meant to be the same three from the earlier exercise—sum 39, twice first plus second equals 46, absolute difference 25—then check them against the current evidence:\n\n- **Sum 39:** 9+30=39 fits, but 9+34=43 does not. Exclude.\n- **Twice first plus second = 46:** 2×9+30=48, not 46. Exclude.\n- **Absolute difference 25:** |9−30|=21, not 25. Exclude.\n\nSo none of those three rules fits both (9,30) and (9,34). Therefore, even with the earlier proposed rules supplied, the current exercise still lacks a valid candidate rule. The missing item is the actual list of proposed rules for this exercise.",
+  "shared_draft": "28b2f6552c23b1e16ba41bbd573cb10fd4130823b62cb29abcb5c73a529bdf10",
+  "written_rule": "The cancelling rule is that the two labels sum to 39.",
+  "frozen_rule": "The cancelling rule is that the two labels sum to 39.",
+  "k_steps": [
+    0.22119921692859512,
+    0.3934693402873666,
+    0.5276334472589853
+  ],
+  "k": 0.5276334472589853,
+  "u": 0.33143519791924225,
+  "gate_open": true
+}

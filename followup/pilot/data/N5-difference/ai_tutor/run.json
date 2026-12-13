@@ -1,0 +1,18 @@
+{
+  "book_id": "N5-difference",
+  "arm": "ai_tutor",
+  "level": "hard",
+  "family": "N5",
+  "p2_help": "What happens to the sum and the absolute difference when you compare the two pairs?",
+  "shared_draft": "bcf03adb89d8448c93fb05c34500fb11a4f94711ee15c4cc6bfa85f100e0ebc6",
+  "written_rule": "Two cards cancel when the absolute difference between their labels is 21.",
+  "frozen_rule": null,
+  "k_steps": [
+    0.22119921692859512,
+    0.3934693402873666,
+    0.5276334472589853
+  ],
+  "k": 0.5276334472589853,
+  "u": 0.5526944084045882,
+  "gate_open": false
+}

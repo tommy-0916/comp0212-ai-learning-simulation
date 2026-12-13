@@ -1,0 +1,18 @@
+{
+  "book_id": "F22-sum",
+  "arm": "materials",
+  "level": "hard",
+  "family": "F22",
+  "p2_help": null,
+  "shared_draft": "044893d72f1316aebd0ad681242013446289c3bf687e57faf4296128771d59e8",
+  "written_rule": "Two cards cancel when their labels sum to 29.",
+  "frozen_rule": null,
+  "k_steps": [
+    0.22119921692859512,
+    0.3934693402873666,
+    0.5276334472589853
+  ],
+  "k": 0.5276334472589853,
+  "u": 0.9508352643801634,
+  "gate_open": false
+}

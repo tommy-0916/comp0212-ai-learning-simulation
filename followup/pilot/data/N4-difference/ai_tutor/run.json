@@ -1,0 +1,18 @@
+{
+  "book_id": "N4-difference",
+  "arm": "ai_tutor",
+  "level": "medium",
+  "family": "N4",
+  "p2_help": "What happens to the sum and the absolute difference when you compare the two pairs?",
+  "shared_draft": "a1f31c76887254b8f2aff8d0f542e35d26012d151b2346ff4bcd5ddb34ce46b0",
+  "written_rule": "Two cards cancel when the absolute difference between their labels is 17.",
+  "frozen_rule": "Two cards cancel when the absolute difference between their labels is 17.",
+  "k_steps": [
+    0.22119921692859512,
+    0.3934693402873666,
+    0.5276334472589853
+  ],
+  "k": 0.5276334472589853,
+  "u": 0.10578179711321067,
+  "gate_open": true
+}

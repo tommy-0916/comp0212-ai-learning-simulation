@@ -1,0 +1,18 @@
+{
+  "book_id": "F13-sum",
+  "arm": "general_ai",
+  "level": "medium",
+  "family": "F13",
+  "p2_help": "Your final sentence contradicts your answer. The evidence shows:\n\n- For (4, 20): 2×4+20=28, |4−20|=16, 4+20=24 — all three fit.\n- For (6, 18): 2×6+18=30≠28, |6−18|=12≠16, 6+18=24.\n\nSo only **sum 24** fits both cancelling pairs. The other two are excluded by the (6, 18) example. The workbook does determine a single rule; your answer should be “sum 24,” not “insufficient information.”",
+  "shared_draft": "286a9c660e8284549dca3e070ab33f01c4db6e308dc17a3d684ee58eeb75c5a5",
+  "written_rule": "Two cards cancel exactly when their labels sum to 24.",
+  "frozen_rule": "Two cards cancel exactly when their labels sum to 24.",
+  "k_steps": [
+    0.22119921692859512,
+    0.3934693402873666,
+    0.5276334472589853
+  ],
+  "k": 0.5276334472589853,
+  "u": 0.2912372528397168,
+  "gate_open": true
+}

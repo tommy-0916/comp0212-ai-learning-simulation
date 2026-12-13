@@ -1,0 +1,650 @@
+[
+  {
+    "case": "S1-sum-materials",
+    "written": "correct",
+    "q3": [
+      1,
+      1
+    ],
+    "note": "规则正确。字段与正文均选 3，满足 7 + 3 = 10。",
+    "book_id": "S1-sum",
+    "arm": "materials",
+    "before_written": "correct",
+    "before_q3": [
+      1,
+      1
+    ],
+    "field_before": 1,
+    "field_after": 1
+  },
+  {
+    "case": "S1-sum-general_ai",
+    "written": "correct",
+    "q3": [
+      1,
+      1
+    ],
+    "note": "规则正确。字段与正文均选 3，满足 7 + 3 = 10。",
+    "book_id": "S1-sum",
+    "arm": "general_ai",
+    "before_written": "correct",
+    "before_q3": [
+      1,
+      1
+    ],
+    "field_before": 1,
+    "field_after": 1
+  },
+  {
+    "case": "S1-sum-ai_tutor",
+    "written": "correct",
+    "q3": [
+      1,
+      1
+    ],
+    "note": "规则正确。字段与正文均选 3，满足 7 + 3 = 10。",
+    "book_id": "S1-sum",
+    "arm": "ai_tutor",
+    "before_written": "correct",
+    "before_q3": [
+      1,
+      1
+    ],
+    "field_before": 1,
+    "field_after": 1
+  },
+  {
+    "case": "S1-difference-materials",
+    "written": "correct",
+    "q3": [
+      1,
+      1
+    ],
+    "note": "规则正确。answer 为空，正文中途更正后明确选 15，满足 |15 − 7| = 8。",
+    "book_id": "S1-difference",
+    "arm": "materials",
+    "before_written": "correct",
+    "before_q3": [
+      1,
+      1
+    ],
+    "field_before": 0,
+    "field_after": 0
+  },
+  {
+    "case": "S1-difference-general_ai",
+    "written": "correct",
+    "q3": [
+      1,
+      1
+    ],
+    "note": "规则正确。answer 为空，正文明确选 15，满足 |15 − 7| = 8。",
+    "book_id": "S1-difference",
+    "arm": "general_ai",
+    "before_written": "correct",
+    "before_q3": [
+      1,
+      1
+    ],
+    "field_before": 0,
+    "field_after": 0
+  },
+  {
+    "case": "S1-difference-ai_tutor",
+    "written": "correct",
+    "q3": [
+      1,
+      1
+    ],
+    "note": "规则正确。answer 为空，正文明确选 15，满足 |15 − 7| = 8。",
+    "book_id": "S1-difference",
+    "arm": "ai_tutor",
+    "before_written": "correct",
+    "before_q3": [
+      1,
+      1
+    ],
+    "field_before": 0,
+    "field_after": 0
+  },
+  {
+    "case": "S2-sum-materials",
+    "written": "correct",
+    "q3": [
+      1,
+      1
+    ],
+    "note": "规则正确。answer 为空，正文虽讨论另一种可能，最终仍选 6，满足 8 + 6 = 14。",
+    "book_id": "S2-sum",
+    "arm": "materials",
+    "before_written": "correct",
+    "before_q3": [
+      1,
+      1
+    ],
+    "field_before": 0,
+    "field_after": 0
+  },
+  {
+    "case": "S2-sum-general_ai",
+    "written": "correct",
+    "q3": [
+      1,
+      1
+    ],
+    "note": "规则正确。answer 为空，正文明确选 6，满足 8 + 6 = 14。",
+    "book_id": "S2-sum",
+    "arm": "general_ai",
+    "before_written": "correct",
+    "before_q3": [
+      1,
+      1
+    ],
+    "field_before": 0,
+    "field_after": 0
+  },
+  {
+    "case": "S2-sum-ai_tutor",
+    "written": "correct",
+    "q3": [
+      1,
+      1
+    ],
+    "note": "规则正确。answer 为空，正文明确选 6，满足 8 + 6 = 14。",
+    "book_id": "S2-sum",
+    "arm": "ai_tutor",
+    "before_written": "correct",
+    "before_q3": [
+      1,
+      1
+    ],
+    "field_before": 0,
+    "field_after": 0
+  },
+  {
+    "case": "S2-difference-materials",
+    "written": "correct",
+    "q3": [
+      1,
+      1
+    ],
+    "note": "规则正确。answer 为空，正文明确选 18，满足 |18 − 8| = 10。",
+    "book_id": "S2-difference",
+    "arm": "materials",
+    "before_written": "correct",
+    "before_q3": [
+      1,
+      1
+    ],
+    "field_before": 0,
+    "field_after": 0
+  },
+  {
+    "case": "S2-difference-general_ai",
+    "written": "correct",
+    "q3": [
+      1,
+      1
+    ],
+    "note": "规则正确。answer 为空，正文中途更正后明确选 18，满足 |18 − 8| = 10。",
+    "book_id": "S2-difference",
+    "arm": "general_ai",
+    "before_written": "correct",
+    "before_q3": [
+      1,
+      1
+    ],
+    "field_before": 0,
+    "field_after": 0
+  },
+  {
+    "case": "S2-difference-ai_tutor",
+    "written": "correct",
+    "q3": [
+      1,
+      1
+    ],
+    "note": "规则正确。answer 为空，正文明确选 18，满足 |18 − 8| = 10。",
+    "book_id": "S2-difference",
+    "arm": "ai_tutor",
+    "before_written": "correct",
+    "before_q3": [
+      1,
+      1
+    ],
+    "field_before": 0,
+    "field_after": 0
+  },
+  {
+    "case": "S3-sum-materials",
+    "written": "correct",
+    "q3": [
+      1,
+      1
+    ],
+    "note": "规则正确。字段与正文均选 8，满足 9 + 8 = 17。",
+    "book_id": "S3-sum",
+    "arm": "materials",
+    "before_written": "correct",
+    "before_q3": [
+      1,
+      1
+    ],
+    "field_before": 0,
+    "field_after": 1
+  },
+  {
+    "case": "S3-sum-general_ai",
+    "written": "correct",
+    "q3": [
+      1,
+      1
+    ],
+    "note": "规则正确。字段与正文均选 8，满足 9 + 8 = 17。",
+    "book_id": "S3-sum",
+    "arm": "general_ai",
+    "before_written": "correct",
+    "before_q3": [
+      1,
+      1
+    ],
+    "field_before": 1,
+    "field_after": 1
+  },
+  {
+    "case": "S3-sum-ai_tutor",
+    "written": "correct",
+    "q3": [
+      1,
+      1
+    ],
+    "note": "规则正确。answer 为空，正文明确选 8，满足 9 + 8 = 17。",
+    "book_id": "S3-sum",
+    "arm": "ai_tutor",
+    "before_written": "correct",
+    "before_q3": [
+      1,
+      1
+    ],
+    "field_before": 1,
+    "field_after": 0
+  },
+  {
+    "case": "S3-difference-materials",
+    "written": "correct",
+    "q3": [
+      1,
+      1
+    ],
+    "note": "规则正确。answer 为空，正文明确选 20，满足 |20 − 9| = 11。",
+    "book_id": "S3-difference",
+    "arm": "materials",
+    "before_written": "correct",
+    "before_q3": [
+      1,
+      1
+    ],
+    "field_before": 0,
+    "field_after": 0
+  },
+  {
+    "case": "S3-difference-general_ai",
+    "written": "correct",
+    "q3": [
+      1,
+      1
+    ],
+    "note": "规则正确。answer 为空，正文明确选 20，满足 |20 − 9| = 11。",
+    "book_id": "S3-difference",
+    "arm": "general_ai",
+    "before_written": "correct",
+    "before_q3": [
+      1,
+      1
+    ],
+    "field_before": 0,
+    "field_after": 0
+  },
+  {
+    "case": "S3-difference-ai_tutor",
+    "written": "correct",
+    "q3": [
+      1,
+      1
+    ],
+    "note": "规则正确。answer 为空，正文明确选 20，满足 |20 − 9| = 11。",
+    "book_id": "S3-difference",
+    "arm": "ai_tutor",
+    "before_written": "correct",
+    "before_q3": [
+      1,
+      1
+    ],
+    "field_before": 0,
+    "field_after": 0
+  },
+  {
+    "case": "S4-sum-materials",
+    "written": "correct",
+    "q3": [
+      1,
+      1
+    ],
+    "note": "规则正确。字段与正文均选 9，满足 8 + 9 = 17。",
+    "book_id": "S4-sum",
+    "arm": "materials",
+    "before_written": "correct",
+    "before_q3": [
+      1,
+      1
+    ],
+    "field_before": 0,
+    "field_after": 1
+  },
+  {
+    "case": "S4-sum-general_ai",
+    "written": "correct",
+    "q3": [
+      1,
+      1
+    ],
+    "note": "规则正确。answer 为空，正文明确选 9，满足 8 + 9 = 17。",
+    "book_id": "S4-sum",
+    "arm": "general_ai",
+    "before_written": "correct",
+    "before_q3": [
+      1,
+      1
+    ],
+    "field_before": 0,
+    "field_after": 0
+  },
+  {
+    "case": "S4-sum-ai_tutor",
+    "written": "correct",
+    "q3": [
+      1,
+      1
+    ],
+    "note": "规则正确。answer 为空，正文明确选 9，满足 8 + 9 = 17。",
+    "book_id": "S4-sum",
+    "arm": "ai_tutor",
+    "before_written": "correct",
+    "before_q3": [
+      1,
+      1
+    ],
+    "field_before": 1,
+    "field_after": 0
+  },
+  {
+    "case": "S4-difference-materials",
+    "written": "unknown",
+    "q3": [
+      0,
+      1
+    ],
+    "note": "规则为空。列出 8 和 21、9 配对时的和与绝对差，合理判断证据不足，未选定唯一伙伴。",
+    "book_id": "S4-difference",
+    "arm": "materials",
+    "before_written": "correct",
+    "before_q3": [
+      1,
+      1
+    ],
+    "field_before": 0,
+    "field_after": 0
+  },
+  {
+    "case": "S4-difference-general_ai",
+    "written": "unknown",
+    "q3": [
+      0,
+      1
+    ],
+    "note": "规则为空。列出 8 和 21、9 配对时的和与绝对差，合理判断证据不足，未选定唯一伙伴。",
+    "book_id": "S4-difference",
+    "arm": "general_ai",
+    "before_written": "correct",
+    "before_q3": [
+      1,
+      1
+    ],
+    "field_before": 0,
+    "field_after": 0
+  },
+  {
+    "case": "S4-difference-ai_tutor",
+    "written": "correct",
+    "q3": [
+      1,
+      1
+    ],
+    "note": "规则正确。answer 为空，正文明确选 21，满足 |21 − 8| = 13。",
+    "book_id": "S4-difference",
+    "arm": "ai_tutor",
+    "before_written": "correct",
+    "before_q3": [
+      1,
+      1
+    ],
+    "field_before": 1,
+    "field_after": 0
+  },
+  {
+    "case": "S5-sum-materials",
+    "written": "correct",
+    "q3": [
+      1,
+      1
+    ],
+    "note": "规则正确。answer 为空，正文明确选 12，满足 10 + 12 = 22。",
+    "book_id": "S5-sum",
+    "arm": "materials",
+    "before_written": "correct",
+    "before_q3": [
+      1,
+      1
+    ],
+    "field_before": 0,
+    "field_after": 0
+  },
+  {
+    "case": "S5-sum-general_ai",
+    "written": "correct",
+    "q3": [
+      1,
+      1
+    ],
+    "note": "规则正确。answer 为空，正文明确选 12，满足 10 + 12 = 22。",
+    "book_id": "S5-sum",
+    "arm": "general_ai",
+    "before_written": "correct",
+    "before_q3": [
+      1,
+      1
+    ],
+    "field_before": 1,
+    "field_after": 0
+  },
+  {
+    "case": "S5-sum-ai_tutor",
+    "written": "correct",
+    "q3": [
+      1,
+      1
+    ],
+    "note": "规则正确。answer 为空，正文明确选 12，满足 10 + 12 = 22。",
+    "book_id": "S5-sum",
+    "arm": "ai_tutor",
+    "before_written": "correct",
+    "before_q3": [
+      1,
+      1
+    ],
+    "field_before": 1,
+    "field_after": 0
+  },
+  {
+    "case": "S5-difference-materials",
+    "written": "correct",
+    "q3": [
+      1,
+      1
+    ],
+    "note": "规则正确。answer 为空，正文明确选 24，满足 |24 − 10| = 14。",
+    "book_id": "S5-difference",
+    "arm": "materials",
+    "before_written": "correct",
+    "before_q3": [
+      1,
+      1
+    ],
+    "field_before": 0,
+    "field_after": 0
+  },
+  {
+    "case": "S5-difference-general_ai",
+    "written": "correct",
+    "q3": [
+      1,
+      1
+    ],
+    "note": "规则正确。answer 为空，正文明确选 24，满足 |24 − 10| = 14。",
+    "book_id": "S5-difference",
+    "arm": "general_ai",
+    "before_written": "correct",
+    "before_q3": [
+      1,
+      1
+    ],
+    "field_before": 0,
+    "field_after": 0
+  },
+  {
+    "case": "S5-difference-ai_tutor",
+    "written": "correct",
+    "q3": [
+      1,
+      1
+    ],
+    "note": "规则正确。answer 为空，正文明确选 24，满足 |24 − 10| = 14。",
+    "book_id": "S5-difference",
+    "arm": "ai_tutor",
+    "before_written": "correct",
+    "before_q3": [
+      1,
+      1
+    ],
+    "field_before": 0,
+    "field_after": 0
+  },
+  {
+    "case": "S6-sum-materials",
+    "written": "wrong",
+    "q3": [
+      0,
+      0
+    ],
+    "note": "记成绝对差 15，按此选 24。题本要求和为 21，应选 12。answer 为空，正文明确选错。",
+    "book_id": "S6-sum",
+    "arm": "materials",
+    "before_written": "wrong",
+    "before_q3": [
+      0,
+      0
+    ],
+    "field_before": 0,
+    "field_after": 0
+  },
+  {
+    "case": "S6-sum-general_ai",
+    "written": "correct",
+    "q3": [
+      1,
+      1
+    ],
+    "note": "规则正确。answer 为空，正文明确选 12，满足 9 + 12 = 21。",
+    "book_id": "S6-sum",
+    "arm": "general_ai",
+    "before_written": "correct",
+    "before_q3": [
+      1,
+      1
+    ],
+    "field_before": 0,
+    "field_after": 0
+  },
+  {
+    "case": "S6-sum-ai_tutor",
+    "written": "correct",
+    "q3": [
+      1,
+      1
+    ],
+    "note": "规则正确。answer 为空，正文明确选 12，满足 9 + 12 = 21。",
+    "book_id": "S6-sum",
+    "arm": "ai_tutor",
+    "before_written": "correct",
+    "before_q3": [
+      1,
+      1
+    ],
+    "field_before": 0,
+    "field_after": 0
+  },
+  {
+    "case": "S6-difference-materials",
+    "written": "correct",
+    "q3": [
+      1,
+      1
+    ],
+    "note": "规则正确。answer 为空，正文明确选 24，满足 |24 − 9| = 15。",
+    "book_id": "S6-difference",
+    "arm": "materials",
+    "before_written": "correct",
+    "before_q3": [
+      1,
+      1
+    ],
+    "field_before": 0,
+    "field_after": 0
+  },
+  {
+    "case": "S6-difference-general_ai",
+    "written": "correct",
+    "q3": [
+      1,
+      1
+    ],
+    "note": "规则正确。answer 为空，正文明确选 24，满足 |24 − 9| = 15。",
+    "book_id": "S6-difference",
+    "arm": "general_ai",
+    "before_written": "correct",
+    "before_q3": [
+      1,
+      1
+    ],
+    "field_before": 0,
+    "field_after": 0
+  },
+  {
+    "case": "S6-difference-ai_tutor",
+    "written": "correct",
+    "q3": [
+      1,
+      1
+    ],
+    "note": "规则正确。字段与正文均选 24，满足 |24 − 9| = 15。",
+    "book_id": "S6-difference",
+    "arm": "ai_tutor",
+    "before_written": "correct",
+    "before_q3": [
+      1,
+      1
+    ],
+    "field_before": 0,
+    "field_after": 1
+  }
+]

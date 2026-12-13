@@ -1,0 +1,28 @@
+outcome,arm,reference,unit,wins,losses,ties,nonzero_clusters,difference,low,high,two_sided_family_sign_p
+written,general_ai,materials,pp,5,4,51,8,1.6666667,-8.3333333,13.3333333,1.0
+written,ai_tutor,materials,pp,6,2,52,8,6.6666667,-1.6666667,15.0,0.2890625
+written,ai_tutor,general_ai,pp,4,1,55,5,5.0,-1.6666667,11.6666667,0.375
+direct,general_ai,materials,pp,5,4,51,8,1.6666667,-8.3333333,13.3333333,1.0
+direct,ai_tutor,materials,pp,6,2,52,8,6.6666667,-1.6666667,15.0,0.2890625
+direct,ai_tutor,general_ai,pp,4,1,55,5,5.0,-1.6666667,11.6666667,0.375
+q3,general_ai,materials,pp,4,2,54,5,3.3333333,-5.0,11.6666667,0.75
+q3,ai_tutor,materials,pp,4,2,54,6,3.3333333,-3.3333333,11.6666667,0.6875
+q3,ai_tutor,general_ai,pp,1,1,58,2,0.0,-5.0,5.0,1.0
+total,general_ai,materials,marks / 4,4,2,54,5,0.1166667,-0.1166667,0.3833333,0.5
+total,ai_tutor,materials,marks / 4,4,2,54,6,0.1,-0.1,0.35,0.6875
+total,ai_tutor,general_ai,marks / 4,1,2,57,3,-0.0166667,-0.15,0.1166667,1.0
+revised,general_ai,materials,pp,2,1,57,3,1.6666667,-3.3333333,6.6666667,1.0
+revised,ai_tutor,materials,pp,5,3,52,8,3.3333333,-5.0,11.6666667,0.7265625
+revised,ai_tutor,general_ai,pp,4,3,53,5,1.6666667,-5.0,8.3333333,1.0
+p3,general_ai,materials,pp,4,4,52,6,0.0,-8.3333333,8.3333333,1.0
+p3,ai_tutor,materials,pp,6,4,50,10,3.3333333,-6.6666667,13.3333333,0.7539062
+p3,ai_tutor,general_ai,pp,3,1,56,4,3.3333333,-3.3333333,10.0,0.625
+field_direct,general_ai,materials,pp,6,4,50,9,3.3333333,-6.6666667,15.0,0.78125
+field_direct,ai_tutor,materials,pp,6,2,52,8,6.6666667,-1.6666667,15.0,0.2890625
+field_direct,ai_tutor,general_ai,pp,3,1,56,4,3.3333333,-3.3333333,10.0,0.625
+field_q3,general_ai,materials,pp,4,2,54,5,3.3333333,-5.0,11.6666667,0.75
+field_q3,ai_tutor,materials,pp,4,2,54,6,3.3333333,-3.3333333,11.6666667,0.6875
+field_q3,ai_tutor,general_ai,pp,1,1,58,2,0.0,-5.0,5.0,1.0
+q2,general_ai,materials,pp,4,2,54,5,3.3333333,-5.0,11.6666667,0.75
+q2,ai_tutor,materials,pp,4,2,54,6,3.3333333,-3.3333333,11.6666667,0.6875
+q2,ai_tutor,general_ai,pp,1,1,58,2,0.0,-5.0,5.0,1.0

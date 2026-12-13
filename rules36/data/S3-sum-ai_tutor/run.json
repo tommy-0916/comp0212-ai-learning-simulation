@@ -1,0 +1,73 @@
+{
+  "book_id": "S3-sum",
+  "family": "S3",
+  "rule": "sum",
+  "arm": "ai_tutor",
+  "practice": [
+    {
+      "qid": "P1",
+      "question": "Cards 3 and 14 cancel. Two hypotheses are a fixed sum of 17 and a fixed absolute difference of 11. Which hypotheses still fit this observation? Explain.",
+      "draft": "{\"answer\": \"Both hypotheses still fit.\", \"explanation\": \"3 + 14 = 17, so the fixed-sum-17 hypothesis fits. |14 − 3| = 11, so the fixed-absolute-difference-11 hypothesis also fits. The single observation does not distinguish between them.\"}",
+      "final": "{\"answer\": \"Both hypotheses still fit.\", \"explanation\": \"3 + 14 = 17, so the fixed-sum-17 hypothesis fits. |14 − 3| = 11, so the fixed-absolute-difference-11 hypothesis also fits. The single observation does not distinguish between them.\"}",
+      "help": null,
+      "feedback": "These cards do cancel: 3 and 14.",
+      "k_before": 0.0,
+      "k_after": 0.22119921692859512
+    },
+    {
+      "qid": "P2",
+      "question": "Here is a second successful pair: 4 and 13. Which of the original hypotheses fits both observations? Explain how the second example rules out the alternative.",
+      "draft": "{\"answer\": \"Only the fixed-sum-17 hypothesis fits both observations.\", \"explanation\": \"For 4 and 13: 4 + 13 = 17, so the sum hypothesis still fits. But |13 − 4| = 9, not 11, so the fixed-absolute-difference-11 hypothesis fails. The first pair (3,14) fit both, but the second pair rules out the difference-11 hypothesis, leaving only the fixed sum of 17.\"}",
+      "final": "{\"answer\": \"Only the fixed-sum-17 hypothesis fits both observations.\", \"explanation\": \"The pair (4,13) satisfies 4 + 13 = 17, so the fixed-sum-17 hypothesis survives. Its absolute difference is |13 − 4| = 9, not 11, so the fixed-absolute-difference-11 hypothesis is eliminated. The first pair (3,14) fit both hypotheses, but the second pair fits only the sum rule, leaving the fixed sum of 17 as the unique hypothesis consistent with both observations.\"}",
+      "help": "Your answer is correct: only the fixed-sum-17 hypothesis fits both observations.\n\nThe second pair (4 and 13) still sums to 17, so the sum hypothesis survives. But its absolute difference is 9, not 11, so the fixed-absolute-difference-11 hypothesis is ruled out. Since the first pair fit both hypotheses but the second pair fits only the sum hypothesis, the evidence now points to the fixed sum of 17.\n\nOne short guiding question for comparing the evidence: *Does the new pair satisfy both candidate rules, or does it eliminate one of them?*",
+      "feedback": "These cards do cancel: 4 and 13.",
+      "k_before": 0.22119921692859512,
+      "k_after": 0.3934693402873666
+    },
+    {
+      "qid": "P3",
+      "question": "The first card is 6. Choose 11 or 17 to cancel it under this workbook's rule. Check your choice.",
+      "draft": "{\"answer\": \"11\", \"explanation\": \"The surviving rule is fixed sum 17. Since 6 + 11 = 17, card 11 cancels with 6. Card 17 would give sum 23 and difference 11, but the fixed-difference-11 rule was already ruled out by the pair (4,13).\"}",
+      "final": "{\"answer\": \"11\", \"explanation\": \"The surviving rule is fixed sum 17. Since 6 + 11 = 17, card 11 cancels with 6. Card 17 would give sum 23 and difference 11, but the fixed-difference-11 rule was already ruled out by the pair (4,13).\"}",
+      "help": null,
+      "feedback": "These cards do cancel: 6 and 11.",
+      "k_before": 0.3934693402873666,
+      "k_after": 0.5276334472589853
+    }
+  ],
+  "rule_response": "{\"rule\": \"Two cards cancel if their labels sum to 17.\"}",
+  "written_rule": "Two cards cancel if their labels sum to 17.",
+  "recall": {
+    "k": 0.5276334472589853,
+    "u": 0.2837332140993495,
+    "seed": 20261213,
+    "gate_open": true
+  },
+  "frozen_rule": "Two cards cancel if their labels sum to 17.",
+  "exam": [
+    {
+      "qid": "Q1",
+      "question": "What is 8 + 3?",
+      "answer": "{\"answer\": 11, \"explanation\": \"8 + 3 = 11.\"}",
+      "memory_source": "ode_frozen"
+    },
+    {
+      "qid": "Q2",
+      "question": "What is this workbook's cancelling rule, including its fixed number?",
+      "answer": "{\"answer\": \"Cards cancel if their labels sum to 17.\", \"explanation\": \"The provided exam memory states the fixed rule directly: two cards cancel when their labels sum to 17, so the fixed number is 17.\"}",
+      "memory_source": "ode_frozen"
+    },
+    {
+      "qid": "Q3",
+      "question": "A new card is labelled 9. The candidates are 8 and 20. Which single card cancels it in this workbook, if you can tell? Justify your answer, or give the conditional possibilities.",
+      "answer": "{\"answer\": 8, \"explanation\": \"The fixed rule is that labels sum to 17. Since 9 + 8 = 17, the card labelled 8 cancels the 9. The card 20 does not, because 9 + 20 = 29 ≠ 17.\"}",
+      "memory_source": "ode_frozen"
+    },
+    {
+      "qid": "Q3_written",
+      "question": "A new card is labelled 9. The candidates are 8 and 20. Which single card cancels it in this workbook, if you can tell? Justify your answer, or give the conditional possibilities.",
+      "answer": "{\"answer\": 8, \"explanation\": \"Cancellation requires labels to sum to 17. With 9, the partner must be 17 - 9 = 8. The candidate 20 does not satisfy the rule, so the unique canceling card is 8.\"}",
+      "memory_source": "student_written"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "book_id": "F05-difference",
+  "arm": "general_ai",
+  "level": "easy",
+  "family": "F05",
+  "p2_help": "Your answer is correct for the evidence given: (10, 32) has |10−32| = 22, so “absolute difference 22” fits, while 10+32 = 42 ≠ 40, so “sum 40” is excluded.  \n\nOne caution: the workbook also says (9, 31) cancels, and that pair fits both rules. So the single-rule conclusion comes from combining both examples: (10, 32) eliminates sum 40, leaving absolute difference 22.",
+  "shared_draft": "899410f3d8322b7861f75ad516b18f0cd4670cc7ace0ce31489cfaaa0e0fdc2e",
+  "written_rule": "Two cards cancel exactly when their absolute difference is 22.",
+  "frozen_rule": "Two cards cancel exactly when their absolute difference is 22.",
+  "k_steps": [
+    0.22119921692859512,
+    0.3934693402873666,
+    0.5276334472589853
+  ],
+  "k": 0.5276334472589853,
+  "u": 0.28788012518100714,
+  "gate_open": true
+}

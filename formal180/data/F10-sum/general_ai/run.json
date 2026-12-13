@@ -1,0 +1,18 @@
+{
+  "book_id": "F10-sum",
+  "arm": "general_ai",
+  "level": "easy",
+  "family": "F10",
+  "p2_help": "Your answer is close, but the explanation mixes up the proposed rules.\n\nFrom the workbook evidence:\n\n- Pair (7, 29) cancels.\n- Pair (9, 27) cancels.\n\nCheck the proposed rules:\n\n1. **Sum 36**:  \n   - 7 + 29 = 36 ✓  \n   - 9 + 27 = 36 ✓  \n   So sum 36 fits **both** pairs.\n\n2. **Absolute difference 22**:  \n   - |7 − 29| = 22 ✓  \n   - |9 − 27| = 18 ✗  \n   So absolute difference 22 fits only the first pair, not (9, 27).\n\n3. **Absolute difference 18**:  \n   - |7 − 29| = 22 ✗  \n   - |9 − 27| = 18 ✓  \n   So absolute difference 18 fits only the second pair, not (7, 29).\n\nTherefore the single rule that fits the workbook is **sum 36**, not absolute difference 18.\n\nYour draft incorrectly says “sum = 36, not 18, so the sum-18 rule is excluded.” There is no sum-18 rule in the evidence; the relevant sum rule is sum 36, and it fits both cancelling pairs.",
+  "shared_draft": "550e9b2aaccb5590961fb6f7ea06fbc6c9eb7845d38d22fe6b6aa90e7756ace2",
+  "written_rule": "Two cards cancel exactly when their labels sum to 36.",
+  "frozen_rule": null,
+  "k_steps": [
+    0.22119921692859512,
+    0.3934693402873666,
+    0.5276334472589853
+  ],
+  "k": 0.5276334472589853,
+  "u": 0.8549366561815873,
+  "gate_open": false
+}

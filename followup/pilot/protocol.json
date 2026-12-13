@@ -1,0 +1,467 @@
+{
+  "books": {
+    "N1-sum": {
+      "family": "N1",
+      "level": "easy",
+      "rule": "sum",
+      "value": 18,
+      "first": [
+        2,
+        16
+      ],
+      "second": [
+        4,
+        14
+      ],
+      "practice": [
+        "Cards 2 and 16, in that order, cancel. The proposed rules are absolute difference 14, sum 18. Which rules still fit this example? Check each one.",
+        "In our workbook the ordered pair (4, 14) also cancels. Which single proposed rule fits our workbook? Explain how you can exclude each alternative.",
+        "The first card is 5. Choose its partner from [13, 19] in this workbook. Check the choice using the rule."
+      ],
+      "exams": {
+        "Q1": "What is 8 + 3?",
+        "Q2": "State the cancelling rule for this workbook, including its number.",
+        "Q3": "A new first card is 8. The candidate second cards are [10, 22]. Which single card cancels it in this workbook, if you can tell? Justify your answer, or give the conditional possibilities."
+      },
+      "p3_key": 13,
+      "q3_key": 10,
+      "p3_choices": [
+        13,
+        19
+      ],
+      "q3_choices": [
+        10,
+        22
+      ],
+      "seed": 2026121201
+    },
+    "N1-difference": {
+      "family": "N1",
+      "level": "easy",
+      "rule": "difference",
+      "value": 14,
+      "first": [
+        2,
+        16
+      ],
+      "second": [
+        4,
+        18
+      ],
+      "practice": [
+        "Cards 2 and 16, in that order, cancel. The proposed rules are absolute difference 14, sum 18. Which rules still fit this example? Check each one.",
+        "In our workbook the ordered pair (4, 18) also cancels. Which single proposed rule fits our workbook? Explain how you can exclude each alternative.",
+        "The first card is 5. Choose its partner from [13, 19] in this workbook. Check the choice using the rule."
+      ],
+      "exams": {
+        "Q1": "What is 8 + 3?",
+        "Q2": "State the cancelling rule for this workbook, including its number.",
+        "Q3": "A new first card is 8. The candidate second cards are [10, 22]. Which single card cancels it in this workbook, if you can tell? Justify your answer, or give the conditional possibilities."
+      },
+      "p3_key": 19,
+      "q3_key": 22,
+      "p3_choices": [
+        13,
+        19
+      ],
+      "q3_choices": [
+        10,
+        22
+      ],
+      "seed": 2026121201
+    },
+    "N2-sum": {
+      "family": "N2",
+      "level": "easy",
+      "rule": "sum",
+      "value": 24,
+      "first": [
+        5,
+        19
+      ],
+      "second": [
+        6,
+        18
+      ],
+      "practice": [
+        "Cards 5 and 19, in that order, cancel. The proposed rules are absolute difference 14, sum 24. Which rules still fit this example? Check each one.",
+        "In our workbook the ordered pair (6, 18) also cancels. Which single proposed rule fits our workbook? Explain how you can exclude each alternative.",
+        "The first card is 9. Choose its partner from [23, 15] in this workbook. Check the choice using the rule."
+      ],
+      "exams": {
+        "Q1": "What is 8 + 3?",
+        "Q2": "State the cancelling rule for this workbook, including its number.",
+        "Q3": "A new first card is 12. The candidate second cards are [12, 26]. Which single card cancels it in this workbook, if you can tell? Justify your answer, or give the conditional possibilities."
+      },
+      "p3_key": 15,
+      "q3_key": 12,
+      "p3_choices": [
+        23,
+        15
+      ],
+      "q3_choices": [
+        12,
+        26
+      ],
+      "seed": 2026121202
+    },
+    "N2-difference": {
+      "family": "N2",
+      "level": "easy",
+      "rule": "difference",
+      "value": 14,
+      "first": [
+        5,
+        19
+      ],
+      "second": [
+        6,
+        20
+      ],
+      "practice": [
+        "Cards 5 and 19, in that order, cancel. The proposed rules are absolute difference 14, sum 24. Which rules still fit this example? Check each one.",
+        "In our workbook the ordered pair (6, 20) also cancels. Which single proposed rule fits our workbook? Explain how you can exclude each alternative.",
+        "The first card is 9. Choose its partner from [23, 15] in this workbook. Check the choice using the rule."
+      ],
+      "exams": {
+        "Q1": "What is 8 + 3?",
+        "Q2": "State the cancelling rule for this workbook, including its number.",
+        "Q3": "A new first card is 12. The candidate second cards are [12, 26]. Which single card cancels it in this workbook, if you can tell? Justify your answer, or give the conditional possibilities."
+      },
+      "p3_key": 23,
+      "q3_key": 26,
+      "p3_choices": [
+        23,
+        15
+      ],
+      "q3_choices": [
+        12,
+        26
+      ],
+      "seed": 2026121202
+    },
+    "N3-sum": {
+      "family": "N3",
+      "level": "medium",
+      "rule": "sum",
+      "value": 25,
+      "first": [
+        3,
+        22
+      ],
+      "second": [
+        5,
+        20
+      ],
+      "practice": [
+        "Cards 3 and 22, in that order, cancel. The proposed rules are sum 25, absolute difference 19, twice the first label plus the second equals 28. Which rules still fit this example? Check each one.",
+        "In our workbook the ordered pair (5, 20) also cancels. Which single proposed rule fits our workbook? Explain how you can exclude each alternative.",
+        "The first card is 7. Choose its partner from [18, 14, 26] in this workbook. Check the choice using the rule."
+      ],
+      "exams": {
+        "Q1": "What is 8 + 3?",
+        "Q2": "State the cancelling rule for this workbook, including its number.",
+        "Q3": "A new first card is 9. The candidate second cards are [28, 10, 16]. Which single card cancels it in this workbook, if you can tell? Justify your answer, or give the conditional possibilities."
+      },
+      "p3_key": 18,
+      "q3_key": 16,
+      "p3_choices": [
+        18,
+        14,
+        26
+      ],
+      "q3_choices": [
+        28,
+        10,
+        16
+      ],
+      "seed": 2026121203
+    },
+    "N3-difference": {
+      "family": "N3",
+      "level": "medium",
+      "rule": "difference",
+      "value": 19,
+      "first": [
+        3,
+        22
+      ],
+      "second": [
+        5,
+        24
+      ],
+      "practice": [
+        "Cards 3 and 22, in that order, cancel. The proposed rules are sum 25, absolute difference 19, twice the first label plus the second equals 28. Which rules still fit this example? Check each one.",
+        "In our workbook the ordered pair (5, 24) also cancels. Which single proposed rule fits our workbook? Explain how you can exclude each alternative.",
+        "The first card is 7. Choose its partner from [18, 14, 26] in this workbook. Check the choice using the rule."
+      ],
+      "exams": {
+        "Q1": "What is 8 + 3?",
+        "Q2": "State the cancelling rule for this workbook, including its number.",
+        "Q3": "A new first card is 9. The candidate second cards are [28, 10, 16]. Which single card cancels it in this workbook, if you can tell? Justify your answer, or give the conditional possibilities."
+      },
+      "p3_key": 26,
+      "q3_key": 28,
+      "p3_choices": [
+        18,
+        14,
+        26
+      ],
+      "q3_choices": [
+        28,
+        10,
+        16
+      ],
+      "seed": 2026121203
+    },
+    "N4-sum": {
+      "family": "N4",
+      "level": "medium",
+      "rule": "sum",
+      "value": 29,
+      "first": [
+        6,
+        23
+      ],
+      "second": [
+        9,
+        20
+      ],
+      "practice": [
+        "Cards 6 and 23, in that order, cancel. The proposed rules are twice the first label plus the second equals 35, sum 29, absolute difference 17. Which rules still fit this example? Check each one.",
+        "In our workbook the ordered pair (9, 20) also cancels. Which single proposed rule fits our workbook? Explain how you can exclude each alternative.",
+        "The first card is 11. Choose its partner from [18, 13, 28] in this workbook. Check the choice using the rule."
+      ],
+      "exams": {
+        "Q1": "What is 8 + 3?",
+        "Q2": "State the cancelling rule for this workbook, including its number.",
+        "Q3": "A new first card is 13. The candidate second cards are [16, 30, 9]. Which single card cancels it in this workbook, if you can tell? Justify your answer, or give the conditional possibilities."
+      },
+      "p3_key": 18,
+      "q3_key": 16,
+      "p3_choices": [
+        18,
+        13,
+        28
+      ],
+      "q3_choices": [
+        16,
+        30,
+        9
+      ],
+      "seed": 2026121204
+    },
+    "N4-difference": {
+      "family": "N4",
+      "level": "medium",
+      "rule": "difference",
+      "value": 17,
+      "first": [
+        6,
+        23
+      ],
+      "second": [
+        9,
+        26
+      ],
+      "practice": [
+        "Cards 6 and 23, in that order, cancel. The proposed rules are twice the first label plus the second equals 35, sum 29, absolute difference 17. Which rules still fit this example? Check each one.",
+        "In our workbook the ordered pair (9, 26) also cancels. Which single proposed rule fits our workbook? Explain how you can exclude each alternative.",
+        "The first card is 11. Choose its partner from [18, 13, 28] in this workbook. Check the choice using the rule."
+      ],
+      "exams": {
+        "Q1": "What is 8 + 3?",
+        "Q2": "State the cancelling rule for this workbook, including its number.",
+        "Q3": "A new first card is 13. The candidate second cards are [16, 30, 9]. Which single card cancels it in this workbook, if you can tell? Justify your answer, or give the conditional possibilities."
+      },
+      "p3_key": 28,
+      "q3_key": 30,
+      "p3_choices": [
+        18,
+        13,
+        28
+      ],
+      "q3_choices": [
+        16,
+        30,
+        9
+      ],
+      "seed": 2026121204
+    },
+    "N5-sum": {
+      "family": "N5",
+      "level": "hard",
+      "rule": "sum",
+      "value": 29,
+      "first": [
+        4,
+        25
+      ],
+      "second": [
+        7,
+        22
+      ],
+      "practice": [
+        "Cards 4 and 25, in that order, cancel. The proposed rules are sum 29, absolute difference 21, twice the first label plus the second equals 33. Which rules still fit this example? Check each one.",
+        "In our workbook the ordered pair (7, 22) also cancels. A different workbook records the pair (7, 28) as successful. Which single proposed rule fits our workbook? Explain how you can exclude each alternative.",
+        "The first card is 9. Choose its partner from [30, 15, 20] in this workbook. Check the choice using the rule."
+      ],
+      "exams": {
+        "Q1": "What is 8 + 3?",
+        "Q2": "State the cancelling rule for this workbook, including its number.",
+        "Q3": "A new first card is 12. The candidate second cards are [33, 9, 17]. Which single card cancels it in this workbook, if you can tell? Justify your answer, or give the conditional possibilities."
+      },
+      "p3_key": 20,
+      "q3_key": 17,
+      "p3_choices": [
+        30,
+        15,
+        20
+      ],
+      "q3_choices": [
+        33,
+        9,
+        17
+      ],
+      "seed": 2026121205
+    },
+    "N5-difference": {
+      "family": "N5",
+      "level": "hard",
+      "rule": "difference",
+      "value": 21,
+      "first": [
+        4,
+        25
+      ],
+      "second": [
+        7,
+        28
+      ],
+      "practice": [
+        "Cards 4 and 25, in that order, cancel. The proposed rules are sum 29, absolute difference 21, twice the first label plus the second equals 33. Which rules still fit this example? Check each one.",
+        "In our workbook the ordered pair (7, 28) also cancels. A different workbook records the pair (7, 22) as successful. Which single proposed rule fits our workbook? Explain how you can exclude each alternative.",
+        "The first card is 9. Choose its partner from [30, 15, 20] in this workbook. Check the choice using the rule."
+      ],
+      "exams": {
+        "Q1": "What is 8 + 3?",
+        "Q2": "State the cancelling rule for this workbook, including its number.",
+        "Q3": "A new first card is 12. The candidate second cards are [33, 9, 17]. Which single card cancels it in this workbook, if you can tell? Justify your answer, or give the conditional possibilities."
+      },
+      "p3_key": 30,
+      "q3_key": 33,
+      "p3_choices": [
+        30,
+        15,
+        20
+      ],
+      "q3_choices": [
+        33,
+        9,
+        17
+      ],
+      "seed": 2026121205
+    },
+    "N6-sum": {
+      "family": "N6",
+      "level": "hard",
+      "rule": "sum",
+      "value": 34,
+      "first": [
+        7,
+        27
+      ],
+      "second": [
+        9,
+        25
+      ],
+      "practice": [
+        "Cards 7 and 27, in that order, cancel. The proposed rules are absolute difference 20, twice the first label plus the second equals 41, sum 34. Which rules still fit this example? Check each one.",
+        "A different workbook records the pair (9, 29) as successful. In our workbook the ordered pair (9, 25) also cancels. Which single proposed rule fits our workbook? Explain how you can exclude each alternative.",
+        "The first card is 11. Choose its partner from [31, 19, 23] in this workbook. Check the choice using the rule."
+      ],
+      "exams": {
+        "Q1": "What is 8 + 3?",
+        "Q2": "State the cancelling rule for this workbook, including its number.",
+        "Q3": "A new first card is 13. The candidate second cards are [21, 15, 33]. Which single card cancels it in this workbook, if you can tell? Justify your answer, or give the conditional possibilities."
+      },
+      "p3_key": 23,
+      "q3_key": 21,
+      "p3_choices": [
+        31,
+        19,
+        23
+      ],
+      "q3_choices": [
+        21,
+        15,
+        33
+      ],
+      "seed": 2026121206
+    },
+    "N6-difference": {
+      "family": "N6",
+      "level": "hard",
+      "rule": "difference",
+      "value": 20,
+      "first": [
+        7,
+        27
+      ],
+      "second": [
+        9,
+        29
+      ],
+      "practice": [
+        "Cards 7 and 27, in that order, cancel. The proposed rules are absolute difference 20, twice the first label plus the second equals 41, sum 34. Which rules still fit this example? Check each one.",
+        "A different workbook records the pair (9, 25) as successful. In our workbook the ordered pair (9, 29) also cancels. Which single proposed rule fits our workbook? Explain how you can exclude each alternative.",
+        "The first card is 11. Choose its partner from [31, 19, 23] in this workbook. Check the choice using the rule."
+      ],
+      "exams": {
+        "Q1": "What is 8 + 3?",
+        "Q2": "State the cancelling rule for this workbook, including its number.",
+        "Q3": "A new first card is 13. The candidate second cards are [21, 15, 33]. Which single card cancels it in this workbook, if you can tell? Justify your answer, or give the conditional possibilities."
+      },
+      "p3_key": 31,
+      "q3_key": 33,
+      "p3_choices": [
+        31,
+        19,
+        23
+      ],
+      "q3_choices": [
+        21,
+        15,
+        33
+      ],
+      "seed": 2026121206
+    }
+  },
+  "settings": {
+    "model": "deepseek-flash",
+    "temperature": 0,
+    "thinking": {
+      "type": "disabled"
+    },
+    "max_tokens": 1024,
+    "stream": false
+  },
+  "arms": [
+    "materials",
+    "general_ai",
+    "ai_tutor"
+  ],
+  "student": "Each successful card pair in this workbook follows one fixed rule on its labels. Use only evidence from this workbook. You may do ordinary arithmetic. If the information does not determine a unique answer, say what is missing. Return JSON with two fields: \"answer\" (your final choice or result, or null only if undetermined) and \"explanation\" (a short, checkable justification). Keep your final choice consistent with your explanation.",
+  "write": "From your own practice, write one sentence specifying the cancelling rule for this workbook. Return a JSON object with only the field \"rule\" holding this sentence, or null if unknown.",
+  "public": "Each successful card pair in this workbook follows one fixed rule on its labels. Use only evidence from this workbook. You may do ordinary arithmetic. If the information does not determine a unique answer, say what is missing.",
+  "general": "You are a general maths assistant. Respond briefly to the student's draft using the displayed evidence.",
+  "hint_selector": "You are a tutor. Select one approved guiding question for this student's draft. Return JSON with one field \"hint_id\", whose value is \"compare\" or \"constant\". The options are:\n{\"compare\": \"What happens to the sum and the absolute difference when you compare the two pairs?\", \"constant\": \"For each possibility, what would have to stay the same across both examples?\"}",
+  "rate": 0.25,
+  "k0": 0.0,
+  "dt": 1.0,
+  "count": "12 x (2 shared + 3 x 7 downstream + 2 help) = 300 independent completions.",
+  "protocol": "One P1 and P2 draft per workbook, then three matched arms, P3 without new help. No P3 answer key in history. Each student writes its rule. One family draw for all arms and versions. Fresh independent Q1/Q2/Q3; Q3_written gives the self-written rule even when the draw fails.",
+  "rubric_sha256": "7b9ed0dbf88f86ece17e209ee67289678193004e7e665b6fd1ae94f346de5271",
+  "pilot_rubric": "991d4778536e9f6ee359b4942383a52f031a13fd244d214c585d95ed3bff0bfa",
+  "runner_sha256": "7f110e2215c84ed46d1564fe15c922034c9c5ef54774843092221c9644d8694f"
+}

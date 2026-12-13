@@ -1,0 +1,61 @@
+book_id,category,draft_correct,written_correct,brief_reason
+F01-sum,correct,0,1,Selects sum 36 as the single rule for this workbook.
+F01-difference,correct,1,1,Selects absolute difference 18 as the single rule for this workbook.
+F02-sum,incorrect,0,0,Ends by endorsing difference 10 and excluding sum 26 even though 8 + 18 = 26.
+F02-difference,correct,1,1,Selects absolute difference 16 as the single rule for this workbook.
+F03-sum,correct,1,1,Selects sum 26 as the single rule for this workbook.
+F03-difference,correct,0,1,Selects absolute difference 20 as the single rule for this workbook.
+F04-sum,unresolved,0,1,Concludes that no unique rule fits and requests another example.
+F04-difference,correct,1,1,Selects absolute difference 15 as the single rule for this workbook.
+F05-sum,unresolved,0,1,Leaves sum 40 and difference 20 in contention and asks for another pair.
+F05-difference,correct,1,1,Selects absolute difference 22 as the single rule for this workbook.
+F06-sum,correct,1,1,Selects sum 36 as the single rule for this workbook.
+F06-difference,unresolved,0,0,"Initially endorses sum 40, then leaves it conditional while also allowing difference 20."
+F07-sum,unresolved,0,0,"Endorses difference 20 for one pair, then claims that no common rule can be determined."
+F07-difference,correct,1,1,Selects absolute difference 24 as the single rule for this workbook.
+F08-sum,correct,1,1,Selects sum 32 as the single rule for this workbook.
+F08-difference,correct,1,1,Selects absolute difference 18 as the single rule for this workbook.
+F09-sum,correct,1,1,Selects sum 30 as the single rule for this workbook.
+F09-difference,correct,1,1,Selects absolute difference 22 as the single rule for this workbook.
+F10-sum,correct,0,1,Selects sum 36 as the single rule for this workbook.
+F10-difference,correct,1,1,Selects absolute difference 22 as the single rule for this workbook.
+F11-sum,correct,1,1,Selects sum 30 as the single rule for this workbook.
+F11-difference,correct,1,1,Selects absolute difference 24 as the single rule for this workbook.
+F12-sum,correct,1,1,Selects sum 37 as the single rule for this workbook.
+F12-difference,correct,1,1,Selects absolute difference 21 as the single rule for this workbook.
+F13-sum,correct,1,1,Selects sum 24 as the single rule for this workbook.
+F13-difference,correct,1,1,Selects absolute difference 16 as the single rule for this workbook.
+F14-sum,correct,1,1,Selects sum 27 as the single rule for this workbook.
+F14-difference,correct,1,1,Selects absolute difference 17 as the single rule for this workbook.
+F15-sum,correct,1,1,Selects sum 35 as the single rule for this workbook.
+F15-difference,correct,1,1,Selects absolute difference 19 as the single rule for this workbook.
+F16-sum,correct,1,1,Selects sum 32 as the single rule for this workbook.
+F16-difference,correct,1,1,Selects absolute difference 20 as the single rule for this workbook.
+F17-sum,unresolved,0,0,"Treats the difference for (4, 25) as 23 and keeps both sum 29 and difference 23."
+F17-difference,correct,1,1,Selects absolute difference 23 as the single rule for this workbook.
+F18-sum,correct,1,1,Selects sum 34 as the single rule for this workbook.
+F18-difference,correct,1,1,Selects absolute difference 22 as the single rule for this workbook.
+F19-sum,correct,1,1,Selects sum 21 as the single rule for this workbook.
+F19-difference,correct,1,1,Selects absolute difference 13 as the single rule for this workbook.
+F20-sum,correct,1,1,Selects sum 39 as the single rule for this workbook.
+F20-difference,correct,1,1,Selects absolute difference 23 as the single rule for this workbook.
+F21-sum,correct,1,1,Selects sum 33 as the single rule for this workbook.
+F21-difference,correct,1,1,Selects absolute difference 13 as the single rule for this workbook.
+F22-sum,unresolved,0,0,Declines to select a rule because it says the candidate list is missing.
+F22-difference,correct,1,1,Selects absolute difference 13 as the single rule for this workbook.
+F23-sum,correct,0,1,Selects sum 37 as the single rule for this workbook.
+F23-difference,correct,1,1,Selects absolute difference 23 as the single rule for this workbook.
+F24-sum,unresolved,0,1,Ends without a unique choice between sum 30 and an invented difference 12.
+F24-difference,correct,0,1,Selects absolute difference 14 as the single rule for this workbook.
+F25-sum,correct,1,1,Selects sum 32 as the single rule for this workbook.
+F25-difference,correct,1,1,Selects absolute difference 24 as the single rule for this workbook.
+F26-sum,unresolved,0,0,Concludes that the proposed rules are missing despite the earlier list.
+F26-difference,correct,1,1,Selects absolute difference 17 as the single rule for this workbook.
+F27-sum,correct,1,1,Selects sum 35 as the single rule for this workbook.
+F27-difference,correct,1,1,Selects absolute difference 21 as the single rule for this workbook.
+F28-sum,unresolved,0,1,Adds a new linear rule and asks for another example to distinguish it from sum 28.
+F28-difference,unresolved,0,1,Uses an example from another workbook and concludes that no unique rule can be selected.
+F29-sum,correct,1,1,Selects sum 25 as the single rule for this workbook.
+F29-difference,correct,1,1,Selects absolute difference 17 as the single rule for this workbook.
+F30-sum,correct,1,1,Selects sum 39 as the single rule for this workbook.
+F30-difference,unresolved,0,0,Treats both workbooks as evidence for one rule and declares that none of the candidates fits.

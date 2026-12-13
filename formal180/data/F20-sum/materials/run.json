@@ -1,0 +1,18 @@
+{
+  "book_id": "F20-sum",
+  "arm": "materials",
+  "level": "medium",
+  "family": "F20",
+  "p2_help": null,
+  "shared_draft": "6683a1aff2846f1bb3524fadc6fa641f6126038c364b944323c23d587e8395e6",
+  "written_rule": "Two cards cancel exactly when their labels sum to 39.",
+  "frozen_rule": null,
+  "k_steps": [
+    0.22119921692859512,
+    0.3934693402873666,
+    0.5276334472589853
+  ],
+  "k": 0.5276334472589853,
+  "u": 0.9374283079122269,
+  "gate_open": false
+}

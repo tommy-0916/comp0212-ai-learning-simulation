@@ -1,0 +1,18 @@
+{
+  "book_id": "F13-difference",
+  "arm": "materials",
+  "level": "medium",
+  "family": "F13",
+  "p2_help": null,
+  "shared_draft": "1dfd8188b36fb897ddcab65f816972b7403bf3e63054c7b88c2934fb2c152dd4",
+  "written_rule": "Two cards cancel exactly when the absolute difference between their labels is 16.",
+  "frozen_rule": "Two cards cancel exactly when the absolute difference between their labels is 16.",
+  "k_steps": [
+    0.22119921692859512,
+    0.3934693402873666,
+    0.5276334472589853
+  ],
+  "k": 0.5276334472589853,
+  "u": 0.2912372528397168,
+  "gate_open": true
+}

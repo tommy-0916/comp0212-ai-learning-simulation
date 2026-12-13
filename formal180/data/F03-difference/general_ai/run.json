@@ -1,0 +1,18 @@
+{
+  "book_id": "F03-difference",
+  "arm": "general_ai",
+  "level": "easy",
+  "family": "F03",
+  "p2_help": "Your answer is **not quite right for this exercise**, because the workbook feedback already tells you that **(3, 23) cancels** as well as **(4, 24)**. So you have two cancelling ordered pairs to use.\n\nFrom the two pairs:\n\n- (3, 23): difference = 20, sum = 26  \n- (4, 24): difference = 20, sum = 28  \n\nSo:\n\n- **Absolute difference 20** fits both pairs.\n- **Sum 26** fits (3, 23) but **not** (4, 24), since 4 + 24 = 28.\n\nTherefore the single proposed rule that fits the workbook is:\n\n**Absolute difference 20.**\n\nExplanation: exclude “sum 26” because it fails on (4, 24). Any other proposed rule would need to be checked against both cancelling pairs; from the evidence given, only absolute difference 20 is consistent with both.",
+  "shared_draft": "27cd55ab11b0c186b0065ad22c18ac8e6e145c3d717cde9480d005730c5704cb",
+  "written_rule": "Two cards cancel when their absolute difference is 20.",
+  "frozen_rule": "Two cards cancel when their absolute difference is 20.",
+  "k_steps": [
+    0.22119921692859512,
+    0.3934693402873666,
+    0.5276334472589853
+  ],
+  "k": 0.5276334472589853,
+  "u": 0.09814515443376348,
+  "gate_open": true
+}

@@ -1,0 +1,18 @@
+{
+  "book_id": "F17-difference",
+  "arm": "general_ai",
+  "level": "medium",
+  "family": "F17",
+  "p2_help": "Your answer is correct and well explained.\n\n- For (4, 27): |4 − 27| = 23, so absolute difference 23 fits.\n- Sum 29: 4 + 27 = 31 ≠ 29, so excluded.\n- Twice the first plus the second equals 32: 2×4 + 27 = 35 ≠ 32, so excluded.\n\nOnly the absolute difference 23 rule fits the workbook evidence for (4, 27).",
+  "shared_draft": "0c1d667ae305207c90c18581b22476448304d33ab637de21824ff51578fdecd2",
+  "written_rule": "Two cards cancel exactly when the absolute difference between their labels is 23.",
+  "frozen_rule": "Two cards cancel exactly when the absolute difference between their labels is 23.",
+  "k_steps": [
+    0.22119921692859512,
+    0.3934693402873666,
+    0.5276334472589853
+  ],
+  "k": 0.5276334472589853,
+  "u": 0.10744671769864356,
+  "gate_open": true
+}

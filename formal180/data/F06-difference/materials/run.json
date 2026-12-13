@@ -1,0 +1,18 @@
+{
+  "book_id": "F06-difference",
+  "arm": "materials",
+  "level": "easy",
+  "family": "F06",
+  "p2_help": null,
+  "shared_draft": "dfbd9d361b1e95f3a94610d01c317fe54ef844c003a5b941b9a45e2a4d131050",
+  "written_rule": "The cancelling rule is that the two card labels sum to 40.",
+  "frozen_rule": null,
+  "k_steps": [
+    0.22119921692859512,
+    0.3934693402873666,
+    0.5276334472589853
+  ],
+  "k": 0.5276334472589853,
+  "u": 0.62048491084419,
+  "gate_open": false
+}

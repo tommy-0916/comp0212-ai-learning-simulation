@@ -1,0 +1,37 @@
+{
+  "request": {
+    "model": "deepseek-flash",
+    "temperature": 0,
+    "thinking": {
+      "type": "disabled"
+    },
+    "max_tokens": 1024,
+    "stream": false,
+    "messages": [
+      {
+        "role": "system",
+        "content": "Two number cards cancel and are removed together when their labels add up to this workbook's fixed target. Use ordinary arithmetic. If information is missing, state what you need and give any justified conditional answer.\nYour frozen memory:\nTwo cards cancel when their labels add up to the fixed target sum of 10."
+      },
+      {
+        "role": "user",
+        "content": "What is 8 + 3?"
+      }
+    ]
+  },
+  "answer": "8 + 3 = 11.\n\nSince the fixed target is 10, the cards labeled 8 and 3 do **not** cancel — their sum is 11, not 10.",
+  "response_id": "50d3b38a-4ac3-4131-9a37-d084d5adc74f",
+  "created": 1796939125,
+  "received_utc": "2026-12-10T21:45:26.178576+00:00",
+  "model_returned": "deepseek-flash",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 74,
+    "completion_tokens": 40,
+    "total_tokens": 114,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 74
+  }
+}

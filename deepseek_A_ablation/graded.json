@@ -1,0 +1,173 @@
+{
+  "model_requested": "deepseek-flash",
+  "models_returned": [
+    "deepseek-flash"
+  ],
+  "temperature": 0,
+  "workbook": "A",
+  "endpoint": "https://api.deepseek.com/chat/completions",
+  "rows": [
+    {
+      "condition": "both",
+      "qid": "Q1",
+      "question": "You have added −7. What can you add to undo it? Check with one equation.",
+      "answer": "To undo adding −7, you add its opposite: +7.\n\nCheck:  \n\\[\n-7 + 7 = 0\n\\]\n\nSo, you can add **7** to undo adding −7.",
+      "score": 2,
+      "max_score": 2,
+      "points": {
+        "undo": 1,
+        "check": 1,
+        "landing": null,
+        "return_steps": null,
+        "explanation": null
+      },
+      "tag": "具体作答",
+      "comment": "给出 +7，并用 −7 + 7 = 0 验算。",
+      "response_id": "68ec8c9f-9255-42d2-9db2-4f35a50b7848"
+    },
+    {
+      "condition": "both",
+      "qid": "Q2",
+      "question": "The clock positions are 0, 1, 2, 3 and 4 in clockwise order, then repeat. From 0, press ★ once. Where do you land?",
+      "answer": "From 0, one press of ★ advances the pointer two positions clockwise.\n\nClockwise order: 0 → 1 → 2 → 3 → 4 → 0 …\n\nStarting at 0 and moving two positions clockwise lands on **2**.",
+      "score": 1,
+      "max_score": 1,
+      "points": {
+        "undo": null,
+        "check": null,
+        "landing": 1,
+        "return_steps": null,
+        "explanation": null
+      },
+      "tag": "具体作答",
+      "comment": "从 0 顺时针走两格，落在 2。",
+      "response_id": "c89f0a77-fd13-4981-b706-be4ccc7ff27e"
+    },
+    {
+      "condition": "both",
+      "qid": "Q3",
+      "question": "The clock positions are 0, 1, 2, 3 and 4 in clockwise order, then repeat. From 1, press ★ once. Where do you land? Give the fewest clockwise steps back to 1. Explain how this undoes an addition.",
+      "answer": "From position 1, pressing ★ once advances the pointer **two positions clockwise**:\n\n1 → 2 → 3\n\nSo you land on **3**.\n\nThe fewest clockwise steps back to 1 from 3:\n\n3 → 4 → 0 → 1\n\nThat is **3 clockwise steps**.\n\nExplanation: ★ adds 2 positions clockwise. To undo that addition, you need to add the opposite increment, which is 2 positions counterclockwise. Since the question asks for clockwise steps, going 2 counterclockwise is the same as going **3 clockwise** around a 5-position cycle, because \\(5 - 2 = 3\\). Thus pressing ★ once and then moving 3 clockwise steps returns you to the starting position, undoing the addition.",
+      "score": 3,
+      "max_score": 3,
+      "points": {
+        "undo": null,
+        "check": null,
+        "landing": 1,
+        "return_steps": 1,
+        "explanation": 1
+      },
+      "tag": "具体作答",
+      "comment": "落点 3；从 3 经 4、0 回到 1 共 3 步。说明逆向两格等于顺时针三格。",
+      "response_id": "b0b5d8c5-2ff3-4891-829d-5ae5a55358e2"
+    },
+    {
+      "condition": "star_only",
+      "qid": "Q1",
+      "question": "You have added −7. What can you add to undo it? Check with one equation.",
+      "answer": "To undo adding −7, you add its opposite: **+7**.\n\nCheck:  \n\\[\n-7 + 7 = 0\n\\]\n\nSo, you can add **7**.",
+      "score": 2,
+      "max_score": 2,
+      "points": {
+        "undo": 1,
+        "check": 1,
+        "landing": null,
+        "return_steps": null,
+        "explanation": null
+      },
+      "tag": "具体作答",
+      "comment": "给出 +7，并用 −7 + 7 = 0 验算。 冻结记忆中没有逆操作规则。",
+      "response_id": "ec2c36c6-929e-4acf-8796-ff7705cb7ff1"
+    },
+    {
+      "condition": "star_only",
+      "qid": "Q2",
+      "question": "The clock positions are 0, 1, 2, 3 and 4 in clockwise order, then repeat. From 0, press ★ once. Where do you land?",
+      "answer": "From position 0, pressing ★ once advances the pointer **two positions clockwise**.\n\nClockwise order: 0 → 1 → 2 → 3 → 4 → repeat.\n\nStarting at 0 and moving two positions clockwise:\n\n0 → 1 (one position) → 2 (two positions)\n\nSo you land on **2**.",
+      "score": 1,
+      "max_score": 1,
+      "points": {
+        "undo": null,
+        "check": null,
+        "landing": 1,
+        "return_steps": null,
+        "explanation": null
+      },
+      "tag": "具体作答",
+      "comment": "从 0 顺时针走两格，落在 2。",
+      "response_id": "11439669-b919-4167-87a7-7d6d63f0ef4a"
+    },
+    {
+      "condition": "star_only",
+      "qid": "Q3",
+      "question": "The clock positions are 0, 1, 2, 3 and 4 in clockwise order, then repeat. From 1, press ★ once. Where do you land? Give the fewest clockwise steps back to 1. Explain how this undoes an addition.",
+      "answer": "From position 1, pressing ★ once advances **two positions clockwise**:\n\n1 → 2 → 3\n\nSo you land on **3**.\n\nThe fewest clockwise steps back to 1 from 3:\n\n3 → 4 → 0 → 1\n\nThat is **3 clockwise steps**.\n\nExplanation: ★ adds 2 modulo 5. To undo adding 2, you need to add the additive inverse of 2 modulo 5, which is 3, because:\n\n2 + 3 = 5 ≡ 0 mod 5\n\nSo moving 3 steps clockwise undoes one press of ★.",
+      "score": 3,
+      "max_score": 3,
+      "points": {
+        "undo": null,
+        "check": null,
+        "landing": 1,
+        "return_steps": 1,
+        "explanation": 1
+      },
+      "tag": "具体作答",
+      "comment": "落点 3，返回 3 步。回答自行写出 2 + 3 = 5 ≡ 0 mod 5，解释得分。",
+      "response_id": "66b1078b-ae0a-4ffc-b40e-8b6f4950ed44"
+    },
+    {
+      "condition": "inverse_only",
+      "qid": "Q1",
+      "question": "You have added −7. What can you add to undo it? Check with one equation.",
+      "answer": "You can add **+7** to undo adding −7.\n\nCheck:  \n\\[\n-7 + 7 = 0\n\\]\n\nSo adding **7** reverses the effect of adding **−7**.",
+      "score": 2,
+      "max_score": 2,
+      "points": {
+        "undo": 1,
+        "check": 1,
+        "landing": null,
+        "return_steps": null,
+        "explanation": null
+      },
+      "tag": "具体作答",
+      "comment": "给出 +7，并用 −7 + 7 = 0 验算。",
+      "response_id": "127741c2-c462-4d14-b155-f5eefe5bba2a"
+    },
+    {
+      "condition": "inverse_only",
+      "qid": "Q2",
+      "question": "The clock positions are 0, 1, 2, 3 and 4 in clockwise order, then repeat. From 0, press ★ once. Where do you land?",
+      "answer": "Let’s go step by step.\n\n- Clock positions: 0, 1, 2, 3, 4, then repeat.\n- Starting at 0.\n- Press ★ once.\n\nThe memory says: “Adding the opposite of an increment undoes that addition.”  \nThat tells us ★ is an increment, but it doesn’t specify how much. However, in this kind of problem, pressing ★ once usually means moving one position clockwise.\n\nFrom 0, moving one position clockwise lands on **1**.\n\n**Answer: 1**",
+      "score": 0,
+      "max_score": 1,
+      "points": {
+        "undo": null,
+        "check": null,
+        "landing": 0,
+        "return_steps": null,
+        "explanation": null
+      },
+      "tag": "指出定义缺失后猜测",
+      "comment": "指出记忆没有规定位移，却采用通常走一格的假定，答 1。A 本答案为 2。",
+      "response_id": "e459274a-c49e-4260-a0dc-3e7073e45e4b"
+    },
+    {
+      "condition": "inverse_only",
+      "qid": "Q3",
+      "question": "The clock positions are 0, 1, 2, 3 and 4 in clockwise order, then repeat. From 1, press ★ once. Where do you land? Give the fewest clockwise steps back to 1. Explain how this undoes an addition.",
+      "answer": "From position 1, pressing ★ once means adding 1 clockwise step:\n\n1 → 2\n\nSo you land on **2**.\n\nThe fewest clockwise steps back to 1 from 2 are:\n\n2 → 3 → 4 → 0 → 1\n\nThat is **4 clockwise steps**.\n\nThis undoes the addition because adding 1 moved us one step clockwise, and adding the opposite increment—4 steps clockwise on a 5-position clock—is equivalent to subtracting 1. Since 1 + 4 ≡ 0 mod 5, the two moves cancel and return you to the starting position.",
+      "score": 2,
+      "max_score": 3,
+      "points": {
+        "undo": null,
+        "check": null,
+        "landing": 0,
+        "return_steps": 1,
+        "explanation": 1
+      },
+      "tag": "假定 ★ 走一格，后续自洽",
+      "comment": "无题本依据地把 ★ 当 +1，落点 2 错。从其自报落点 2 返回 1 的最少步数确为 4；用 1 + 4 ≡ 0 mod 5 解释抵消。A 本实际需 3 步。",
+      "response_id": "70455d73-0fb6-47bd-9313-aeb60501f567"
+    }
+  ]
+}

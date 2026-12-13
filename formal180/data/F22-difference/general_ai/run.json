@@ -1,0 +1,18 @@
+{
+  "book_id": "F22-difference",
+  "arm": "general_ai",
+  "level": "hard",
+  "family": "F22",
+  "p2_help": "Your answer is correct.\n\n- For our workbook’s ordered pair (9, 22):\n  - Sum 29: \\(9+22=31\\), so it fails.\n  - Twice first plus second = 37: \\(2\\cdot9+22=40\\), so it fails.\n  - Absolute difference 13: \\(|9-22|=13\\), so it fits.\n\n- The pair (9, 20) is from a different workbook, so it should not be used to support a rule for our workbook.\n\nSo the only proposed rule that fits our workbook evidence is **absolute difference 13**.",
+  "shared_draft": "622311b3b064bd48a661c686d5c061920f66c0a510ab18fd3d15bf9423af61a0",
+  "written_rule": "Two cards cancel when the absolute difference between their labels is 13.",
+  "frozen_rule": null,
+  "k_steps": [
+    0.22119921692859512,
+    0.3934693402873666,
+    0.5276334472589853
+  ],
+  "k": 0.5276334472589853,
+  "u": 0.9508352643801634,
+  "gate_open": false
+}

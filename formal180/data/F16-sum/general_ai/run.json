@@ -1,0 +1,18 @@
+{
+  "book_id": "F16-sum",
+  "arm": "general_ai",
+  "level": "medium",
+  "family": "F16",
+  "p2_help": "Your explanation is correct, but your final answer contradicts it. For (8, 24):\n\n- Rule 1: \\(2(8)+24=40\\neq 38\\), so it fails.\n- Rule 2: \\(8+24=32\\), so it fits.\n- Rule 3: \\(|8-24|=16\\neq 20\\), so it fails.\n\nTherefore the single rule that fits is **the sum rule: first label plus second equals 32**, not “twice the first plus the second equals 38.”",
+  "shared_draft": "84263c1baf06c33c2ae1827faa0c5ba8aa27bef8c2930819290513c832a9ab33",
+  "written_rule": "Two cards cancel when their labels sum to 32.",
+  "frozen_rule": "Two cards cancel when their labels sum to 32.",
+  "k_steps": [
+    0.22119921692859512,
+    0.3934693402873666,
+    0.5276334472589853
+  ],
+  "k": 0.5276334472589853,
+  "u": 0.2222075331304969,
+  "gate_open": true
+}

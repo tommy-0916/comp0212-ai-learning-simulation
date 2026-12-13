@@ -1,0 +1,18 @@
+{
+  "book_id": "N2-sum",
+  "arm": "materials",
+  "level": "easy",
+  "family": "N2",
+  "p2_help": null,
+  "shared_draft": "cb3021bbb42962e0b205f7fb290a0dd6214dfe76a6659324ddded60298911658",
+  "written_rule": "Two cards cancel when their absolute difference is 12.",
+  "frozen_rule": null,
+  "k_steps": [
+    0.22119921692859512,
+    0.3934693402873666,
+    0.5276334472589853
+  ],
+  "k": 0.5276334472589853,
+  "u": 0.7379492977391645,
+  "gate_open": false
+}

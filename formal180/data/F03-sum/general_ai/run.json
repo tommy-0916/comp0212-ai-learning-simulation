@@ -1,0 +1,18 @@
+{
+  "book_id": "F03-sum",
+  "arm": "general_ai",
+  "level": "easy",
+  "family": "F03",
+  "p2_help": "Your reasoning is correct, but your final answer line is inconsistent with your explanation.\n\n- For (4, 22): |4 − 22| = 18, so **absolute difference 20 does not fit**.\n- Sum: 4 + 22 = 26, so **sum 26 fits**.\n- Check (3, 23): sum 26 fits; absolute difference 20 also fits that pair but is excluded by (4, 22).\n\nSo the single rule that fits the workbook is **sum 26**, not “Absolute difference 20.”\n\nCorrected answer: **Sum 26.**",
+  "shared_draft": "c9b75fadaaf440822a9d7e6440576990a9f347a9de3e2fa177d178a046f1a60b",
+  "written_rule": "Two cards cancel exactly when their labels sum to 26.",
+  "frozen_rule": "Two cards cancel exactly when their labels sum to 26.",
+  "k_steps": [
+    0.22119921692859512,
+    0.3934693402873666,
+    0.5276334472589853
+  ],
+  "k": 0.5276334472589853,
+  "u": 0.09814515443376348,
+  "gate_open": true
+}

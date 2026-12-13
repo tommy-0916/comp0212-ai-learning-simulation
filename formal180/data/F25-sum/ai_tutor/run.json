@@ -1,0 +1,18 @@
+{
+  "book_id": "F25-sum",
+  "arm": "ai_tutor",
+  "level": "hard",
+  "family": "F25",
+  "p2_help": "When you test every proposed rule on both pairs from this workbook, which predictions agree with both observations?",
+  "shared_draft": "96d7e463cbac6b8205be9746e2aba910832bb4f6c93ddc1b7e4494822dabbfe0",
+  "written_rule": "Two cards cancel exactly when their labels sum to 32.",
+  "frozen_rule": "Two cards cancel exactly when their labels sum to 32.",
+  "k_steps": [
+    0.22119921692859512,
+    0.3934693402873666,
+    0.5276334472589853
+  ],
+  "k": 0.5276334472589853,
+  "u": 0.028960776852087755,
+  "gate_open": true
+}

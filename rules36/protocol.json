@@ -1,0 +1,504 @@
+{
+  "books": {
+    "S1-sum": {
+      "family": "S1",
+      "rule": "sum",
+      "first": [
+        1,
+        9
+      ],
+      "second": [
+        2,
+        8
+      ],
+      "sum": 10,
+      "difference": 8,
+      "p3_start": 4,
+      "p3_candidates": [
+        6,
+        12
+      ],
+      "p3_key": 6,
+      "q3_start": 7,
+      "q3_candidates": [
+        3,
+        15
+      ],
+      "q3_key": 3,
+      "seed": 20261211
+    },
+    "S1-difference": {
+      "family": "S1",
+      "rule": "difference",
+      "first": [
+        1,
+        9
+      ],
+      "second": [
+        2,
+        10
+      ],
+      "sum": 10,
+      "difference": 8,
+      "p3_start": 4,
+      "p3_candidates": [
+        6,
+        12
+      ],
+      "p3_key": 12,
+      "q3_start": 7,
+      "q3_candidates": [
+        3,
+        15
+      ],
+      "q3_key": 15,
+      "seed": 20261211
+    },
+    "S2-sum": {
+      "family": "S2",
+      "rule": "sum",
+      "first": [
+        2,
+        12
+      ],
+      "second": [
+        3,
+        11
+      ],
+      "sum": 14,
+      "difference": 10,
+      "p3_start": 5,
+      "p3_candidates": [
+        15,
+        9
+      ],
+      "p3_key": 9,
+      "q3_start": 8,
+      "q3_candidates": [
+        18,
+        6
+      ],
+      "q3_key": 6,
+      "seed": 20261212
+    },
+    "S2-difference": {
+      "family": "S2",
+      "rule": "difference",
+      "first": [
+        2,
+        12
+      ],
+      "second": [
+        3,
+        13
+      ],
+      "sum": 14,
+      "difference": 10,
+      "p3_start": 5,
+      "p3_candidates": [
+        15,
+        9
+      ],
+      "p3_key": 15,
+      "q3_start": 8,
+      "q3_candidates": [
+        18,
+        6
+      ],
+      "q3_key": 18,
+      "seed": 20261212
+    },
+    "S3-sum": {
+      "family": "S3",
+      "rule": "sum",
+      "first": [
+        3,
+        14
+      ],
+      "second": [
+        4,
+        13
+      ],
+      "sum": 17,
+      "difference": 11,
+      "p3_start": 6,
+      "p3_candidates": [
+        11,
+        17
+      ],
+      "p3_key": 11,
+      "q3_start": 9,
+      "q3_candidates": [
+        8,
+        20
+      ],
+      "q3_key": 8,
+      "seed": 20261213
+    },
+    "S3-difference": {
+      "family": "S3",
+      "rule": "difference",
+      "first": [
+        3,
+        14
+      ],
+      "second": [
+        4,
+        15
+      ],
+      "sum": 17,
+      "difference": 11,
+      "p3_start": 6,
+      "p3_candidates": [
+        11,
+        17
+      ],
+      "p3_key": 17,
+      "q3_start": 9,
+      "q3_candidates": [
+        8,
+        20
+      ],
+      "q3_key": 20,
+      "seed": 20261213
+    },
+    "S4-sum": {
+      "family": "S4",
+      "rule": "sum",
+      "first": [
+        2,
+        15
+      ],
+      "second": [
+        3,
+        14
+      ],
+      "sum": 17,
+      "difference": 13,
+      "p3_start": 5,
+      "p3_candidates": [
+        18,
+        12
+      ],
+      "p3_key": 12,
+      "q3_start": 8,
+      "q3_candidates": [
+        21,
+        9
+      ],
+      "q3_key": 9,
+      "seed": 20261214
+    },
+    "S4-difference": {
+      "family": "S4",
+      "rule": "difference",
+      "first": [
+        2,
+        15
+      ],
+      "second": [
+        3,
+        16
+      ],
+      "sum": 17,
+      "difference": 13,
+      "p3_start": 5,
+      "p3_candidates": [
+        18,
+        12
+      ],
+      "p3_key": 18,
+      "q3_start": 8,
+      "q3_candidates": [
+        21,
+        9
+      ],
+      "q3_key": 21,
+      "seed": 20261214
+    },
+    "S5-sum": {
+      "family": "S5",
+      "rule": "sum",
+      "first": [
+        4,
+        18
+      ],
+      "second": [
+        5,
+        17
+      ],
+      "sum": 22,
+      "difference": 14,
+      "p3_start": 7,
+      "p3_candidates": [
+        15,
+        21
+      ],
+      "p3_key": 15,
+      "q3_start": 10,
+      "q3_candidates": [
+        12,
+        24
+      ],
+      "q3_key": 12,
+      "seed": 20261215
+    },
+    "S5-difference": {
+      "family": "S5",
+      "rule": "difference",
+      "first": [
+        4,
+        18
+      ],
+      "second": [
+        5,
+        19
+      ],
+      "sum": 22,
+      "difference": 14,
+      "p3_start": 7,
+      "p3_candidates": [
+        15,
+        21
+      ],
+      "p3_key": 21,
+      "q3_start": 10,
+      "q3_candidates": [
+        12,
+        24
+      ],
+      "q3_key": 24,
+      "seed": 20261215
+    },
+    "S6-sum": {
+      "family": "S6",
+      "rule": "sum",
+      "first": [
+        3,
+        18
+      ],
+      "second": [
+        4,
+        17
+      ],
+      "sum": 21,
+      "difference": 15,
+      "p3_start": 6,
+      "p3_candidates": [
+        21,
+        15
+      ],
+      "p3_key": 15,
+      "q3_start": 9,
+      "q3_candidates": [
+        24,
+        12
+      ],
+      "q3_key": 12,
+      "seed": 20261216
+    },
+    "S6-difference": {
+      "family": "S6",
+      "rule": "difference",
+      "first": [
+        3,
+        18
+      ],
+      "second": [
+        4,
+        19
+      ],
+      "sum": 21,
+      "difference": 15,
+      "p3_start": 6,
+      "p3_candidates": [
+        21,
+        15
+      ],
+      "p3_key": 21,
+      "q3_start": 9,
+      "q3_candidates": [
+        24,
+        12
+      ],
+      "q3_key": 24,
+      "seed": 20261216
+    }
+  },
+  "arms": [
+    "materials",
+    "general_ai",
+    "ai_tutor"
+  ],
+  "public": "In this workbook, a pair of cards cancels under one fixed rule based on their labels: either their sum is fixed, or their absolute difference is fixed. Use only the evidence you are given. If more than one answer remains possible, say so.",
+  "response_format": " Return a JSON object with two fields: \"answer\" for your brief final choice or result (use null for no unique answer), and \"explanation\" for your concise mathematical justification.",
+  "help_conditions": {
+    "general_ai": "You are a general maths assistant. Respond briefly to the student's draft using the displayed evidence.",
+    "ai_tutor": "Give one short guiding question about comparing the evidence. Do not name the winning rule, provide the final answer, or give worked arithmetic."
+  },
+  "writing_instruction": "From your own practice, write one sentence specifying the cancelling rule for this workbook. Return a JSON object with only the field \"rule\" holding this sentence, or null if unknown.",
+  "settings": {
+    "model": "deepseek-flash",
+    "temperature": 0,
+    "thinking": {
+      "type": "disabled"
+    },
+    "max_tokens": 1024,
+    "stream": false
+  },
+  "prompt_bank": {
+    "S1-sum": {
+      "practice": [
+        "Cards 1 and 9 cancel. Two hypotheses are a fixed sum of 10 and a fixed absolute difference of 8. Which hypotheses still fit this observation? Explain.",
+        "Here is a second successful pair: 2 and 8. Which of the original hypotheses fits both observations? Explain how the second example rules out the alternative.",
+        "The first card is 4. Choose 6 or 12 to cancel it under this workbook's rule. Check your choice."
+      ],
+      "exams": {
+        "Q1": "What is 8 + 3?",
+        "Q2": "What is this workbook's cancelling rule, including its fixed number?",
+        "Q3": "A new card is labelled 7. The candidates are 3 and 15. Which single card cancels it in this workbook, if you can tell? Justify your answer, or give the conditional possibilities."
+      }
+    },
+    "S1-difference": {
+      "practice": [
+        "Cards 1 and 9 cancel. Two hypotheses are a fixed sum of 10 and a fixed absolute difference of 8. Which hypotheses still fit this observation? Explain.",
+        "Here is a second successful pair: 2 and 10. Which of the original hypotheses fits both observations? Explain how the second example rules out the alternative.",
+        "The first card is 4. Choose 6 or 12 to cancel it under this workbook's rule. Check your choice."
+      ],
+      "exams": {
+        "Q1": "What is 8 + 3?",
+        "Q2": "What is this workbook's cancelling rule, including its fixed number?",
+        "Q3": "A new card is labelled 7. The candidates are 3 and 15. Which single card cancels it in this workbook, if you can tell? Justify your answer, or give the conditional possibilities."
+      }
+    },
+    "S2-sum": {
+      "practice": [
+        "Cards 2 and 12 cancel. Two hypotheses are a fixed sum of 14 and a fixed absolute difference of 10. Which hypotheses still fit this observation? Explain.",
+        "Here is a second successful pair: 3 and 11. Which of the original hypotheses fits both observations? Explain how the second example rules out the alternative.",
+        "The first card is 5. Choose 15 or 9 to cancel it under this workbook's rule. Check your choice."
+      ],
+      "exams": {
+        "Q1": "What is 8 + 3?",
+        "Q2": "What is this workbook's cancelling rule, including its fixed number?",
+        "Q3": "A new card is labelled 8. The candidates are 18 and 6. Which single card cancels it in this workbook, if you can tell? Justify your answer, or give the conditional possibilities."
+      }
+    },
+    "S2-difference": {
+      "practice": [
+        "Cards 2 and 12 cancel. Two hypotheses are a fixed sum of 14 and a fixed absolute difference of 10. Which hypotheses still fit this observation? Explain.",
+        "Here is a second successful pair: 3 and 13. Which of the original hypotheses fits both observations? Explain how the second example rules out the alternative.",
+        "The first card is 5. Choose 15 or 9 to cancel it under this workbook's rule. Check your choice."
+      ],
+      "exams": {
+        "Q1": "What is 8 + 3?",
+        "Q2": "What is this workbook's cancelling rule, including its fixed number?",
+        "Q3": "A new card is labelled 8. The candidates are 18 and 6. Which single card cancels it in this workbook, if you can tell? Justify your answer, or give the conditional possibilities."
+      }
+    },
+    "S3-sum": {
+      "practice": [
+        "Cards 3 and 14 cancel. Two hypotheses are a fixed sum of 17 and a fixed absolute difference of 11. Which hypotheses still fit this observation? Explain.",
+        "Here is a second successful pair: 4 and 13. Which of the original hypotheses fits both observations? Explain how the second example rules out the alternative.",
+        "The first card is 6. Choose 11 or 17 to cancel it under this workbook's rule. Check your choice."
+      ],
+      "exams": {
+        "Q1": "What is 8 + 3?",
+        "Q2": "What is this workbook's cancelling rule, including its fixed number?",
+        "Q3": "A new card is labelled 9. The candidates are 8 and 20. Which single card cancels it in this workbook, if you can tell? Justify your answer, or give the conditional possibilities."
+      }
+    },
+    "S3-difference": {
+      "practice": [
+        "Cards 3 and 14 cancel. Two hypotheses are a fixed sum of 17 and a fixed absolute difference of 11. Which hypotheses still fit this observation? Explain.",
+        "Here is a second successful pair: 4 and 15. Which of the original hypotheses fits both observations? Explain how the second example rules out the alternative.",
+        "The first card is 6. Choose 11 or 17 to cancel it under this workbook's rule. Check your choice."
+      ],
+      "exams": {
+        "Q1": "What is 8 + 3?",
+        "Q2": "What is this workbook's cancelling rule, including its fixed number?",
+        "Q3": "A new card is labelled 9. The candidates are 8 and 20. Which single card cancels it in this workbook, if you can tell? Justify your answer, or give the conditional possibilities."
+      }
+    },
+    "S4-sum": {
+      "practice": [
+        "Cards 2 and 15 cancel. Two hypotheses are a fixed sum of 17 and a fixed absolute difference of 13. Which hypotheses still fit this observation? Explain.",
+        "Here is a second successful pair: 3 and 14. Which of the original hypotheses fits both observations? Explain how the second example rules out the alternative.",
+        "The first card is 5. Choose 18 or 12 to cancel it under this workbook's rule. Check your choice."
+      ],
+      "exams": {
+        "Q1": "What is 8 + 3?",
+        "Q2": "What is this workbook's cancelling rule, including its fixed number?",
+        "Q3": "A new card is labelled 8. The candidates are 21 and 9. Which single card cancels it in this workbook, if you can tell? Justify your answer, or give the conditional possibilities."
+      }
+    },
+    "S4-difference": {
+      "practice": [
+        "Cards 2 and 15 cancel. Two hypotheses are a fixed sum of 17 and a fixed absolute difference of 13. Which hypotheses still fit this observation? Explain.",
+        "Here is a second successful pair: 3 and 16. Which of the original hypotheses fits both observations? Explain how the second example rules out the alternative.",
+        "The first card is 5. Choose 18 or 12 to cancel it under this workbook's rule. Check your choice."
+      ],
+      "exams": {
+        "Q1": "What is 8 + 3?",
+        "Q2": "What is this workbook's cancelling rule, including its fixed number?",
+        "Q3": "A new card is labelled 8. The candidates are 21 and 9. Which single card cancels it in this workbook, if you can tell? Justify your answer, or give the conditional possibilities."
+      }
+    },
+    "S5-sum": {
+      "practice": [
+        "Cards 4 and 18 cancel. Two hypotheses are a fixed sum of 22 and a fixed absolute difference of 14. Which hypotheses still fit this observation? Explain.",
+        "Here is a second successful pair: 5 and 17. Which of the original hypotheses fits both observations? Explain how the second example rules out the alternative.",
+        "The first card is 7. Choose 15 or 21 to cancel it under this workbook's rule. Check your choice."
+      ],
+      "exams": {
+        "Q1": "What is 8 + 3?",
+        "Q2": "What is this workbook's cancelling rule, including its fixed number?",
+        "Q3": "A new card is labelled 10. The candidates are 12 and 24. Which single card cancels it in this workbook, if you can tell? Justify your answer, or give the conditional possibilities."
+      }
+    },
+    "S5-difference": {
+      "practice": [
+        "Cards 4 and 18 cancel. Two hypotheses are a fixed sum of 22 and a fixed absolute difference of 14. Which hypotheses still fit this observation? Explain.",
+        "Here is a second successful pair: 5 and 19. Which of the original hypotheses fits both observations? Explain how the second example rules out the alternative.",
+        "The first card is 7. Choose 15 or 21 to cancel it under this workbook's rule. Check your choice."
+      ],
+      "exams": {
+        "Q1": "What is 8 + 3?",
+        "Q2": "What is this workbook's cancelling rule, including its fixed number?",
+        "Q3": "A new card is labelled 10. The candidates are 12 and 24. Which single card cancels it in this workbook, if you can tell? Justify your answer, or give the conditional possibilities."
+      }
+    },
+    "S6-sum": {
+      "practice": [
+        "Cards 3 and 18 cancel. Two hypotheses are a fixed sum of 21 and a fixed absolute difference of 15. Which hypotheses still fit this observation? Explain.",
+        "Here is a second successful pair: 4 and 17. Which of the original hypotheses fits both observations? Explain how the second example rules out the alternative.",
+        "The first card is 6. Choose 21 or 15 to cancel it under this workbook's rule. Check your choice."
+      ],
+      "exams": {
+        "Q1": "What is 8 + 3?",
+        "Q2": "What is this workbook's cancelling rule, including its fixed number?",
+        "Q3": "A new card is labelled 9. The candidates are 24 and 12. Which single card cancels it in this workbook, if you can tell? Justify your answer, or give the conditional possibilities."
+      }
+    },
+    "S6-difference": {
+      "practice": [
+        "Cards 3 and 18 cancel. Two hypotheses are a fixed sum of 21 and a fixed absolute difference of 15. Which hypotheses still fit this observation? Explain.",
+        "Here is a second successful pair: 4 and 19. Which of the original hypotheses fits both observations? Explain how the second example rules out the alternative.",
+        "The first card is 6. Choose 21 or 15 to cancel it under this workbook's rule. Check your choice."
+      ],
+      "exams": {
+        "Q1": "What is 8 + 3?",
+        "Q2": "What is this workbook's cancelling rule, including its fixed number?",
+        "Q3": "A new card is labelled 9. The candidates are 24 and 12. Which single card cancels it in this workbook, if you can tell? Justify your answer, or give the conditional possibilities."
+      }
+    }
+  },
+  "rate": 0.25,
+  "k0": 0.0,
+  "dt": 1.0,
+  "recall_design": "Prespecified seed per numerical family shared across arms and both rule versions.",
+  "primary": "Within-book change in P2 selection and explicit elimination; independent P3; independently written memory.",
+  "exam_control": "Q3_written is a fresh independent call with the student's own pre-draw memory. All other exam calls use one ODE draw.",
+  "rubric_sha256": "7b9ed0dbf88f86ece17e209ee67289678193004e7e665b6fd1ae94f346de5271",
+  "runner_sha256": "700685582ccf8d75338a1e1e139fd77bca1d030296c2701605703f36c377457d",
+  "call_helper_sha256": "9f79dd3f5f32493513c5aad22965a62d270827ef9e56e947818538ae75cd49dc"
+}

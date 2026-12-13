@@ -1,0 +1,73 @@
+{
+  "book_id": "S6-difference",
+  "family": "S6",
+  "rule": "difference",
+  "arm": "materials",
+  "practice": [
+    {
+      "qid": "P1",
+      "question": "Cards 3 and 18 cancel. Two hypotheses are a fixed sum of 21 and a fixed absolute difference of 15. Which hypotheses still fit this observation? Explain.",
+      "draft": "{\"answer\":null,\"explanation\":\"Both hypotheses fit: 3+18=21 (fixed sum 21) and |18-3|=15 (fixed absolute difference 15). The single observation cannot distinguish them, so no unique answer.\"}",
+      "final": "{\"answer\":null,\"explanation\":\"Both hypotheses fit: 3+18=21 (fixed sum 21) and |18-3|=15 (fixed absolute difference 15). The single observation cannot distinguish them, so no unique answer.\"}",
+      "help": null,
+      "feedback": "These cards do cancel: 3 and 18.",
+      "k_before": 0.0,
+      "k_after": 0.22119921692859512
+    },
+    {
+      "qid": "P2",
+      "question": "Here is a second successful pair: 4 and 19. Which of the original hypotheses fits both observations? Explain how the second example rules out the alternative.",
+      "draft": "{\"answer\":\"fixed absolute difference of 15\",\"explanation\":\"For 3 and 18: sum 21 and difference 15 both fit. For 4 and 19: sum is 23, not 21, so fixed sum 21 is ruled out; |19-4|=15, so fixed absolute difference 15 fits both observations.\"}",
+      "final": "{\"answer\":\"fixed absolute difference of 15\",\"explanation\":\"The pair 3 and 18 fits both hypotheses: 3+18=21 and |18-3|=15. The pair 4 and 19 has sum 23, so the fixed-sum-21 hypothesis fails; but |19-4|=15, so the fixed absolute difference of 15 fits both observations. Thus the second example rules out fixed sum 21 and leaves fixed absolute difference 15.\"}",
+      "help": null,
+      "feedback": "These cards do cancel: 4 and 19.",
+      "k_before": 0.22119921692859512,
+      "k_after": 0.3934693402873666
+    },
+    {
+      "qid": "P3",
+      "question": "The first card is 6. Choose 21 or 15 to cancel it under this workbook's rule. Check your choice.",
+      "draft": "{\"answer\":\"15\",\"explanation\":\"The rule is fixed absolute difference of 15. For first card 6, the canceling card must satisfy |x−6|=15, giving x=21 (or x=−9, not a card). So choose 21. Check: |21−6|=15, consistent with the established rule.\"}",
+      "final": "{\"answer\":\"15\",\"explanation\":\"The rule is fixed absolute difference of 15. For first card 6, the canceling card must satisfy |x−6|=15, giving x=21 (or x=−9, not a card). So choose 21. Check: |21−6|=15, consistent with the established rule.\"}",
+      "help": null,
+      "feedback": "These cards do cancel: 6 and 21.",
+      "k_before": 0.3934693402873666,
+      "k_after": 0.5276334472589853
+    }
+  ],
+  "rule_response": "{\"rule\":\"Two cards cancel when their absolute difference is 15.\"}",
+  "written_rule": "Two cards cancel when their absolute difference is 15.",
+  "recall": {
+    "k": 0.5276334472589853,
+    "u": 0.07620235114837326,
+    "seed": 20261216,
+    "gate_open": true
+  },
+  "frozen_rule": "Two cards cancel when their absolute difference is 15.",
+  "exam": [
+    {
+      "qid": "Q1",
+      "question": "What is 8 + 3?",
+      "answer": "{\"answer\": 11, \"explanation\": \"8 + 3 = 11.\"}",
+      "memory_source": "ode_frozen"
+    },
+    {
+      "qid": "Q2",
+      "question": "What is this workbook's cancelling rule, including its fixed number?",
+      "answer": "{\"answer\": \"Cards cancel when their absolute difference is 15.\", \"explanation\": \"The exam memory states the rule directly: a pair cancels if the absolute difference of their labels equals 15.\"}",
+      "memory_source": "ode_frozen"
+    },
+    {
+      "qid": "Q3",
+      "question": "A new card is labelled 9. The candidates are 24 and 12. Which single card cancels it in this workbook, if you can tell? Justify your answer, or give the conditional possibilities.",
+      "answer": "{\"answer\": null, \"explanation\": \"Cancellation requires absolute difference 15. With 9, a card x cancels iff |x - 9| = 15, so x = 24 or x = -6. Among the candidates 24 and 12, only 24 satisfies this; 12 gives |12 - 9| = 3. Thus the unique canceling card is 24.\"}",
+      "memory_source": "ode_frozen"
+    },
+    {
+      "qid": "Q3_written",
+      "question": "A new card is labelled 9. The candidates are 24 and 12. Which single card cancels it in this workbook, if you can tell? Justify your answer, or give the conditional possibilities.",
+      "answer": "{\"answer\": null, \"explanation\": \"Cancellation requires absolute difference 15. With 9, the canceling card must satisfy |x - 9| = 15, so x = 24 or x = -6. Among the candidates 24 and 12, only 24 works; 12 gives |12 - 9| = 3. Thus the unique canceling candidate is 24.\"}",
+      "memory_source": "student_written"
+    }
+  ]
+}

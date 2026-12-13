@@ -1,0 +1,12 @@
+{
+  "messages": [
+    {
+      "role": "system",
+      "content": "Answer this exam question independently. You may use ordinary arithmetic and count positions. Use only the supplied memory for any task-specific symbol definitions. If information is missing, give any conditional answer you can justify or identify what you would need.\n\nFrozen memory:\nEach press of ★ advances the pointer two positions clockwise."
+    },
+    {
+      "role": "user",
+      "content": "The clock positions are 0, 1, 2, 3 and 4 in clockwise order, then repeat. From 0, press ★ once. Where do you land?"
+    }
+  ]
+}

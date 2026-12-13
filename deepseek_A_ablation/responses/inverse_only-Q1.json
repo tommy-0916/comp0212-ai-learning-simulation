@@ -1,0 +1,39 @@
+{
+  "condition": "inverse_only",
+  "qid": "Q1",
+  "request": {
+    "model": "deepseek-flash",
+    "temperature": 0,
+    "max_tokens": 1024,
+    "stream": false,
+    "thinking": {
+      "type": "disabled"
+    },
+    "messages": [
+      {
+        "role": "system",
+        "content": "Answer this exam question independently. You may use ordinary arithmetic and count positions. Use only the supplied memory for any task-specific symbol definitions. If information is missing, give any conditional answer you can justify or identify what you would need.\n\nFrozen memory:\nAdding the opposite of an increment undoes that addition."
+      },
+      {
+        "role": "user",
+        "content": "You have added −7. What can you add to undo it? Check with one equation."
+      }
+    ]
+  },
+  "response_id": "127741c2-c462-4d14-b155-f5eefe5bba2a",
+  "model_returned": "deepseek-flash",
+  "created": 1796936006,
+  "received_utc": "2026-12-10T20:53:26.659351+00:00",
+  "finish_reason": "stop",
+  "answer": "You can add **+7** to undo adding −7.\n\nCheck:  \n\\[\n-7 + 7 = 0\n\\]\n\nSo adding **7** reverses the effect of adding **−7**.",
+  "usage": {
+    "prompt_tokens": 85,
+    "completion_tokens": 42,
+    "total_tokens": 127,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 85
+  }
+}

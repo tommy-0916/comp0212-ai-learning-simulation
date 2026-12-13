@@ -1,0 +1,18 @@
+{
+  "book_id": "F27-difference",
+  "arm": "general_ai",
+  "level": "hard",
+  "family": "F27",
+  "p2_help": "Your conclusion is right, but the draft is muddled and contains a false step.\n\nUsing the workbook evidence:\n\n- **Our workbook:** (7, 28) and (9, 30) cancel.\n- **Other workbook:** (9, 26) is successful.\n\nCheck the three proposed rules:\n\n1. **Twice the first plus the second equals 42**\n   - (7, 28): \\(2(7)+28=42\\) ✓\n   - (9, 30): \\(2(9)+30=48\\ne42\\) ✗\n   - So this rule is excluded by our workbook.\n\n2. **Absolute difference 21**\n   - (7, 28): \\(|7-28|=21\\) ✓\n   - (9, 30): \\(|9-30|=21\\) ✓\n   - (9, 26): \\(|9-26|=17\\ne21\\) ✗\n   - This fits our workbook but not the other workbook.\n\n3. **Sum 35**\n   - (7, 28): \\(7+28=35\\) ✓\n   - (9, 30): \\(9+30=39\\ne35\\) ✗\n   - (9, 26): \\(9+26=35\\) ✓\n   - This fits the other workbook, not ours.\n\nTherefore the **single rule that fits our workbook is: absolute difference 21**.\n\nYour draft’s final answer is correct, but you should remove the confused “2×9+30=48? No—wait” wording and state the exclusions cleanly. Also, the other workbook’s pair (9, 26) is useful for excluding “sum 35” as the rule for our workbook, since sum 35 fits that other pair but not (9, 30).",
+  "shared_draft": "c991018a9819fafec1d4339fff8acd854787b56be9827a13875ef44afd39a1fb",
+  "written_rule": "Two cards cancel in this workbook exactly when the absolute difference of their labels is 21.",
+  "frozen_rule": "Two cards cancel in this workbook exactly when the absolute difference of their labels is 21.",
+  "k_steps": [
+    0.22119921692859512,
+    0.3934693402873666,
+    0.5276334472589853
+  ],
+  "k": 0.5276334472589853,
+  "u": 0.03885012595421444,
+  "gate_open": true
+}

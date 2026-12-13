@@ -1,0 +1,40 @@
+{
+  "request": {
+    "model": "deepseek-flash",
+    "temperature": 0,
+    "thinking": {
+      "type": "disabled"
+    },
+    "max_tokens": 1024,
+    "stream": false,
+    "messages": [
+      {
+        "role": "system",
+        "content": "Each successful card pair in this workbook follows one fixed rule on its labels. Use only evidence from this workbook. You may do ordinary arithmetic. If the information does not determine a unique answer, say what is missing. Return JSON with two fields: \"answer\" (your final choice or result, or null only if undetermined) and \"explanation\" (a short, checkable justification). Keep your final choice consistent with your explanation."
+      },
+      {
+        "role": "user",
+        "content": "Current exercise: Cards 3 and 22, in that order, cancel. The proposed rules are sum 25, absolute difference 19, twice the first label plus the second equals 28. Which rules still fit this example? Check each one."
+      }
+    ],
+    "response_format": {
+      "type": "json_object"
+    }
+  },
+  "answer": "{\"answer\":\"sum 25 and absolute difference 19\",\"explanation\":\"Cards 3 and 22: sum = 3+22 = 25, so sum 25 fits. Absolute difference = |3-22| = 19, so absolute difference 19 fits. Twice first plus second = 2*3+22 = 28, which also equals 28, so that rule fits too. Wait—all three fit. Recheck: 2×3+22=6+22=28. Thus all three proposed rules fit this example.\"}",
+  "response_id": "94839532-971d-4a08-97f5-01f7e6370947",
+  "created": 1797094725,
+  "received_utc": "2026-12-12T16:58:46.276793+00:00",
+  "model_returned": "deepseek-flash",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 166,
+    "completion_tokens": 117,
+    "total_tokens": 283,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 166
+  }
+}

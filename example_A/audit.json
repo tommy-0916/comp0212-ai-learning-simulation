@@ -1,0 +1,111 @@
+{
+  "workbook": "A",
+  "condition": "ai_tutor",
+  "seed": 15,
+  "initial": {
+    "inverse": 0.2,
+    "star": 0.2
+  },
+  "assumed_rates": {
+    "inverse": 0.25,
+    "star": 0.25
+  },
+  "time_per_item": 1.0,
+  "learning": {
+    "steps": [
+      {
+        "item": "P1",
+        "skill": "inverse",
+        "before": {
+          "inverse": 0.2,
+          "star": 0.2
+        },
+        "after": {
+          "inverse": 0.3769593735428761,
+          "star": 0.2
+        }
+      },
+      {
+        "item": "P2",
+        "skill": "inverse",
+        "before": {
+          "inverse": 0.3769593735428761,
+          "star": 0.2
+        },
+        "after": {
+          "inverse": 0.5147754722298933,
+          "star": 0.2
+        }
+      },
+      {
+        "item": "P3",
+        "skill": "inverse",
+        "before": {
+          "inverse": 0.5147754722298933,
+          "star": 0.2
+        },
+        "after": {
+          "inverse": 0.6221067578071883,
+          "star": 0.2
+        }
+      },
+      {
+        "item": "P4",
+        "skill": "star",
+        "before": {
+          "inverse": 0.6221067578071883,
+          "star": 0.2
+        },
+        "after": {
+          "inverse": 0.6221067578071883,
+          "star": 0.3769593735428761
+        }
+      },
+      {
+        "item": "P5",
+        "skill": "star",
+        "before": {
+          "inverse": 0.6221067578071883,
+          "star": 0.3769593735428761
+        },
+        "after": {
+          "inverse": 0.6221067578071883,
+          "star": 0.5147754722298933
+        }
+      },
+      {
+        "item": "P6",
+        "skill": "star",
+        "before": {
+          "inverse": 0.6221067578071883,
+          "star": 0.5147754722298933
+        },
+        "after": {
+          "inverse": 0.6221067578071883,
+          "star": 0.6221067578071883
+        }
+      }
+    ],
+    "final": {
+      "inverse": 0.6221067578071883,
+      "star": 0.6221067578071883
+    },
+    "draws": [
+      {
+        "skill": "inverse",
+        "probability": 0.6221067578071883,
+        "uniform": 0.965242141552123,
+        "available": false
+      },
+      {
+        "skill": "star",
+        "probability": 0.6221067578071883,
+        "uniform": 0.011654693792141124,
+        "available": true
+      }
+    ]
+  },
+  "writer": {
+    "mode": "imported_reply"
+  }
+}

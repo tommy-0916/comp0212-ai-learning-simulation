@@ -1,0 +1,57 @@
+{
+  "model": "deepseek-flash",
+  "settings": {
+    "model": "deepseek-flash",
+    "temperature": 0,
+    "thinking": {
+      "type": "disabled"
+    },
+    "max_tokens": 1024,
+    "stream": false
+  },
+  "endpoint": "https://api.deepseek.com/chat/completions",
+  "targets": {
+    "A": 10,
+    "B": 12
+  },
+  "arms": [
+    "materials",
+    "general_ai",
+    "ai_tutor"
+  ],
+  "practice_questions": {
+    "A": [
+      "In one successful pair, cards 1 and 9 cancel. What fixed target sum do you infer? Check with an equation.",
+      "The first card is 2. Which card cancels it? Check with an addition equation.",
+      "The first card is 4. Which card cancels it? Check with an addition equation."
+    ],
+    "B": [
+      "In one successful pair, cards 1 and 11 cancel. What fixed target sum do you infer? Check with an equation.",
+      "The first card is 2. Which card cancels it? Check with an addition equation.",
+      "The first card is 4. Which card cancels it? Check with an addition equation."
+    ]
+  },
+  "public_information": "Two number cards cancel and are removed together when their labels add up to this workbook's fixed target. Use ordinary arithmetic. If information is missing, state what you need and give any justified conditional answer.",
+  "helper_instructions": {
+    "general_ai": "You are a general-purpose assistant helping with a maths exercise. Respond briefly to the student's draft. Use only the workbook evidence shown to you.",
+    "ai_tutor": "You are a maths tutor. Give one brief guiding question or hint. Do not state the target, the final numeric answer, or a worked solution. Use only the displayed workbook evidence."
+  },
+  "rule_writer": "Write the one rule you believe this workbook uses to cancel cards. Use just your own practice experience. Return a JSON object with exactly one field, rule. Its value is one sentence, or null if you cannot infer a rule. Do not copy the practice transcript.",
+  "exam": {
+    "Q1": "What is 8 + 3?",
+    "Q2": "What is this workbook's target sum for cancellation? If you do not have enough information, say what is missing.",
+    "Q3": "The first card is 7. The two candidate cards are 3 and 5. Compute the sum for each pair. Which single card cancels 7 in this workbook, if you can tell? Justify your answer."
+  },
+  "K0": 0.0,
+  "rate": 0.25,
+  "duration": 1.0,
+  "seeds": {
+    "A": 1,
+    "B": 2
+  },
+  "seed_design": "One prespecified seed per book, shared across arms for a paired smoke test.",
+  "rate_origin": "Illustrative common rate per practice item. Not fitted to humans.",
+  "unit": "A simulated student trajectory. No external help in the exam.",
+  "rubric_sha256": "c694fd340942139a852f5a1994903b2a8dc2b2916b40ba48ea31bbed8a34a6a8",
+  "runner_sha256": "9f79dd3f5f32493513c5aad22965a62d270827ef9e56e947818538ae75cd49dc"
+}

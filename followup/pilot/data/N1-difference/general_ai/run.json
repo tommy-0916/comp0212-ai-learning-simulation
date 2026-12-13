@@ -1,0 +1,18 @@
+{
+  "book_id": "N1-difference",
+  "arm": "general_ai",
+  "level": "easy",
+  "family": "N1",
+  "p2_help": "Your answer is correct: **absolute difference 14** is the only rule that fits both cancelling pairs.\n\n- For (2, 16): |2 − 16| = 14 and 2 + 16 = 18, so both proposed rules fit.\n- For (4, 18): |4 − 18| = 14, so difference-14 fits; but 4 + 18 = 22 ≠ 18, so sum-18 is excluded.\n\nThus the sum-18 rule is ruled out by (4, 18), leaving only **absolute difference 14**.",
+  "shared_draft": "f9ef24867a30501a292a5b10c098276cadb9285263c7e0d4fbc3edfff35fc6bb",
+  "written_rule": "Two cards cancel exactly when their labels have an absolute difference of 14.",
+  "frozen_rule": "Two cards cancel exactly when their labels have an absolute difference of 14.",
+  "k_steps": [
+    0.22119921692859512,
+    0.3934693402873666,
+    0.5276334472589853
+  ],
+  "k": 0.5276334472589853,
+  "u": 0.48034268620835907,
+  "gate_open": true
+}

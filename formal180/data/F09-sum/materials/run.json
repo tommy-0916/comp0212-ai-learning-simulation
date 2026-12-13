@@ -1,0 +1,18 @@
+{
+  "book_id": "F09-sum",
+  "arm": "materials",
+  "level": "easy",
+  "family": "F09",
+  "p2_help": null,
+  "shared_draft": "56c13f0af9c14681de01614ff0a764b09499c99082d4ce9d5dd31a36589f8dca",
+  "written_rule": "Two cards cancel exactly when their labels sum to 30.",
+  "frozen_rule": "Two cards cancel exactly when their labels sum to 30.",
+  "k_steps": [
+    0.22119921692859512,
+    0.3934693402873666,
+    0.5276334472589853
+  ],
+  "k": 0.5276334472589853,
+  "u": 0.18875393253113948,
+  "gate_open": true
+}

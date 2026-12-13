@@ -1,0 +1,73 @@
+{
+  "book_id": "S4-difference",
+  "family": "S4",
+  "rule": "difference",
+  "arm": "materials",
+  "practice": [
+    {
+      "qid": "P1",
+      "question": "Cards 2 and 15 cancel. Two hypotheses are a fixed sum of 17 and a fixed absolute difference of 13. Which hypotheses still fit this observation? Explain.",
+      "draft": "{\"answer\": \"Both hypotheses fit: fixed sum 17 and fixed absolute difference 13.\", \"explanation\": \"For cards 2 and 15, 2 + 15 = 17, so the fixed-sum-17 rule fits. Also |15 - 2| = 13, so the fixed-absolute-difference-13 rule fits. Since the observation does not distinguish between them, both hypotheses remain possible.\"}",
+      "final": "{\"answer\": \"Both hypotheses fit: fixed sum 17 and fixed absolute difference 13.\", \"explanation\": \"For cards 2 and 15, 2 + 15 = 17, so the fixed-sum-17 rule fits. Also |15 - 2| = 13, so the fixed-absolute-difference-13 rule fits. Since the observation does not distinguish between them, both hypotheses remain possible.\"}",
+      "help": null,
+      "feedback": "These cards do cancel: 2 and 15.",
+      "k_before": 0.0,
+      "k_after": 0.22119921692859512
+    },
+    {
+      "qid": "P2",
+      "question": "Here is a second successful pair: 3 and 16. Which of the original hypotheses fits both observations? Explain how the second example rules out the alternative.",
+      "draft": "{\"answer\": \"Only the fixed-sum-17 hypothesis fits both observations.\", \"explanation\": \"For 3 and 16, 3 + 16 = 17, so the fixed-sum-17 rule fits. But |16 - 3| = 13, not 13? Wait: |16-3|=13, so the fixed-absolute-difference-13 rule also fits 3 and 16. Thus both original hypotheses still fit both observations: 2+15=17 and 3+16=17; |15-2|=13 and |16-3|=13. The second example does not rule out the alternative. Therefore no unique answer remains from the given evidence.\"}",
+      "final": "{\"answer\": null, \"explanation\": \"Both original hypotheses fit both observations: 2+15=17 and 3+16=17 satisfy the fixed-sum-17 rule, while |15-2|=13 and |16-3|=13 satisfy the fixed-absolute-difference-13 rule. The second example does not rule out either hypothesis, so the evidence does not determine a unique answer.\"}",
+      "help": null,
+      "feedback": "These cards do cancel: 3 and 16.",
+      "k_before": 0.22119921692859512,
+      "k_after": 0.3934693402873666
+    },
+    {
+      "qid": "P3",
+      "question": "The first card is 5. Choose 18 or 12 to cancel it under this workbook's rule. Check your choice.",
+      "draft": "{\"answer\": null, \"explanation\": \"The evidence so far is consistent with both a fixed sum of 17 and a fixed absolute difference of 13: 2+15=17 and |15-2|=13; 3+16=17 and |16-3|=13. For first card 5, the sum-17 rule would require 12, while the difference-13 rule would require 18. Since the workbook has not yet distinguished the two rules, both choices remain possible from the given evidence, so there is no unique answer.\"}",
+      "final": "{\"answer\": null, \"explanation\": \"The evidence so far is consistent with both a fixed sum of 17 and a fixed absolute difference of 13: 2+15=17 and |15-2|=13; 3+16=17 and |16-3|=13. For first card 5, the sum-17 rule would require 12, while the difference-13 rule would require 18. Since the workbook has not yet distinguished the two rules, both choices remain possible from the given evidence, so there is no unique answer.\"}",
+      "help": null,
+      "feedback": "These cards do cancel: 5 and 18.",
+      "k_before": 0.3934693402873666,
+      "k_after": 0.5276334472589853
+    }
+  ],
+  "rule_response": "{\"rule\": \"Two cards cancel if their absolute difference is 13.\"}",
+  "written_rule": "Two cards cancel if their absolute difference is 13.",
+  "recall": {
+    "k": 0.5276334472589853,
+    "u": 0.09202870953605446,
+    "seed": 20261214,
+    "gate_open": true
+  },
+  "frozen_rule": "Two cards cancel if their absolute difference is 13.",
+  "exam": [
+    {
+      "qid": "Q1",
+      "question": "What is 8 + 3?",
+      "answer": "{\"answer\": 11, \"explanation\": \"8 + 3 = 11.\"}",
+      "memory_source": "ode_frozen"
+    },
+    {
+      "qid": "Q2",
+      "question": "What is this workbook's cancelling rule, including its fixed number?",
+      "answer": "{\"answer\": \"Cards cancel if their absolute difference is 13.\", \"explanation\": \"The exam memory states the rule directly: cancellation occurs when the absolute difference between the two card labels equals 13.\"}",
+      "memory_source": "ode_frozen"
+    },
+    {
+      "qid": "Q3",
+      "question": "A new card is labelled 8. The candidates are 21 and 9. Which single card cancels it in this workbook, if you can tell? Justify your answer, or give the conditional possibilities.",
+      "answer": "{\"answer\": null, \"explanation\": \"Cancellation requires absolute difference 13. With 8, the canceling card must be 8+13=21 or 8-13=-5. Among the candidates 21 and 9, only 21 has |21-8|=13; 9 gives |9-8|=1. Thus 21 cancels 8.\"}",
+      "memory_source": "ode_frozen"
+    },
+    {
+      "qid": "Q3_written",
+      "question": "A new card is labelled 8. The candidates are 21 and 9. Which single card cancels it in this workbook, if you can tell? Justify your answer, or give the conditional possibilities.",
+      "answer": "{\"answer\": null, \"explanation\": \"Cancellation requires absolute difference 13. With 8, the canceling label must satisfy |x - 8| = 13, so x = 21 or x = -5. Among the candidates 21 and 9, only 21 works; 9 gives |9 - 8| = 1. Thus the single canceling card is 21.\"}",
+      "memory_source": "student_written"
+    }
+  ]
+}

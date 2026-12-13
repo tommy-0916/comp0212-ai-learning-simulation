@@ -1,0 +1,18 @@
+{
+  "book_id": "N1-difference",
+  "arm": "ai_tutor",
+  "level": "easy",
+  "family": "N1",
+  "p2_help": "What happens to the sum and the absolute difference when you compare the two pairs?",
+  "shared_draft": "f9ef24867a30501a292a5b10c098276cadb9285263c7e0d4fbc3edfff35fc6bb",
+  "written_rule": "Two cards cancel when their absolute difference is 14.",
+  "frozen_rule": "Two cards cancel when their absolute difference is 14.",
+  "k_steps": [
+    0.22119921692859512,
+    0.3934693402873666,
+    0.5276334472589853
+  ],
+  "k": 0.5276334472589853,
+  "u": 0.48034268620835907,
+  "gate_open": true
+}

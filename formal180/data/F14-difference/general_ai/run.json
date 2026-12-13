@@ -1,0 +1,18 @@
+{
+  "book_id": "F14-difference",
+  "arm": "general_ai",
+  "level": "medium",
+  "family": "F14",
+  "p2_help": "Your final conclusion is right, but the draft is muddled and contains a false statement.\n\n- For (6,23): 2·6+23 = 35, so “2a+b=35” fits this pair, but it does **not** fit the earlier canceling pair (5,22), since 2·5+22=32. So it cannot be the fixed workbook rule.\n- “2a+b=32” fits (5,22) but fails (6,23): 2·6+23=35≠32.\n- “a+b=27” fails both: 5+22=27 but 6+23=29.\n- “|a−b|=17” fits both: |5−22|=17 and |6−23|=17.\n\nSo the single rule that fits the workbook evidence is **absolute difference 17**. Your draft says “2a+b=35 fits” and then later corrects itself; that should be removed or clearly marked as only fitting (6,23), not the fixed rule.",
+  "shared_draft": "2c6ebdfdaa14a63f00cfab9a1735a5eb02b704f149b28f43e68c8d224fdd4e1e",
+  "written_rule": "Two cards cancel exactly when the absolute difference of their labels is 17.",
+  "frozen_rule": null,
+  "k_steps": [
+    0.22119921692859512,
+    0.3934693402873666,
+    0.5276334472589853
+  ],
+  "k": 0.5276334472589853,
+  "u": 0.7921553935391427,
+  "gate_open": false
+}

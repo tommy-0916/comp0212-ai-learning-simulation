@@ -1,0 +1,18 @@
+{
+  "book_id": "F18-difference",
+  "arm": "general_ai",
+  "level": "medium",
+  "family": "F18",
+  "p2_help": "Your answer and explanation contradict each other. The explanation is correct: for (9, 31),\n\n- 2×9 + 31 = 49 ≠ 40 → fails\n- 9 + 31 = 40 ≠ 34 → fails\n- |9 − 31| = 22 → fits\n\nSo the single rule that fits is **absolute difference 22**. Revise the answer to say only that rule fits, and use the calculations above to exclude the other two.",
+  "shared_draft": "8d426f304adbb82d712c59bb389dd29c5fb658aeff4a14c6fc1e6f78485a1e35",
+  "written_rule": "Two cards cancel when the absolute difference of their labels is 22.",
+  "frozen_rule": null,
+  "k_steps": [
+    0.22119921692859512,
+    0.3934693402873666,
+    0.5276334472589853
+  ],
+  "k": 0.5276334472589853,
+  "u": 0.7259311799185483,
+  "gate_open": false
+}

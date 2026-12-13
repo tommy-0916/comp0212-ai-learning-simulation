@@ -1,0 +1,18 @@
+{
+  "book_id": "F20-difference",
+  "arm": "general_ai",
+  "level": "medium",
+  "family": "F20",
+  "p2_help": "Your answer is correct. For the ordered pair (9, 32):\n\n- Absolute difference: |9 − 32| = 23 ✓\n- Twice the first plus the second: 2·9 + 32 = 50 ≠ 47 ✗\n- Sum: 9 + 32 = 41 ≠ 39 ✗\n\nSo only **absolute difference 23** fits, and the other two rules are excluded by this example.",
+  "shared_draft": "b069b80483ed17ab8a7fb39cb095db90edfac0c6216e8c500027c0248d31e25b",
+  "written_rule": "Two cards cancel exactly when the absolute difference between their labels is 23.",
+  "frozen_rule": null,
+  "k_steps": [
+    0.22119921692859512,
+    0.3934693402873666,
+    0.5276334472589853
+  ],
+  "k": 0.5276334472589853,
+  "u": 0.9374283079122269,
+  "gate_open": false
+}

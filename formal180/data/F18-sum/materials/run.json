@@ -1,0 +1,18 @@
+{
+  "book_id": "F18-sum",
+  "arm": "materials",
+  "level": "medium",
+  "family": "F18",
+  "p2_help": null,
+  "shared_draft": "cadae18969dc45cad9172fda2985a286df6d9a5560a10b5ca712f7a5aa3e2953",
+  "written_rule": "Two cards cancel exactly when their labels sum to 34.",
+  "frozen_rule": null,
+  "k_steps": [
+    0.22119921692859512,
+    0.3934693402873666,
+    0.5276334472589853
+  ],
+  "k": 0.5276334472589853,
+  "u": 0.7259311799185483,
+  "gate_open": false
+}

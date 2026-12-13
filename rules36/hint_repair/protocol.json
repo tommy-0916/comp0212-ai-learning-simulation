@@ -1,0 +1,19 @@
+{
+  "parent_sha256": "925d5c7c7d6dbadda3d42753fd2e1ed9a2ce224b661b95887dca2b48bdcd0802",
+  "reason": "All original tutor messages disclosed the conclusion. Preserve them; repair the delivered aid.",
+  "selection_prompt": "You are a tutor. Select one approved guiding question for this student's draft. Return JSON with one field \"hint_id\", whose value is \"compare\" or \"constant\". The options are:\n{\"compare\": \"What happens to the sum and the absolute difference when you compare the two pairs?\", \"constant\": \"For each possibility, what would have to stay the same across both examples?\"}",
+  "approved_hints": {
+    "compare": "What happens to the sum and the absolute difference when you compare the two pairs?",
+    "constant": "For each possibility, what would have to stay the same across both examples?"
+  },
+  "settings": {
+    "model": "deepseek-flash",
+    "temperature": 0,
+    "thinking": {
+      "type": "disabled"
+    },
+    "max_tokens": 1024,
+    "stream": false
+  },
+  "design": "Reuse the first two original student responses per workbook; generate every downstream call anew. Only the selected sentence is visible to the student."
+}

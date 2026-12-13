@@ -1,0 +1,18 @@
+{
+  "book_id": "F27-sum",
+  "arm": "ai_tutor",
+  "level": "hard",
+  "family": "F27",
+  "p2_help": "When you test every proposed rule on both pairs from this workbook, which predictions agree with both observations?",
+  "shared_draft": "8495860aeb3ec537552c5435529e7cf2a62cba413454e5a36557aabbfd520332",
+  "written_rule": "Two cards cancel when their labels sum to 35.",
+  "frozen_rule": "Two cards cancel when their labels sum to 35.",
+  "k_steps": [
+    0.22119921692859512,
+    0.3934693402873666,
+    0.5276334472589853
+  ],
+  "k": 0.5276334472589853,
+  "u": 0.03885012595421444,
+  "gate_open": true
+}

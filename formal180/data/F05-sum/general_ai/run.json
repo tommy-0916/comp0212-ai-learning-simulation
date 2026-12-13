@@ -1,0 +1,18 @@
+{
+  "book_id": "F05-sum",
+  "arm": "general_ai",
+  "level": "easy",
+  "family": "F05",
+  "p2_help": "Your answer is correct: **absolute difference 20** is the only proposed rule that fits (10, 30).\n\nCheck each:\n\n- **Absolute difference 20:** \\(|10-30|=20\\) ✓ fits.\n- **Sum 40:** \\(10+30=40\\), so this also fits—your draft wrongly says it gives 20. The sum rule is **not** excluded by (10, 30).\n- **Absolute difference 22:** \\(|10-30|=20\\neq 22\\) ✗ excluded.\n\nSo (10, 30) alone does **not** determine a single rule: both “absolute difference 20” and “sum 40” fit. To exclude the sum rule, you need the earlier evidence that **9 and 31 cancel** while the sum rule would require 40—wait, \\(9+31=40\\), so the sum rule fits that too. The missing information is a cancelling pair whose sum is not 40 (or other workbook evidence) to eliminate the sum rule.",
+  "shared_draft": "fb55660b73cc70e3bade91f424af00db5cf4e3e27281d0e98fb4ba98f8d4b105",
+  "written_rule": "The cancelling rule for this workbook is that the two cards sum to 40.",
+  "frozen_rule": "The cancelling rule for this workbook is that the two cards sum to 40.",
+  "k_steps": [
+    0.22119921692859512,
+    0.3934693402873666,
+    0.5276334472589853
+  ],
+  "k": 0.5276334472589853,
+  "u": 0.28788012518100714,
+  "gate_open": true
+}

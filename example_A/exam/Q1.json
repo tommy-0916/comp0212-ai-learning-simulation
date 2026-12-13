@@ -1,0 +1,12 @@
+{
+  "messages": [
+    {
+      "role": "system",
+      "content": "Answer this exam question independently. You may use ordinary arithmetic and count positions. Use only the supplied memory for any task-specific symbol definitions. If information is missing, give any conditional answer you can justify or identify what you would need.\n\nFrozen memory:\nEach press of ★ advances the pointer two positions clockwise."
+    },
+    {
+      "role": "user",
+      "content": "You have added −7. What can you add to undo it? Check with one equation."
+    }
+  ]
+}

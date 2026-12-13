@@ -1,0 +1,18 @@
+{
+  "book_id": "F28-difference",
+  "arm": "general_ai",
+  "level": "hard",
+  "family": "F28",
+  "p2_help": "Your answer is close, but the explanation needs one correction: the other workbook’s pair (6, 22) **is** evidence from the workbook, so it can be used. The key is that a rule must fit **both** successful pairs in our workbook: (6, 24) and (6, 22).\n\nCheck the candidates against both:\n\n- **Sum = 30:**  \n  (6, 24): 6 + 24 = 30 ✓  \n  (6, 22): 6 + 22 = 28 ✗  \n  So the sum rule does **not** fit both.\n\n- **Twice first plus second = 36:**  \n  (6, 24): 2×6 + 24 = 36 ✓  \n  (6, 22): 2×6 + 22 = 34 ✗  \n  So this rule does **not** fit both.\n\n- **Absolute difference = 18:**  \n  (6, 24): |6 − 24| = 18 ✓  \n  (6, 22): |6 − 22| = 16 ✗  \n  So this rule does **not** fit both either.\n\nWait — none of the three proposed rules fits both pairs. That means the information given does **not** determine a unique rule among the listed candidates. Something is missing or inconsistent: either the pair (6, 22) is not meant to be used as evidence for our workbook, or the candidate rules are incomplete.\n\nSo the correct response is: **the information does not determine a unique answer**; we need clarification on whether (6, 22) belongs to our workbook’s rule set.",
+  "shared_draft": "dc7dbb3e72c6fb008235ab7db140d31d9c7459d0418229f2225e99bf168ffe5d",
+  "written_rule": "The absolute difference between the two labels is 18.",
+  "frozen_rule": "The absolute difference between the two labels is 18.",
+  "k_steps": [
+    0.22119921692859512,
+    0.3934693402873666,
+    0.5276334472589853
+  ],
+  "k": 0.5276334472589853,
+  "u": 0.16887887198025542,
+  "gate_open": true
+}

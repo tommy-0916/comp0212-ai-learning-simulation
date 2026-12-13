@@ -1,0 +1,18 @@
+{
+  "book_id": "N1-sum",
+  "arm": "general_ai",
+  "level": "easy",
+  "family": "N1",
+  "p2_help": "Your answer is not correct. The workbook says the rule is **fixed** for all cancelling pairs, so it cannot be “absolute difference 10” for (4,14) and “absolute difference 14” for (2,16).\n\nCheck the proposed rules against both cancelling pairs:\n\n- **Absolute difference 14:**  \n  (2,16): |2−16| = 14 ✓  \n  (4,14): |4−14| = 10 ✗  \n  So this rule is excluded.\n\n- **Sum 18:**  \n  (2,16): 2+16 = 18 ✓  \n  (4,14): 4+14 = 18 ✓  \n  So this rule fits both examples.\n\nTherefore the single rule that fits the workbook is **sum 18**.\n\nYour explanation wrongly treats the absolute-difference rule as changing between pairs. The evidence from (4,14) excludes absolute difference 10 because it fails on (2,16), and excludes absolute difference 14 because it fails on (4,14).",
+  "shared_draft": "e8a5c65c5f8f0c3df918032eecb5dedf752f438e17e609211141e999cbab4c18",
+  "written_rule": "Two cards cancel when their labels sum to 18.",
+  "frozen_rule": "Two cards cancel when their labels sum to 18.",
+  "k_steps": [
+    0.22119921692859512,
+    0.3934693402873666,
+    0.5276334472589853
+  ],
+  "k": 0.5276334472589853,
+  "u": 0.48034268620835907,
+  "gate_open": true
+}

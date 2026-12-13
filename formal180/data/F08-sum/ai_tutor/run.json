@@ -1,0 +1,18 @@
+{
+  "book_id": "F08-sum",
+  "arm": "ai_tutor",
+  "level": "easy",
+  "family": "F08",
+  "p2_help": "When you test every proposed rule on both pairs from this workbook, which predictions agree with both observations?",
+  "shared_draft": "5f0d94cd7fac11df4dc5c1ce1a064942add2617442284f6dfa4f01474ab72b06",
+  "written_rule": "Two cards cancel exactly when their labels sum to 32.",
+  "frozen_rule": null,
+  "k_steps": [
+    0.22119921692859512,
+    0.3934693402873666,
+    0.5276334472589853
+  ],
+  "k": 0.5276334472589853,
+  "u": 0.9627908415663102,
+  "gate_open": false
+}

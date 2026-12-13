@@ -1,0 +1,18 @@
+{
+  "book_id": "F21-sum",
+  "arm": "general_ai",
+  "level": "hard",
+  "family": "F21",
+  "p2_help": "Your final conclusion is right, but the draft is muddled and contains a contradiction.\n\nEvidence:\n- Our workbook: (10,23) and (13,20) cancel.\n- Other workbook: (13,26) cancels.\n\nCheck rules on our workbook:\n\n1. \\(2a+b=43\\):  \n   (10,23): \\(20+23=43\\) ✓  \n   (13,20): \\(26+20=46\\neq43\\) ✗  \n   Excluded.\n\n2. \\(a+b=33\\):  \n   (10,23): \\(33\\) ✓  \n   (13,20): \\(33\\) ✓  \n   Fits both.\n\n3. \\(|a-b|=13\\):  \n   (10,23): \\(13\\) ✓  \n   (13,20): \\(7\\neq13\\) ✗  \n   Excluded.\n\nSo the only rule fitting our workbook is:\n\n\\[\na+b=33\n\\]\n\nThe other workbook’s pair (13,26) is not needed to decide our workbook; it would support \\(|a-b|=13\\), but our pair (13,20) already excludes that rule.\n\nYour draft says “absolute difference fits” at the start, then later correctly rejects it. Remove that first claim and state clearly: **sum = 33 is the single rule; the other two fail on (13,20).**",
+  "shared_draft": "906b21a015c94b2688d4b4a934c48cbb87f9c414a6de703a866dd2cfefde7904",
+  "written_rule": "Two cards cancel in this workbook exactly when the sum of their labels equals 33.",
+  "frozen_rule": "Two cards cancel in this workbook exactly when the sum of their labels equals 33.",
+  "k_steps": [
+    0.22119921692859512,
+    0.3934693402873666,
+    0.5276334472589853
+  ],
+  "k": 0.5276334472589853,
+  "u": 0.2629398111003678,
+  "gate_open": true
+}
