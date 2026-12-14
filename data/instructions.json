@@ -1,0 +1,28 @@
+{
+  "public": "Each successful card pair in this workbook follows one fixed rule on its labels. Use only evidence from this workbook. You may do ordinary arithmetic. If the information does not determine a unique answer, say what is missing.",
+  "student": "Each successful card pair in this workbook follows one fixed rule on its labels. Use only evidence from this workbook. You may do ordinary arithmetic. If the information does not determine a unique answer, say what is missing. Return JSON with two fields: \"answer\" (your final choice or result, or null only if undetermined) and \"explanation\" (a short, checkable justification). Keep your final choice consistent with your explanation.",
+  "general": "You are a general maths assistant. Respond briefly to the student's draft using the displayed evidence.",
+  "hints": {
+    "compare": "When you test every proposed rule on both pairs from this workbook, which predictions agree with both observations?",
+    "constant": "For each possibility, what would have to stay the same across both examples?"
+  },
+  "hint_selector": "You are a tutor. Select one approved guiding question for this student's draft. Return JSON with one field \"hint_id\", whose value is \"compare\" or \"constant\". The options are:\n{\"compare\": \"When you test every proposed rule on both pairs from this workbook, which predictions agree with both observations?\", \"constant\": \"For each possibility, what would have to stay the same across both examples?\"}",
+  "write": "From your own practice, write one sentence specifying the cancelling rule for this workbook. Return a JSON object with only the field \"rule\" holding this sentence, or null if unknown.",
+  "settings": {
+    "model": "deepseek-flash",
+    "temperature": 0,
+    "thinking": {
+      "type": "disabled"
+    },
+    "max_tokens": 1024,
+    "stream": false
+  },
+  "arms": [
+    "materials",
+    "general_ai",
+    "ai_tutor"
+  ],
+  "k0": 0.0,
+  "rate": 0.25,
+  "dt": 1.0
+}
